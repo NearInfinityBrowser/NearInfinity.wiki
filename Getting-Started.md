@@ -57,7 +57,7 @@ After you have successfully selected a game you should see a navigation bar at t
 
 The most direct way to select a game resource is by using the navigation bar on the left side. Internal resources are filtered by type while resources added by mods can be found in a folder named `override` or spread out over the type folders. You can change how overridden files are filtered by [`Options Menu->Show Override Files`](Documentation-Options#show-override-files).
 
-On top of the navigation bar you can find a quick search button ([Magnify16.png]). Clicking on it opens a popup panel where you can enter the desired resource name. A dynamic list will show you all files matching the currently entered text. Simply select the entry in the list and press enter to open the resource. Alternatively you can click either of the three buttons next to the search field to open the selected resource in the main window, a separate window or cancel the whole search operation.
+On top of the navigation bar you can find a quick search button ([[Magnify16.png]]). Clicking on it opens a popup panel where you can enter the desired resource name. A dynamic list will show you all files matching the currently entered text. Simply select the entry in the list and press enter to open the resource. Alternatively you can click either of the three buttons next to the search field to open the selected resource in the main window, a separate window or cancel the whole search operation.
 
 In many cases you don't know the actual name of the resource. In this case you can try your luck with one of the many search options found in the [`Search Menu`](Documentation-Search).
 

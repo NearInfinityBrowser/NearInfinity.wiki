@@ -109,7 +109,7 @@ At the bottom you can choose which animation cycle to play back. You can also br
 
 [![BAM Converter: Pre-Processing Tab](preview/ni-bam-converter-filters.jpg "BAM Converter: Pre-Processing Tab")](images/ni-bam-converter-filters.png)
 
-In addition to defining frames and cycles which are directly stored in the BAM resulting file you can also influence several aspects of the graphics data itself. This tab allows you to select one or more filters which fall into either of the broad categories `Color filter`, `Transformation filter` or `Output filter`.
+In addition to defining frames and cycles which are directly stored in the resulting BAM file you can also influence several aspects of the graphics data itself. This tab allows you to select one or more filters which fall into either of the broad categories `Color filter`, `Transformation filter` or `Output filter`.
 
 Each filter added to the list can be moved up or down to achieve the desired effect. A short filter description is displayed in the `Filter Description` section below the filter list. Many filters also provide their own controls which can be accessed in the `Filter Settings` section on the right side. The `Quick Preview` section shows you the cumulative result of this and all previous filters.
 

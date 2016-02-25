@@ -63,7 +63,7 @@
 
 ----
 
-[![BAM Converter: Cycles tab](preview/gallery-ni-bam-converter-cycles.jpg "BAM Converter: Cycles tab")]](images/ni-bam-converter-cycles.png)<br />
+[![BAM Converter: Cycles tab](preview/gallery-ni-bam-converter-cycles.jpg "BAM Converter: Cycles tab")](images/ni-bam-converter-cycles.png)<br />
 *In the `Cycles` tab you can configure the actual animation sequences and how they are structured. The macro buttons on the right side help you to automate a number of simple, but possibly time-consuming tasks.*
 
 ----
