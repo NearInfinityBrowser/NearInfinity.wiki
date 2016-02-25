@@ -10,7 +10,7 @@
 <a name="the-navigation-bar" />
 ## The Navigation Bar
 
-[![Navigation Bar](../preview/ni-navi-main.jpg "Navigation Bar")](../images/ni-navi-main.png)
+[![Navigation Bar](preview/ni-navi-main.jpg "Navigation Bar")](images/ni-navi-main.png)
 
 The navigation bar on the left side of the Near Infinity window provides a tree-like structure with a list of folders for each resource type and a number of additional folders which represent special folders of the game. Each folder can be expanded or collapsed by clicking left of the folder symbol or using the "Expand" ([[images/expand16.png|alt=Expand folder]]) or "Collapse" ([[images/collapse16.png|alt=Collapse folder]]) buttons from the toolbar at the top. A small number of folder may contain additional subfolders (such as the "Music" or "Save" folder).
 
@@ -18,7 +18,7 @@ Selected resources are automatically opened in the main window of Near Infinity.
 
 The toolbar on top of the resource tree provides buttons to expand or collapse a single tree node or all nodes at once. The magnifier symbol ([[images/magnify16.png|alt=Find resource]]) on the right can be used to quickly jump to a specific resource in the resource tree. A list of matching entries will be updated whenever you type something into the search field. You can use the buttons next to the search field to open the selected resource in the main window, a new window or cancel the operation. Alternatively you can press `Enter` to open the selected resource in the main window, `Alt+Enter` to open it in a new window or `Esc` to cancel the whole operation.
 
-![Find resource](../images/ni-navi-quicksearch.png "Find resource")<br />
+![Find resource](images/ni-navi-quicksearch.png "Find resource")<br />
 *Using the "Find resource" feature to quickly jump to a desired resource.*
 
 At the bottom of the navigation bar you can see two big buttons labeled *"Back"* and *"Forward"*. These buttons can be used to navigate back and forth between previously selected resources and the current resource.
@@ -29,7 +29,7 @@ Changes made to resources outside of Near Infinity (such as adding new resources
 <a name="the-main-window" />
 ## The Main Window
 
-[![Main window](../preview/ni-main.jpg "Main Window")](../images/ni-main.png)
+[![Main window](preview/ni-main.jpg "Main Window")](images/ni-main.png)
 
 The main window is the place where most of the action is happening. Whenever you select a resource in the resource tree it will be automatically opened in the main window. Depending on the resource type you can choose whether to view resources, edit resources on structure-level or even on binary level. For that reason many resource types allow you to change the view by selecting different tabs on top of the main view area. The most commonly used tabs are labeled "View", "Edit" and "Raw".
 
@@ -39,10 +39,10 @@ The main window is the place where most of the action is happening. Whenever you
 
 The layout of View areas depend on the type of the selected resource. Some resource types are limited to a single View area while other types provide no View tab at all. In general the View tab provides a summary of the most important properties arranged in a clear layout.
 
-[![BMP resource view](../preview/ni-main-view-bmp.jpg "BMP resource view")](../images/ni-main-view-bmp.png)<br />
+[![BMP resource view](preview/ni-main-view-bmp.jpg "BMP resource view")](images/ni-main-view-bmp.png)<br />
 *BMP resources are limited to a single View area.*
 
-[![ITM resource view](../preview/ni-main-view-itm.jpg "ITM resource view")](../images/ni-main-view-itm.png)<br />
+[![ITM resource view](preview/ni-main-view-itm.jpg "ITM resource view")](images/ni-main-view-itm.png)<br />
 *The View area of ITM resources also includes a visual representation of the item if available.*
 
 
@@ -55,28 +55,28 @@ The edit area is laid out as a table with two or (optionally) three columns. The
 
 Near Infinity provides a wide range of different data field types to offer a convenient way to edit data. Numeric data can either be modified directly or edited in special GUI elements displayed in the bottom region of the Edit tab. To edit data directly either double click into the field you want to edit or select the field and press `F2`. Press `Enter` to accept the new data or press `Esc` to discard them.
 
-[![Edit value inlined](../preview/ni-main-edit-value-inlined.jpg "Edit value inlined")](../images/ni-main-edit-value-inlined.png)<br />
+[![Edit value inlined](preview/ni-main-edit-value-inlined.jpg "Edit value inlined")](images/ni-main-edit-value-inlined.png)<br />
 *Modifying a numeric value inlined.*
 
 Many data types are providing their own GUI to shield you from the raw and in many cases difficult to read data. To modify raw data anyway you can right-click on the field and select one of the many "Edit as..." options. You can always return to the original field type by selecting the "Reset field type" option.
 
-[![Select value from list](../preview/ni-main-edit-value-bitmap.jpg "Select value from list")](../images/ni-main-edit-value-bitmap.png)<br />
+[![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)<br />
 *Selecting a new value from a list of IDS entries. (Don't forget to press "Update value" to apply the new value.)*
 
-[![Special edit controls](../preview/ni-main-edit-value-color.jpg "Special edit controls")](../images/ni-main-edit-value-color.png)<br />
+[![Special edit controls](preview/ni-main-edit-value-color.jpg "Special edit controls")](images/ni-main-edit-value-color.png)<br />
 *A more specialized field type for selecting color ranges.*
 
 Textual data can be modified in a similar way as numeric data. Sometimes you can edit text directly, but most of the time Near Infinity offers a GUI to help you select a new value.
 
-[![Select resource from list](../preview/ni-main-edit-text-resref.jpg "Select resource from list")](../images/ni-main-edit-text-resref.png)<br />
+[![Select resource from list](preview/ni-main-edit-text-resref.jpg "Select resource from list")](images/ni-main-edit-text-resref.png)<br />
 *Selecting a new script resource. (Don't forget to press "Update value" to apply the new resource.)*
 
 Many structure resources contain substructures which themselves can contain even more substructures. Selecting a structure provides a read-only overview of the data contained within. To access the fields in the structure either double-click on it or select it and press the "View/Edit" button at the bottom.
 
-[![Substructure overview](../preview/ni-main-edit-struct-view.jpg "Substructure overview")](../images/ni-main-edit-struct-view.png)<br />
+[![Substructure overview](preview/ni-main-edit-struct-view.jpg "Substructure overview")](images/ni-main-edit-struct-view.png)<br />
 *Overview of an item structure in CRE resources.*
 
-[![Substructure edit window](../preview/ni-main-edit-struct-window.jpg "Substructure edit window")](../images/ni-main-edit-struct-window.png)<br />
+[![Substructure edit window](preview/ni-main-edit-struct-window.jpg "Substructure edit window")](images/ni-main-edit-struct-window.png)<br />
 *Structures are presented in their own windows. You can deal with them the same way as with the main structure.*
 
 The [`Options menu`](Documentation-Options#show-hex-offsets) provides an option to enable a third column "Offset" in the Edit tab. It displays the absolute offset of each field and structure from the start of the resources as a hexadecimal number.
@@ -89,7 +89,7 @@ This tab provides a hex editor which allows you to modify resources on binary le
 
 The hex editor also provides a context menu you can open by right-clicking into the editor. It offers basic edit features as well as directly jumping to the selected data structure in the "Edit" tab.
 
-[![Raw tab: hex editor](../preview/ni-main-raw.jpg "Raw tab: hex editor")](../images/ni-main-raw.png)<br />
+[![Raw tab: hex editor](preview/ni-main-raw.jpg "Raw tab: hex editor")](images/ni-main-raw.png)<br />
 *Cursor is positioned at the icon resource reference in the "Item Ability 0" substructure.*
 
 
@@ -100,11 +100,11 @@ A number of resource types provide even more or completely different tabs.
 
 `BCS` and `BS` resources don't provide view, edit or raw tabs. Instead you can switch between `Script source` and `Script code` tabs. The `Script source` tab provides an editor for the decompiled script source. In the `Script code` tab you can inspect the compiled byte code of BCS scripts.
 
-[![Script editor](../preview/ni-main-edit-bcs.jpg "Script editor")](../images/ni-main-edit-bcs.png)
+[![Script editor](preview/ni-main-edit-bcs.jpg "Script editor")](images/ni-main-edit-bcs.png)
 
 `DLG` resources provide a `Tree` tab which processes the dialog content as a tree-like structure. That way you can quickly follow different conversation threads or inspect specific state or reply entries more closely.
 
-[![DLG tree view](../preview/ni-main-dlg-tree.jpg "DLG tree view")](../images/ni-main-dlg-tree.png)
+[![DLG tree view](preview/ni-main-dlg-tree.jpg "DLG tree view")](images/ni-main-dlg-tree.png)
 
 
 <a name="misc-features" />
