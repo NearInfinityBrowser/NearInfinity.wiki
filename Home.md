@@ -41,7 +41,7 @@ Near Infinity and all of its features are platform independent and can therefore
 - [Baldur's Gate Trilogy](http://readme.spellholdstudios.net/BGTReadme.htm) (BGT)
 - [Enhanced Edition Trilogy](http://gibberlings3.net/forums/index.php?showforum=195) (EET)
 
-Near Infinity is still being actively developed. To keep it up to date you can make use of the [Update Check](check-for-updates) feature.
+Near Infinity is still being actively developed. To keep it up to date you can make use of the [Update Check](Documentation-Help#check-for-updates) feature.
 
 
 <a name="requirements" />
