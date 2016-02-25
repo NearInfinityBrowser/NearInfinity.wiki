@@ -26,7 +26,7 @@ The converter is divided into a number of selectable tabs. Each tab provides con
 
 The `Frames` tab deals with anything frames-related and also provides controls for selecting the BAM output format, including options for the chosen BAM format.
 
-[![BAM Converter: Frames Tab](../preview/ni-bam-converter-frames.jpg "BAM Converter: Frames Tab")](../images/ni-bam-converter-frames.png)
+[![BAM Converter: Frames Tab](preview/ni-bam-converter-frames.jpg "BAM Converter: Frames Tab")](images/ni-bam-converter-frames.png)
 
 <a name="the-frames-list" />
 #### The Frames List
@@ -64,7 +64,7 @@ This section allows you specify the BAM output format. Supported formats are `Le
 
 You have also the opportunity to inspect or modify the palette of the resulting BAM file. Click on the `Palette...` button to open a new dialog:
 
-[![BAM Converter: Palette Dialog](../preview/ni-bam-converter-frames-palette.jpg "BAM Converter: Palette Dialog")](../images/ni-bam-converter-frames-palette.png)
+[![BAM Converter: Palette Dialog](preview/ni-bam-converter-frames-palette.jpg "BAM Converter: Palette Dialog")](images/ni-bam-converter-frames-palette.png)
 
 Hover with your mouse cursor of a palette entry to see information about it in the `Information` section at the top right. You can also select a palette entry to modify its color. You can do it in the `Color` section on the center right.
 If you are not satisfied with the palette at all you can also import an external palette by clicking on `External palette` and selecting `Load palette...`. You can restore the original palette if needed by selecting `Clear palette` instead.
@@ -81,7 +81,7 @@ With the `Compression type` you can select a specific PVRZ compression type used
 <a name="the-cycles-tab" />
 ## The Cycles Tab
 
-[![BAM Converter: Cycles Tab](../preview/ni-bam-converter-cycles.jpg "BAM Converter: Cycles Tab")](../images/ni-bam-converter-cycles.png)
+[![BAM Converter: Cycles Tab](preview/ni-bam-converter-cycles.jpg "BAM Converter: Cycles Tab")](images/ni-bam-converter-cycles.png)
 
 The `Cycles` tab is divided into three main sections:
 
@@ -95,7 +95,7 @@ The top-right section can be used to automate simple cycle-related tasks. The se
 <a name="the-preview-tab" />
 ## The Preview Tab
 
-[![BAM Converter: Preview Tab](../preview/ni-bam-converter-preview.jpg "BAM Converter: Preview Tab")](../images/ni-bam-converter-preview.png)
+[![BAM Converter: Preview Tab](preview/ni-bam-converter-preview.jpg "BAM Converter: Preview Tab")](images/ni-bam-converter-preview.png)
 
 As the name suggests this tab allows you to preview the final result of the current BAM configuration, which includes the current state of frames made in the `Frames` tab, current cycle definitions and applied post-processing filters described in the [next chapter](#the-post-processing-tab).
 
@@ -107,7 +107,7 @@ At the bottom you can choose which animation cycle to play back. You can also br
 <a name="the-post-processing-tab" />
 ## The Post-Processing Tab
 
-[![BAM Converter: Pre-Processing Tab](../preview/ni-bam-converter-filters.jpg "BAM Converter: Pre-Processing Tab")](../images/ni-bam-converter-filters.png)
+[![BAM Converter: Pre-Processing Tab](preview/ni-bam-converter-filters.jpg "BAM Converter: Pre-Processing Tab")](images/ni-bam-converter-filters.png)
 
 In addition to defining frames and cycles which are directly stored in the BAM resulting file you can also influence several aspects of the graphics data itself. This tab allows you to select one or more filters which fall into either of the broad categories `Color filter`, `Transformation filter` or `Output filter`.
 
@@ -179,7 +179,7 @@ Pressing the `BAM session` button opens a list of two options:
 <a name="options" />
 #### Options
 
-[![BAM Converter: Options Dialog](../preview/ni-bam-converter-options.jpg "BAM Converter: Options Dialog")](../images/ni-bam-converter-options.png)
+[![BAM Converter: Options Dialog](preview/ni-bam-converter-options.jpg "BAM Converter: Options Dialog")](images/ni-bam-converter-options.png)
 
 `Options...` opens an Options dialog where you can define a number of global settings affecting the BAM generation process in one way or another. 
 

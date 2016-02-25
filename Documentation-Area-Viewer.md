@@ -12,7 +12,7 @@
 <a name="overview" />
 ## Overview
 
-[![Area Viewer: Zoomed-out map](../preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](../images/area-viewer-auto-fit.jpg)<br />
+[![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)<br />
 *BG2 Docks at day in the Area Viewer using "Auto-fit" zoom with all available layers enabled*
 
 The Area Viewer can be used to create a graphical representation of a map with any of its content, such as actors, regions, door and wall polygons, or optionally display search, height or light maps as semi-transparent overlays. You can choose specific daylight conditions, enable time schedules or display still or animated (water) overlays.
@@ -47,13 +47,13 @@ Below the controls panel you can find the `Information` panel. It provides addit
 
 The `Visual State` section provides options applied to the map as a whole. With the `Time` button you can select a specific time of day. The map will automatically adapt the lighting conditions when needed or even display a separate night map if available. If `Enable time schedules` is active it will also update the visibility of certain map elements at a specific time, such as actors or ambient sounds.
 
-[![Area Viewer: At Day](../preview/area-viewer-day.jpg "Area Viewer: At Day")](../images/area-viewer-day.jpg)<br />
+[![Area Viewer: At Day](preview/area-viewer-day.jpg "Area Viewer: At Day")](images/area-viewer-day.jpg)<br />
 *Map by day.*
 
-[![Area Viewer: At Dawn/Dusk](../preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](../images/area-viewer-dawn.jpg)<br />
+[![Area Viewer: At Dawn/Dusk](preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](images/area-viewer-dawn.jpg)<br />
 *Map at dusk or dawn.*
 
-[![Area Viewer: At Night](../preview/area-viewer-night.jpg "Area Viewer: At Night")](../images/area-viewer-night.jpg)<br />
+[![Area Viewer: At Night](preview/area-viewer-night.jpg "Area Viewer: At Night")](images/area-viewer-night.jpg)<br />
 *Map at night (using separate night map).*
 
 With the `Draw closed` checkbox you can control whether to display open or closed doors. The term `door` is used very loosely in this context. A number of maps are making use of doors in very creative ways (e.g. for displaying the evil/good challenge room designs on the BG2 Pocket Plane map).
@@ -123,7 +123,7 @@ Door polygons are displayed as light purple polygons. These objects are defined 
 **Wall Polygons**
 Wall polygons are displayed as green polygons. These objects define how objects behind it are covered. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a wall polygon opens its associated `Wall polygon` structure from the WED resource.
 
-[![Area Viewer: Active Layers](../preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](../images/area-viewer-layers.jpg)<br />
+[![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)<br />
 *BG2 "Docks" map with many active layers.*
 
 
@@ -131,9 +131,9 @@ Wall polygons are displayed as green polygons. These objects define how objects 
 #### Mini Maps Section
 
 Areas in Infinity Engine games are always accompanied by small maps that define walkable areas, lighting conditions and relative heights. These maps can be blended into the current map by using one of the available options:
-- `Display search map` - Defines walkable and blocked areas. Also defines the footstep sounds for walkable areas. ([Example screenshot](../images/area-viewer-search-map.jpg))
-- `Display light map` - Defines whether a region is shadowed or not. It also affects the Hide in Shadows ability of thieves and rangers. ([Example screenshot](../images/area-viewer-light-map.jpg))
-- `Display height map` - Controls the vertical offset character animations are rendered on the map to simulate the effect of different heights. ([Example screenshot](../images/area-viewer-height-map.jpg))
+- `Display search map` - Defines walkable and blocked areas. Also defines the footstep sounds for walkable areas. ([Example screenshot](images/area-viewer-search-map.jpg))
+- `Display light map` - Defines whether a region is shadowed or not. It also affects the Hide in Shadows ability of thieves and rangers. ([Example screenshot](images/area-viewer-light-map.jpg))
+- `Display height map` - Controls the vertical offset character animations are rendered on the map to simulate the effect of different heights. ([Example screenshot](images/area-viewer-height-map.jpg))
 
 You can only select one map at a time. The map opacity can be modified in the [`Area Viewer Settings`](#area-viewer-settings).
 
@@ -156,7 +156,7 @@ The single button of the third group ([[images/area-viewer-button-export.png]]) 
 <a name="area-viewer-settings" />
 #### Area Viewer Settings
 
-[![Area Viewer: Settings Dialog](../preview/area-viewer-settings-dialog.jpg "Area Viewer: Settings Dialog")](../images/area-viewer-settings-dialog.png)
+[![Area Viewer: Settings Dialog](preview/area-viewer-settings-dialog.jpg "Area Viewer: Settings Dialog")](images/area-viewer-settings-dialog.png)
 
 In the Settings dialog you can define the behavior of the Area Viewer and some of its elements.
 

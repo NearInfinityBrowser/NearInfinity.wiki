@@ -67,7 +67,7 @@ This option will add the currently opened game to the bookmark list. You can spe
 <a name="edit-bookmarks" />
 ##### Edit bookmarks...
 
-[![Bookmark Editor](../preview/ni-bookmark-editor.jpg "Bookmark Editor")](../images/ni-bookmark-editor.png)
+[![Bookmark Editor](preview/ni-bookmark-editor.jpg "Bookmark Editor")](images/ni-bookmark-editor.png)
 
 Opens a simple bookmark editor. It allows you to remove bookmarked games, change their names or move their position in the bookmark list.
 

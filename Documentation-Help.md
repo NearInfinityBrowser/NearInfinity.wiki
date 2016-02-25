@@ -28,7 +28,7 @@ Displays the licence text for third-party libraries used by Near Infinity.
 <a name="update-settings" />
 #### Update Settings...
 
-[![Update Settings](../preview/ni-updater-settings.jpg "Update Settings")](../images/ni-updater-settings.png)
+[![Update Settings](preview/ni-updater-settings.jpg "Update Settings")](images/ni-updater-settings.png)
 
 Opens a dialog where you can configure Update settings.
 

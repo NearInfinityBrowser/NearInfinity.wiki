@@ -137,19 +137,19 @@ Allows you to choose how to render the graphical user interface (GUI) of Near In
 
 **Examples:**
 
-[![Look and Feel: Metal](../preview/gui-scheme-metal.jpg "Look and Feel: Metal")](../images/gui-scheme-metal.png)<br />
+[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)<br />
 *Look & Feel: Metal*
 
-[![Look and Feel: Nimbus](../preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](../images/gui-scheme-nimbus.png)<br />
+[![Look and Feel: Nimbus](preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](images/gui-scheme-nimbus.png)<br />
 *Look & Feel: Nimbus*
 
-[![Look and Feel: CDE/Motif](../preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](../images/gui-scheme-motif.png)<br />
+[![Look and Feel: CDE/Motif](preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](images/gui-scheme-motif.png)<br />
 *Look & Feel: CDE/Motif*
 
-[![Look and Feel: Windows](../preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](../images/gui-scheme-native-windows.png)<br />
+[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)<br />
 *Look & Feel: Native (Windows)*
 
-[![Look and Feel: Mac OS X](../preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](../images/gui-scheme-native-osx.png)<br />
+[![Look and Feel: Mac OS X](preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](images/gui-scheme-native-osx.png)<br />
 *Look & Feel: Native (Mac OS X)*
 
 
