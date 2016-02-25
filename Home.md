@@ -9,7 +9,7 @@
 <a name="what-is-near-infinity" />
 ## What is Near Infinity?
 
-Near Infinity (or short: NI) is an open source browser and editor for resources of [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) games, such as [Baldur's Gate](https://en.wikipedia.org/wiki/Baldur's_Gate), [Icewind Dale](https://en.wikipedia.org/wiki/Icewind_Dale) or [Planescape Torment](https://en.wikipedia.org/wiki/Planescape:_Torment). It has been written in [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) and can therefore be uses on any platform supported by Java, which includes Windows, Mac OS X and Linux. The source code is licensed under the [GNU Lesser General Public License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
+Near Infinity (or short: NI) is an open source browser and editor for resources of [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) games, such as [Baldur's Gate](https://en.wikipedia.org/wiki/Baldur's_Gate), [Icewind Dale](https://en.wikipedia.org/wiki/Icewind_Dale) or [Planescape Torment](https://en.wikipedia.org/wiki/Planescape:_Torment). It has been written in [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) and can therefore be used on any platform supported by Java, which includes Windows, Mac OS X and Linux. The source code is licensed under the [GNU Lesser General Public License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
 
 
 <a name="features-overview" />
