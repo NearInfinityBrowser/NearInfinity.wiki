@@ -1,4 +1,5 @@
 1. <a href="#about-near-infinity">About Near Infinity</a>
+1. <a href="#near-infinity-wiki">Near Infinity Wiki</a>
 1. <a href="#near-infinity-license">Near Infinity License</a>
 1. <a href="#third-party-licenses">Third-party Licenses</a>
 1. <a href="#update-settings">Update Settings...</a>
@@ -11,6 +12,14 @@
 #### About Near Infinity
 
 Displays information about Near Infinity. It includes current version, links to relevant sites, the original author, contributors and license information.
+
+
+<a name="near-infinity-wiki" />
+#### Near Infinity Wiki
+
+Opens this Wiki in your default web browser.
+
+**Shortcut:** `F1`
 
 
 <a name="near-infinity-license" />
