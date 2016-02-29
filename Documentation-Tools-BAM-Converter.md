@@ -52,7 +52,7 @@ On the right side you can see two regions labeled `Frame x` and `Quick Preview`.
 
 The `Quick Preview` can give you a visual representation of the selected frame, including its center position. 
 
-The `Frame x` section provides information about the selected frame's dimension and allows you to inspect or modify its center position. If you selected `Legacy (v1)` in the `BAM Version` field of the Output options you can also choose whether to compress the frame. (***Hint:** You can define the center position of multiple frames at once by selecting more than one frame from the list and enter the desired values. You can also prepend the values by `++` or `--` to move the center coordinates for each frame in positive or negative directions by the specified amount.*)
+The `Frame x` section provides information about the selected frame's dimension and allows you to inspect or modify its center position. If you selected `Legacy (v1)` in the `BAM Version` field of the Output options you can also choose whether to compress the frame. *(**Hint:** You can define the center position of multiple frames at once by selecting more than one frame from the list and enter the desired values. You can also prepend the values by `++` or `--` to move the center coordinates for each frame in positive or negative directions by the specified amount.)*
 
 
 <a name="output-options" />
