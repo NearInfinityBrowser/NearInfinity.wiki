@@ -62,14 +62,14 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 - [Official branch](https://github.com/NearInfinityBrowser/NearInfinity/) *(may not be up to date)*
 
 **Original version:**
-- [Website](http://www.idi.ntnu.no/~joh/ni/) *(for educational purposes only)*
+- [Website](http://www.idi.ntnu.no/~joh/ni/) *(for educational purposes)*
 
 **Related links:**
-- [Topic on Spellhold Studios](http://www.shsforums.net/topic/45358-nearinfinity/)
-- [Topic on Beamdog Forums](https://forums.beamdog.com/discussion/30593/new-versions-of-nearinfinity-available/)
+- [Discussion on Spellhold Studios](http://www.shsforums.net/topic/45358-nearinfinity/)
+- [Discussion on Beamdog Forums](https://forums.beamdog.com/discussion/30593/new-versions-of-nearinfinity-available/)
 - [Discussion on PPG Forums](http://forums.pocketplane.net/index.php/board,85.0.html) *(outdated)*
 - [Infinity Engine Structures Description Project](http://gibberlings3.net/iesdp/) (IESDP) - Provides useful information about Infinity Engine resources.
-- [IESDP Updates and Info category at the G3 Forums](http://gibberlings3.net/forums/index.php?showforum=54) - Another source of useful information that may not have been added to IESDP yet.
+- [IESDP Updates and Info category at the G3 Forums](http://gibberlings3.net/forums/index.php?showforum=54) - Another source of useful information that may not have been added to the IESDP yet.
 
 
 <a name="credits" />
