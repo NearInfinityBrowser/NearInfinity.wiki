@@ -16,7 +16,7 @@
 <a name="overview" />
 ## Overview
 
-The BAM Converter is a sophisticated tool to create new BAM animations or modify existing BAM resources. It can import and output all BAM variants supported by Infinity Engine games, which includes uncompressed `BAM V1`, compressed `BAMC` and the new `BAM V2` format.
+The BAM Converter is a sophisticated tool to create new BAM animations or modify existing BAM resources. It can import and output all BAM variants supported by Infinity Engine games, which includes uncompressed `BAM V1`, compressed `BAMC` and the new `BAM V2` format. You can open it from `Tools menu -> Convert -> BAM Converter...` or, in the case of editing existing BAMs, use the `Edit BAM` button for selected BAM resources.
 
 The converter is divided into a number of selectable tabs. Each tab provides controls to create or modify specific aspects of BAM animations which are described in more detail in the following chapters.
 
