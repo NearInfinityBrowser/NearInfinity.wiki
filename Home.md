@@ -47,7 +47,7 @@ Near Infinity is still being actively developed. To keep it up to date you can m
 <a name="requirements" />
 ## Requirements
 
-Near Infinity has been written in Java. To run it you have to install a [Java Runtime Environment](http://www.java.com/en/download/) (JRE) on your system. Current Near Infinity releases require Java 6 or higher. It is highly recommended to install the 64-bit version of the JRE if you're running a 64-bit operating system as some features of Near Infinity require a lot of system or video memory.
+Near Infinity has been written in Java. To run it you have to install a [Java Runtime Environment](http://www.java.com/en/download/) (JRE) on your system. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install the 64-bit version of the JRE if you're running a 64-bit operating system as some features of Near Infinity require a lot of system or video memory.
 
 
 <a name="download-and-links" />
