@@ -22,3 +22,34 @@ This message may come up on Windows if Near Infinity can't create a registry key
 Navigate to the key `HKEY_CURRENT_USER\Software\JavaSoft` and check whether the key `Prefs` is present. If it is not then create a new key the same way as described before.
 
 ----
+
+<a name="the-game-is-not-properly-detected" />
+#### The game is not properly detected by NI. It displays "Unknown game" in the title bar or "Game Properties".
+
+NI checks for specific files or game resources to determine the correct game type. Detection may fail if specific files are not present (as not all of them are required to run the game), or available files are causing ambiguities.
+
+To make certain that a game is correctly detected you can check if the files needed for NI's detection routine are present:
+* **BG1:** Files `baldur.exe` and `Config.exe` exist (on Mac: File `movies/graphsim.mov` exists)
+* **BG1-TotSC:** BG1 detected and resource `DURLAG.MVE` exists
+* **Tutu:** File `bg1tutu.exe` exists
+* **BG2-SoA:** Files `baldur.exe` and `BGConfig.exe` exist
+* **BG2-ToB:** BG2-SoA detected and resource `SARADUSH.MVE` exists
+* **BGT:** BG2-SoA detected and resource `ARU000.ARE` exists
+* **IWD:** File `idmain.exe` exists and file `movies/howseer.wbm` does NOT exist
+* **IWD-HoW:** IWD detected and resource `HOWDRAG.MVE` exists
+* **IWD-TotLM:** IWD-HoW detected and resource `AR9715.ARE` exists
+* **IWD2:** Files `iwd2.exe` and `Data/Credits.mve` exist
+* **PST:** File `torment.exe` exists
+* **BG1-EE:** File `movies/bgenter.wbm` exists
+* **BG1-SoD:** File `movies/sodcin01.wbm` exists
+* **BG2-EE:** File `movies/pocketzz.wbm` exists
+* **EET:** Files `override/EET.flag` OR `data/eetTU00.bif` exist
+* **IWD-EE:** File `movies/howseer.wbm` exists
+
+Everything else is treated as "Unknown game" and uses basic BG2 compatibility by default.
+
+**Note:** "File" indicates a physical file on disk. "Resource" indicates a biffed file indexed by chitin.key or found in any of the override folders.
+
+Files are checked by existence only. To force detection of a specific game you can simply create empty files or copy over existing files and rename them accordingly.
+
+----
