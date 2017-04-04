@@ -1,19 +1,19 @@
-1. <a href="#overview">Overview</a>
-1. <a href="#the-frames-tab">The Frames Tab</a>
-  1. <a href="#the-frames-list">The Frames List</a>
-  1. <a href="#frame-information">Frame Information</a>
-  1. <a href="#output-options">Output Options</a>
-1. <a href="#the-cycles-tab">The Cycles Tab</a>
-1. <a href="#the-preview-tab">The Preview Tab</a>
-1. <a href="#the-post-processing-tab">The Post-Processing Tab</a>
-  1. <a href="#color-filters">Color Filters</a>
-  1. <a href="#transformation-filters">Transformation Filters</a>
-  1. <a href="#output-filters">Output Filters</a>
-1. <a href="#output-and-settings">Output and Settings</a>
-  1. <a href="#options">Options</a>
+1. [Overview](#overview)
+1. [The Frames Tab](#the-frames-tab)
+   1. [The Frames List](#the-frames-list)
+   1. [Frame Information](#frame-information)
+   1. [Output Options](#output-options)
+1. [The Cycles Tab](#the-cycles-tab)
+1. [The Preview Tab](#the-preview-tab)
+1. [The Post-Processing Tab](#the-post-processing-tab)
+   1. [Color Filters](#color-filters)
+   1. [Transformation Filters](#transformation-filters)
+   1. [Output Filters](#output-filters)
+1. [Output and Settings](#output-and-settings)
+   1. [Options](#options)
 
 
-<a name="overview" />
+[](overview)
 ## Overview
 
 The BAM Converter is a sophisticated tool to create new BAM animations or modify existing BAM resources. It can import and output all BAM variants supported by Infinity Engine games, which includes uncompressed `BAM V1`, compressed `BAMC` and the new `BAM V2` format. You can open it from `Tools menu -> Convert -> BAM Converter...` or, in the case of editing existing BAMs, use the `Edit BAM` button for selected BAM resources.
@@ -21,19 +21,19 @@ The BAM Converter is a sophisticated tool to create new BAM animations or modify
 The converter is divided into a number of selectable tabs. Each tab provides controls to create or modify specific aspects of BAM animations which are described in more detail in the following chapters.
 
 
-<a name="the-frames-tab" />
+[](the-frames-tab)
 ## The Frames Tab
 
 The `Frames` tab deals with anything frames-related and also provides controls for selecting the BAM output format, including options for the chosen BAM format.
 
 [![BAM Converter: Frames Tab](preview/ni-bam-converter-frames.jpg "BAM Converter: Frames Tab")](images/ni-bam-converter-frames.png)
 
-<a name="the-frames-list" />
+[](the-frames-list)
 #### The Frames List
 
 The frames list and related buttons on the left side controls the frames which are used to define animation sequences.
 
-The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.<br />
+The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.  
 **Note:** Both `Add...` options can only import frames to the frames list. Cycle definitions from selected BAM files or resources are ignored.
 
 `Import BAM file...` can be used to import full frames and cycle definitions from a selected BAM file. If frames or cycles have already been defined then a dialog lets you choose whether to append frames and cycles from the selected file or replace the whole content. `Import BAM resource...` lets you choose from a list of internal game resources instead.
@@ -45,7 +45,7 @@ The `Remove...` button provides a number of options how to remove frames from th
 The buttons on the right side can be used to manipulate the frames order. The "Up" button moves all selected frames up by one position. The "Down" button moves all selected frames down by one position.
 
 
-<a name="frame-information" />
+[](frame-information)
 #### Frame Information
 
 On the right side you can see two regions labeled `Frame x` and `Quick Preview`. 
@@ -55,7 +55,7 @@ The `Quick Preview` can give you a visual representation of the selected frame, 
 The `Frame x` section provides information about the selected frame's dimension and allows you to inspect or modify its center position. If you selected `Legacy (v1)` in the `BAM Version` field of the Output options you can also choose whether to compress the frame. (**Hint:** You can define the center position of multiple frames at once by selecting more than one frame from the list and enter the desired values. You can also prepend the values by `++` or `--` to move the center coordinates for each frame in positive or negative directions by the specified amount.)
 
 
-<a name="output-options" />
+[](output-options)
 #### Output Options
 
 This section allows you specify the BAM output format. Supported formats are `Legacy (v1)` and `PVRZ-based (v2)`.
@@ -78,7 +78,7 @@ The second BAM format is `PVRZ-based (v2)`. It allows you to export the current 
 With the `Compression type` you can select a specific PVRZ compression type used for the graphics data of the BAM. The button `?` next to the combobox provides a short summary of the pros and cons for each format. It is recommended to leave it at `Auto`.
 
 
-<a name="the-cycles-tab" />
+[](the-cycles-tab)
 ## The Cycles Tab
 
 [![BAM Converter: Cycles Tab](preview/ni-bam-converter-cycles.jpg "BAM Converter: Cycles Tab")](images/ni-bam-converter-cycles.png)
@@ -92,7 +92,7 @@ The `Cycle x` section at the bottom of the converter can be used to add, remove 
 The top-right section can be used to automate simple cycle-related tasks. The section offers action for selected cycles only or all cycles at once. You can also select the `Quick Preview` tab to make it easier adding the right frames to the selected cycle in the `Cycle x` section at the bottom of the window.
 
 
-<a name="the-preview-tab" />
+[](the-preview-tab)
 ## The Preview Tab
 
 [![BAM Converter: Preview Tab](preview/ni-bam-converter-preview.jpg "BAM Converter: Preview Tab")](images/ni-bam-converter-preview.png)
@@ -104,7 +104,7 @@ The controls at the top of the window let you control how to preview animations.
 At the bottom you can choose which animation cycle to play back. You can also browse through every frame with the `Frame` forward/back buttons. The `Play` and `Stop` buttons can be used to start or stop the playback of the animation respectively.
 
 
-<a name="the-post-processing-tab" />
+[](the-post-processing-tab)
 ## The Post-Processing Tab
 
 [![BAM Converter: Pre-Processing Tab](preview/ni-bam-converter-filters.jpg "BAM Converter: Pre-Processing Tab")](images/ni-bam-converter-filters.png)
@@ -114,7 +114,7 @@ In addition to defining frames and cycles which are directly stored in the resul
 Each filter added to the list can be moved up or down to achieve the desired effect. A short filter description is displayed in the `Filter Description` section below the filter list. Many filters also provide their own controls which can be accessed in the `Filter Settings` section on the right side. The `Quick Preview` section shows you the cumulative result of this and all previous filters.
 
 
-<a name="color-filters" />
+[](color-filters)
 #### Color Filters
 
 Filters of this category can only alter the visual appearance of graphics data without making any changes to frame or cycle configurations.
@@ -130,7 +130,7 @@ Filters of this category can only alter the visual appearance of graphics data w
 **Note:** For the majority of these filter you can select palette entries to exclude from being modified if you selected `Legacy (v1)` as BAM output format.
 
 
-<a name="transformation-filters" />
+[](transformation-filters)
 #### Transformation Filters
 
 Filters of this category allow you to change properties of the frames themselves, which includes size or layout.
@@ -144,7 +144,7 @@ Filters of this category allow you to change properties of the frames themselves
 **Note:** All of these filters allow you to adjust center positions accordingly.
 
 
-<a name="output-filters" />
+[](output-filters)
 #### Output Filters
 
 This category contains only two filters:
@@ -156,7 +156,7 @@ This category contains only two filters:
 **Note:** Output filters will always be processed last regardless of current filter position.
 
 
-<a name="output-and-settings" />
+[](output-and-settings)
 ## Output and Settings
 
 Last but not least, let's talk about the row of buttons at the bottom of the converter.
@@ -165,18 +165,18 @@ The `Cancel` button should be self-explanatory. It cancels the whole BAM creatio
 
 With the `Save output file...` button you can finally generate the resulting BAM file based on the current BAM configuration.
 
-The checkbox `Close dialog after conversion` should be self-explanatory as well. Selecting it causes the converter to close automatically after saving the resulting BAM file.<br />
+The checkbox `Close dialog after conversion` should be self-explanatory as well. Selecting it causes the converter to close automatically after saving the resulting BAM file.  
 **Caution:** You will lose the whole BAM configuration if you enable this option.
 
 With the `Options...` button you can open the [BAM Converter Options](#options). It is explained in more detail in the next chapter.
 
 Pressing the `BAM session` button opens a list of two options:
 - `Export session...` allows you to export the current BAM configuration into a human-readable INI file. The stored data includes the list of frames and their center coordinates, cycle definitions and post-processing filters. A selection dialog allows you to skip one or more of these options.
-- `Import session...` allows you to import BAM data from a specified INI file. You can import frames, their center coordinates, cycle definition and post-processing filters. Old data in the converter will be overwritten.<br />
+- `Import session...` allows you to import BAM data from a specified INI file. You can import frames, their center coordinates, cycle definition and post-processing filters. Old data in the converter will be overwritten.  
 **Hint:** Skipping certain elements from importing allows you, for example, to clone frame coordinates, cycle definitions and/or post-processing filters for another set of previously added frames.
 
 
-<a name="options" />
+[](options)
 #### Options
 
 [![BAM Converter: Options Dialog](preview/ni-bam-converter-options.jpg "BAM Converter: Options Dialog")](images/ni-bam-converter-options.png)

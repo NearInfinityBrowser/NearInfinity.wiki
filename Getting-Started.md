@@ -1,12 +1,12 @@
-1. <a href="#installing-near-infinity">Installing Near Infinity</a>
-  1. <a href="#building-near-infinity-manually">Building Near Infinity manually</a>
-1. <a href="#starting-near-infinity">Starting Near Infinity</a>
-1. <a href="#first-steps">First Steps</a>
-  1. <a href="#how-to-navigate-to-resources">How to Navigate to Resources</a>
-  1. <a href="#how-to-edit-resources">How to Edit Resources</a>
-  1. <a href="#how-to-search-for-resources">How to Search for Resources</a>
+1. [Installing Near Infinity](#installing-near-infinity)
+   1. [Building Near Infinity manually](#building-near-infinity-manually)
+1. [Starting Near Infinity](#starting-near-infinity)
+1. [First Steps](#first-steps)
+   1. [How to Navigate to Resources](#how-to-navigate-to-resources)
+   1. [How to Edit Resources](#how-to-edit-resources)
+   1. [How to Search for Resources](#how-to-search-for-resources)
 
-<a name="installing-near-infinity" />
+[](installing-near-infinity)
 ## Installing Near Infinity
 
 Near Infinity doesn't have to be installed. You can simply put the file `NearInfinity.jar` into a folder of your choice. For ease of use you can put it directly into the root folder of your game installation. That way you don't have to manually select which game to open as described in the chapter [First steps](#first-steps).
@@ -14,7 +14,7 @@ Near Infinity doesn't have to be installed. You can simply put the file `NearInf
 A [Java Runtime Environment](http://www.java.com/en/download/) (JRE) is needed to run it, however. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install a 64-bit JRE if you're running a 64-bit operating system.
 
 
-<a name="building-near-infinity-manually" />
+[](building-near-infinity-manually)
 #### Building Near Infinity manually
 
 You can also build Near Infinity from source by yourself. That way you can use the latest features without having to wait for the next official release.
@@ -33,7 +33,7 @@ ant
 That's it. After a successful building process you should find the resulting `NearInfinity.jar` in the same folder.
 
 
-<a name="starting-near-infinity" />
+[](starting-near-infinity)
 ## Starting Near Infinity
 
 Simply double click on `NearInfinity.jar` in your file manager or select "Open" from the context menu for that file.
@@ -44,7 +44,7 @@ java -jar NearInfinity.jar
 ```
 
 
-<a name="first-steps" />
+[](first-steps)
 ## First Steps
 
 If you placed `NearInfinity.jar` somewhere outside of your game's root folder Near Infinity will open a dialog where you have to select the file `chitin.key` from the game's root folder if you start it for the first time. This step is automatically taken care for you if you started `NearInfinity.jar` from the game's root folder.
@@ -52,7 +52,7 @@ If you placed `NearInfinity.jar` somewhere outside of your game's root folder Ne
 After you have successfully selected a game you should see a navigation bar at the left side containing a number of folders called `ARE`, `BAM`, `BCS`, and so on. You should also see the game name in Near Infinity's window title.
 
 
-<a name="how-to-navigate-to-resources" />
+[](how-to-navigate-to-resources)
 #### How to Navigate to Resources
 
 The most direct way to select a game resource is by using the navigation bar on the left side. Internal resources are filtered by type while resources added by mods can be found in a folder named `override` or spread out over the type folders. You can change how overridden files are filtered by [`Options Menu->Show Override Files`](Documentation-Options#show-override-files).
@@ -70,7 +70,7 @@ To search for certain string references used in dialogs or descriptions you can 
 The [`Search Menu->Extended search...`](Documentation-Search#extended-search) allows you to search for one or more keywords or values in any given field of structured resources.
 
 
-<a name="how-to-edit-resources" />
+[](how-to-edit-resources)
 #### How to Edit Resources
 
 There are several ways to edit game resources depending on the resource type. For structured resources (such as `ARE`, `CRE`, `EFF`, `GAM`, `ITM`, `SPL`, `STO`, or `WED`) Near Infinity provides an [`Edit` tab](Documentation#the-edit-tab) where you can edit resources on a high abstraction level, as well as a [`Raw` tab](Documentation#the-raw-tab) where you can edit resources on binary level without restrictions. Text-based resources (such as `2DA`, `BCS` or `IDS`) can usually be edited in a text editor or a specialized version of it.
@@ -80,7 +80,7 @@ Sometimes editing capabilities are not very obvious like it is the case for grap
 Near Infinity is also able to view and edit files of unknown or unsupported format. In this case you can edit them on binary level in the `Raw` tab or edit them as text in the `Edit` tab. Be careful when using the text editor though. Binary files will most likely be corrupted if you attempt to edit them in that way. For that reason you have to activate the `Edit` tab manually if you want to use it.
 
 
-<a name="how-to-search-for-resources" />
+[](how-to-search-for-resources)
 #### How to Search for Resources
 
 Near Infinity provides many options to search for resources. Many of them are described in more detail in the [`Search Menu` Documentation](Documentation-Search) while others are accessible from the opened resource files themselves. This chapter deals with searching for resource references.

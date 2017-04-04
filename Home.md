@@ -1,18 +1,18 @@
 [[images/ni-logo-text.png|alt=Near Infinity logo]]
 
-1. <a href="#what-is-near-infinity">What is Near Infinity?</a>
-1. <a href="#features-overview">Features Overview</a>
-1. <a href="#requirements">Requirements</a>
-1. <a href="#download-and-links">Download and Links</a>
-1. <a href="#credits">Credits</a>
+1. [What is Near Infinity?](#what-is-near-infinity)
+1. [Features Overview](#features-overview)
+1. [Requirements](#requirements)
+1. [Download and Links](#download-and-links)
+1. [Credits](#credits)
 
-<a name="what-is-near-infinity" />
+[](what-is-near-infinity)
 ## What is Near Infinity?
 
 Near Infinity (or short: NI) is an open source browser and editor for resources of [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) games, such as [Baldur's Gate](https://en.wikipedia.org/wiki/Baldur's_Gate), [Icewind Dale](https://en.wikipedia.org/wiki/Icewind_Dale) or [Planescape Torment](https://en.wikipedia.org/wiki/Planescape:_Torment). It has been written in [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) and can therefore be used on any platform supported by Java, which includes Windows, Mac OS X and Linux. The source code is licensed under the [GNU Lesser General Public License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
 
 
-<a name="features-overview" />
+[](features-overview)
 ## Features Overview
 
 Near Infinity can be used to browse through all available resource types supported by the [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games). It also provides editing capabilities for the majority of resource types.
@@ -44,13 +44,13 @@ Near Infinity and all of its features are platform independent and can therefore
 Near Infinity is still being actively developed. To keep it up to date you can make use of the [Update Check](Documentation-Help#check-for-updates) feature.
 
 
-<a name="requirements" />
+[](requirements)
 ## Requirements
 
 Near Infinity has been written in Java. To run it you have to install a [Java Runtime Environment](http://www.java.com/en/download/) (JRE) on your system. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install the 64-bit version of the JRE if you're running a 64-bit operating system as some features of Near Infinity require a lot of system or video memory.
 
 
-<a name="download-and-links" />
+[](download-and-links)
 ## Download and Links
 
 **Download:**
@@ -72,7 +72,7 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 - [IESDP Updates and Info category at the G3 Forums](http://gibberlings3.net/forums/index.php?showforum=54) - Another source of useful information that may not have been added to the IESDP yet.
 
 
-<a name="credits" />
+[](credits)
 ## Credits
 
 Near Infinity &copy; 2001-2005 by Jon Olav Hauglid.
