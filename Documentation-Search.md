@@ -33,4 +33,4 @@ This search dialog allows you to filter resources by a multitude of keywords or 
 [](text-search)
 #### Text search
 
-Provides a  simple text search for the resource types `2DA`, `BCS`, `DLG`, `IDS` and `INI`. You can choose whether to match whole words, case-sensitively or regular expressions.
+Provides a  simple text search for the resource types `2DA`, `BCS`, `DLG`, `IDS`, `INI` and `LUA`. You can choose whether to match whole words, case-sensitively or regular expressions.

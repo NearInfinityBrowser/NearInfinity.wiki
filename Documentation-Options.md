@@ -1,13 +1,13 @@
 1. [Backup on Save](#backup-on-save)
 1. [Ignore Override](#ignore-override)
 1. [Ignore Read Errors](#ignore-read-errors)
+1. [Show Unknown Resource Types](#show-unknown-resource-types)
 1. [Show Hex Offsets](#show-hex-offsets)
-1. [Autocheck BCS](#autocheck-bcs)
 1. [Autocheck for Overrides](#autocheck-for-overrides)
-1. [Interactive Script Names](#interactive-script-names)
 1. [Show StrRefs in View Tabs](#show-strrefs-in-view-tabs)
 1. [Show Icons in DLG Tree Viewer](#show-icons-in-dlg-tree-viewer)
 1. [Show Colored Blocks in Raw Tabs](#show-colored-blocks-in-raw-tabs)
+1. [Script Compiler](#script-compiler)
 1. [Text Editor](#text-editor)
 1. [Show ResourceRefs As](#show-resourcerefs-as)
 1. [Show Override Files](#show-override-files)
@@ -38,28 +38,22 @@ This option instructs Near Infinity to ignore any files found in the override fo
 Enable this option to prevent displaying error message dialogs when you attempt to open corrupted or unreadable resources. Error message will be displayed in the status bar instead.
 
 
+[](show-unknown-resource-types)
+#### Show Unknown Resource Types
+
+Enable this option if you want to see resources with invalid filenames or resource types that are not supported by the current game or not (yet) recognized by Near Infinity at all.
+
+
 [](show-hex-offsets)
 #### Show Hex Offsets
 
 This option adds a third column to structured resources in the "Edit" tab which displays the absolute offsets for each data field.
 
 
-[](autocheck-bcs)
-#### Autocheck BCS
-
-Enabling this option instructs Near Infinity to automatically check each opened BCS resource for errors.
-
-
 [](autocheck-for-overrides)
 #### Autocheck for Overrides
 
 This option instructs Near Infinity to check whether resources have been overridden each time a resource has been requested. If this option has been disabled then Near Infinity will only check for the existence of overridden resources after [opening a new game](Documentation-Game#open-game) or [refreshing the resource tree](Documentation-Game#refresh-tree).
-
-
-[](interactive-script-names)
-#### Interactive Script Names
-
-If this option is enabled you can right-click on creature or area references to open the associated resource in Near Infinity.
 
 
 [](show-strrefs-in-view-tabs)
@@ -79,12 +73,16 @@ This option controls whether to show small graphical icons in front of state or 
 With this option you can control whether data structures are colored in Raw tabs of structured resources.
 
 
+[](script-compiler)
+#### Script Compiler
+
+- **Autocheck BCS** Enabling this option instructs Near Infinity to automatically check each opened BCS resource for errors.
+- **Show more compiler warnings** With this option enabled the script compiler will generate an additional set of less severe warning messages.
+
+
 [](text-editor)
 #### Text Editor
 
-- **Show Symbols**
-  - **Show Spaces and Tabs** displays special symbols to identify spaces and tabs in the text editor.
-  - **Show End of Line** displays special symbols for line breaks.
 - **Tab Settings**
   - **Emulate Tabs with Spaces** determines whether tabs are converted into a number of spaces instead.
   - **Expand by 2/4/8 spaces** defines the size of a single tab in number of spaces. If you have enabled `Emulate Tabs with Spaces` the tab will be converted into that number of spaces automatically.
@@ -96,10 +94,16 @@ With this option you can control whether data structures are colored in Raw tabs
   - **Enable Automatic Indentation** determines whether decompiled BCS or BS resources are automatically indented for better readability.
 - **Misc. Resource Types**
   - **Color Scheme for GLSL** allows you to choose a syntax highlighting scheme of your choice for GLSL files which are only available in Enhanced Edition games.
+  - **Color Scheme for LUA** allows you to choose a syntax highlighting scheme of your choice for LUA files which are only available in Enhanced Edition games.
   - **Color Scheme for SQL** allows you to choose a syntax highlighting scheme of your choice for SQL files which are only available in Enhanced Edition games.
+  - **Color Scheme for text strings** allows you to choose a simple syntax highlighting scheme of your choice for text strings from the dialog.tlk.
   - **Enable Syntax Highlighting for GLSL** enables or disables syntax highlighting for GLSL resources.
+  - **Enable Syntax Highlighting for LUA** enables or disables syntax highlighting for LUA resources.
   - **Enable Syntax Highlighting for SQL** enables or disables syntax highlighting for SQL resources.
+  - **Enable Syntax Highlighting for text strings** enables or disables syntax highlighting for text strings from the dialog.tlk.
   - **Enable Code Folding for GLSL** enables or disables the code folding feature for GLSL resources. With this feature you can hide or unhide blocks of code for better readability.
+- **Show Spaces and Tabs** displays special symbols to identify spaces and tabs in the text editor.
+- **Show End of Line** displays special symbols for line breaks.
 - **Show Highlighted Current Line:** If enabled text resources display a different background color for the line containing the text cursor.
 - **Show Line Numbers** displays line numbers on the left margin of the opened text file if enabled.
 

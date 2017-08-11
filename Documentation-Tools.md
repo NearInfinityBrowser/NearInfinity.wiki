@@ -39,6 +39,8 @@ This option scans the game for empty BIFF files and removes nonexisting BIFF ref
 
 **Caution:** Don't use this feature without a reason. It will make permanent changes to your `chitin.key`.
 
+**Note:** This option is currently not available.
+
 
 [](check)
 #### Check

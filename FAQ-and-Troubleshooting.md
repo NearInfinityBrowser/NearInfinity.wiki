@@ -44,6 +44,7 @@ To make certain that a game is correctly detected you can check if the files nee
 * **BG2-EE:** File `movies/pocketzz.wbm` exists
 * **EET:** Files `override/EET.flag` OR `data/eetTU00.bif` exist
 * **IWD-EE:** File `movies/howseer.wbm` exists
+* **PST-EE:** Files `data/MrtGhost.bif`, `data/shaders.bif` exist AND *engine_mode* in `engine.lua` is set to 3.
 
 Everything else is treated as "Unknown game" and uses basic BG2 compatibility by default.
 

@@ -7,19 +7,19 @@
 ## Edit Menu
 
 [](dialog-tlk)
-#### Dialog.tlk
+#### String table
 
-With this option you can open the `Dialog.tlk` of the game. In Enhanced Edition games you can control via [`Options->TLK Language (EE only)`](Documentation-Options#tlk-language) which version to open.
+With this option you can open a string editor for the `Dialog.tlk` and female `DialogF.tlk` (if available). In Enhanced Edition games you can control via [`Options->TLK Language (EE only)`](Documentation-Options#tlk-language) which version to open.
 
-The `DialogF.tlk` option opens the TLK file for female strings which is only available for certain games languages.
+The editor allows you to add new strings, delete or edit existing entries. It is also possible to export all strings as simple text file or in the [WeiDU](http://www.weidu.org/%7Ethebigg/README-WeiDU.html#sec2) TRA format.
 
 **Shortcut:** `Ctrl+S` (Mac OS X: `Command+S`)
 
 
 [](baldur-ini)
-#### baldur.ini
+#### baldur.ini / baldur.lua
 
-Opens the `baldur.ini` (`icewind.ini`, `icewind2.ini` or `torment.ini`) in a text editor.
+Opens the `baldur.ini` (`icewind.ini`, `icewind2.ini` or `torment.ini`) in a text editor. In Enhanced Edition games it will open the `baldur.lua` file instead.
 
 
 [](var-var)

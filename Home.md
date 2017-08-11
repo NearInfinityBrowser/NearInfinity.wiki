@@ -35,6 +35,7 @@ Near Infinity and all of its features are platform independent and can therefore
 - [Icewind Dale: Enhanced Edition](https://en.wikipedia.org/wiki/Icewind_Dale:_Enhanced_Edition)
 - [Icewind Dale II](https://en.wikipedia.org/wiki/Icewind_Dale_II)
 - [Planescape: Torment](https://en.wikipedia.org/wiki/Planescape:_Torment)
+- [Planescape Torment: Enhanced Edition](https://en.wikipedia.org/wiki/Planescape:_Torment#Enhanced_Edition_.282017.29)
 
 **Supported game variants:**
 - [BG1Tutu](http://www.pocketplane.net/tutu) / [EasyTutu](http://usoutpost31.com/easytutu/)
@@ -68,7 +69,7 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 - [Discussion on Spellhold Studios](http://www.shsforums.net/topic/45358-nearinfinity/)
 - [Discussion on Beamdog Forums](https://forums.beamdog.com/discussion/30593/new-versions-of-nearinfinity-available/)
 - [Discussion on PPG Forums](http://forums.pocketplane.net/index.php/board,85.0.html) *(outdated)*
-- [Infinity Engine Structures Description Project](http://gibberlings3.net/iesdp/) (IESDP) - Provides useful information about Infinity Engine resources.
+- [Infinity Engine Structures Description Project](https://gibberlings3.github.io/iesdp/) (IESDP) - Provides useful information about Infinity Engine resources.
 - [IESDP Updates and Info category at the G3 Forums](http://gibberlings3.net/forums/index.php?showforum=54) - Another source of useful information that may not have been added to the IESDP yet.
 
 
