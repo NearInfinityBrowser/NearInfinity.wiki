@@ -48,8 +48,13 @@
 
 ----
 
-[![Extended Search](preview/gallery-ni-search-extended.jpg "Extended Search")](images/ni-search-extended.png)  
-*The Extended Search allows you to filter resources by a multitude of keywords or values. In the case above only items of the category "Small Swords" with an enchantment level of 2 up to 6 in the price range of 0 - 1000 gold are listed. The `Custom Filters` option lets you also search for one or more fields not present in the predefined list of filters.*
+[![Advanced Search](preview/gallery-ni-search-advanced.jpg "Advanced Search")](images/ni-search-advanced-example4.png)
+*The [Advanced Search](Documentation-Search-Advanced) is a powerful and flexible tool to search stuctured resources by any kind and number of filter conditions. The above example filters all weapons dealing any kind of fire damage.
+
+----
+
+[![Legacy Extended Search](preview/gallery-ni-search-extended.jpg "Extended Search")](images/ni-search-extended.png)  
+*The Extended Search allows you to filter resources by a multitude of keywords or values. In the case above only items of the category "Small Swords" with an enchantment level of 2 up to 6 in the price range of 0 - 1000 gold are listed. The `Custom Filters` option lets you also search for one or more fields not present in the predefined list of filters. This search is now largely superseded by the "Advanced Search" feature.*
 
 ----
 
