@@ -1,12 +1,12 @@
 1. [Overview](#overview)
-1. [The Advanced Search Dialog](#advanced-search-dialog)
-1. [The Filter Dialog](#filter-dialog)
+1. [The Advanced Search Dialog](#the-advanced-search-dialog)
+1. [The Filter Dialog](#the-filter-dialog)
    1. [Structure level](#filter-dialog-structure-level)
    1. [Field](#filter-dialog-field)
    1. [Value](#filter-dialog-value)
 1. [Filter Examples](#filter-examples)
 
-[](overview)
+<a name="overview"></a>
 ## Overview
 
 The Advanced Search is a powerful and flexible tool to search structured resources (such as `CRE`, `ITM` or `SPL`) by any number of user-defined filter definitions. Each filter definition can target a specific field or group of common fields of the resource and match any kind of textual or numeric content. There is virtually no limit on how many filters can be defined, which makes it possible to build rather complex filter chains.
@@ -16,14 +16,14 @@ In addition, it is possible to export or import filter configurations, which all
 The results list consists of a detailed description of all matches, which can be used to jump directly to the requested resource field or can be exported as a text file.
 
 
-[](advanced-search-dialog)
+<a name="advanced-search-dialog"></a>
 ## The Advanced Search Dialog
 
 [![Advanced Search Dialog](preview/ni-search-advanced-main1.jpg)](images/ni-search-advanced-main1.png) [![Advanced Search Dialog](preview/ni-search-advanced-main2.jpg)](images/ni-search-advanced-main2.png)
 
 The dialog is split into the filter section and the search results list.
 
-The filter section consists of a **resource type** selection in the top right corner where you can choose the resource type to filter. Each filter is matched against resources of that type.
+The filter section consists of a **resource type** selection in the top left corner where you can choose the resource type to filter. Each filter is matched against resources of that type.
 
 The **filter mode** defines how filters are evaluated before it is considered a valid match.
 - `Match all (AND)` requires all filter entries to match before the resource is added to the results list. 
@@ -54,14 +54,14 @@ If results are found they are added to the results list. To open a results entry
 The `Save...` button allows you to save the results list into a text file.
 
 
-[](filter-dialog)
+<a name="filter-dialog"></a>
 ## The Filter Dialog
 
 [![Filter Dialog](preview/ni-search-advanced-filter.jpg)](images/ni-search-advanced-filter.png)
 
 This dialog allows you to set up a single search filter. It is divided into the three sections structure level, field and value as well as the global settings `Invert match`.
 
-[](filter-dialog-structure-level)
+<a name="filter-dialog-structure-level"></a>
 #### Structure level
 
 [[images/ni-search-advanced-filter-structure-level.png|alt=Structure level]]
@@ -77,7 +77,7 @@ Enable `Use regular expression` to evaluate the node name as a regular expressio
 Enable `Group filters` to ensure that all filters targetting the same substructure *type* (e.g. "Effect") are considered a match only if they are also found in the same substructure *instance* (e.g. "Effect 3"). This option is enabled by default.
 
 
-[](filter-dialog-field)
+<a name="filter-dialog-field"></a>
 #### Field
 
 This section deals with field names. It is possible to target fields by `Name`, `Relative Offset` or `Absolute offset`.
@@ -97,7 +97,7 @@ This section deals with field names. It is possible to target fields by `Name`, 
 **Hint:** Offset input can be done in decimal notation (just by entering the number) or hexadecimal notation (by using "0x" prefix or "h" suffix). The input control will automatically change mode to the last notation entered. Alternativaly you can right-click to change notation manually.
 
 
-[](filter-dialog-value)
+<a name="filter-dialog-value"></a>
 ### Value
 
 This section allows you to define the actual search pattern for the field content. The following types are available:
@@ -130,7 +130,7 @@ The bitfield `Mode` controls how flags are considered a match. `Exact match` res
 The bottom-most option of the filter dialog, `Invert match`, inverts the search result for this filter, so that only resource fields NOT matching the filter definition will be added to the results list.
 
 
-[](filter-examples)
+<a name="filter-examples"></a>
 ## Filter Examples
 
 
