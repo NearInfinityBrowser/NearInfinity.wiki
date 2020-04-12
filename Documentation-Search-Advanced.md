@@ -1,9 +1,9 @@
 1. [Overview](#overview)
 1. [The Advanced Search Dialog](#advanced-search-dialog)
 1. [The Filter Dialog](#filter-dialog)
-  1. [Structure level](#filter-dialog-structure-level)
-  1. [Field](#filter-dialog-field)
-  1. [Value](#filter-dialog-value)
+   1. [Structure level](#filter-dialog-structure-level)
+   1. [Field](#filter-dialog-field)
+   1. [Value](#filter-dialog-value)
 1. [Filter Examples](#filter-examples)
 
 [](overview)
