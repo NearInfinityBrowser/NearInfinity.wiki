@@ -119,7 +119,11 @@ Click on `Set options...` to open a list of bits to select or unselect. You can 
 
 [[images/ni-search-advanced-filter-value-bitfield-mode.png|alt=Value bitfield mode]]
 
-The bitfield `Mode` controls how flags are considered a match. `Exact match` results only in a match if all set and unset bits are identical to the bits in resource field. `Match all set bits (AND)` results in a match if at least all set bits are set in the resource field. `Match any set bits (OR)` results in a match if at least one set bit matches in the resource field. `Match one set bit (XOR)` results only in a match if exactly one bit matches in the resource field.
+The bitfield `Mode` controls how flags are considered a match:
+- `Exact match` results only in a match if all (selected and unselected) flags in the flags panel are identical to the flags in the resource field.
+- `Match all set bits (AND)` results in a match if at least all selected flags in the flags panel are also set in the resource field.
+- `Match any set bits (OR)` results in a match if at least one selected flag in the flags panel is also set in the resource field.
+- `Match one set bit (XOR)` results only in a match if exactly one selected flag in the flags panel is also set in the resource field.
 
 
 The bottom-most option of the filter dialog, `Invert match`, inverts the search result for this filter, so that only resource fields NOT matching the filter definition will be added to the results list.
