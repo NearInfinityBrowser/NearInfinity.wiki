@@ -49,7 +49,7 @@
 ----
 
 [![Advanced Search](preview/gallery-ni-search-advanced.jpg "Advanced Search")](images/ni-search-advanced-example4.png)  
-*The [Advanced Search](Documentation-Search-Advanced) is a powerful and flexible tool to search stuctured resources by any kind and number of filter conditions. The above example filters all weapons dealing any kind of fire damage.
+*The [Advanced Search](Documentation-Search-Advanced) is a powerful and flexible tool to search stuctured resources by any kind and number of filter conditions. The above example filters all weapons dealing any kind of fire damage.*
 
 ----
 
