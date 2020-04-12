@@ -1,8 +1,8 @@
 1. [StringRef...](#stringref)
 1. [CRE/ITM/SPL/STO...](#cre-itm-spl-sto)
 1. [Advanced search...](#advanced-search)
-  1. [Advanced search...](#advanced-search)
-  1. [Legacy extended search...](#extended-search)
+   1. [Advanced search...](#advanced-search)
+   1. [Legacy extended search...](#extended-search)
 1. [Text search](#text-search)
 
 
