@@ -26,14 +26,12 @@
 
 ## Tools Menu
 
-[](infinityamp)
-#### InfinityAmp
+#### <a name="infinityamp"></a> InfinityAmp
 
 Opens a simple music player for the game's MUS file type. Select the music entries you want to listen to with the horizontal arrow keys. The vertical arrow keys can be used to move entries up or down.
 
 
-[](keyfile-cleanup)
-#### Keyfile Cleanup
+#### <a name="keyfile-cleanup"></a> Keyfile Cleanup
 
 This option scans the game for empty BIFF files and removes nonexisting BIFF references from the `chitin.key`.
 
@@ -42,89 +40,75 @@ This option scans the game for empty BIFF files and removes nonexisting BIFF ref
 **Note:** This option is currently not available.
 
 
-[](check)
-#### Check
+#### <a name="check"></a> Check
 
-[](dialogues)
-##### Dialogues
+##### <a name="dialogues"></a> Dialogues
 
 This option checks whether script triggers or actions in DLG resources contain any kind of issues. The results table shows errors or warnings in separate tabs.
 
 You can choose whether to check  `All` or `Override Only`.
 
 
-[](scripts)
-##### Scripts
+##### <a name="scripts"></a> Scripts
 
 Similar to [Dialogues](#dialogues) this option checks all BCS resources of the game for any kind of issues. The results table shows errors or warnings in separate tabs.
 
 
-[](for-cre-items-not-in-inventory)
-##### For CRE Items Not in Inventory
+##### <a name="for-cre-items-not-in-inventory"></a> For CRE Items Not in Inventory
 
 This option checks all CRE resources for items that are available in their resource files but not equipped to any of the creature's item slots.
 
 
-[](for-illegal-resourcerefs)
-##### For Illegal ResourceRefs...
+##### <a name="for-illegal-resourcerefs"></a> For Illegal ResourceRefs...
 
 With this option you can check resource of selected types whether they contain references to non-existing resources.
 
 
-[](for-unknown-ids-references)
-##### For Unknown IDS References
+##### <a name="for-unknown-ids-references"></a> For Unknown IDS References
 
 This option checks whether resources refer to IDS references without associated symbols in their respective IDS file. This isn't necessarily an error. Resources can make use of numeric IDS values as long as they are consistent. Certain IDS value (such as from GTIME.IDS or SPECIFICS.IDS) are commonly used as numeric values only.
 
 You can choose whether to check `BCS & BS files` or `Other files...` which allows you to select one or more types that may contain IDS references.
 
 
-[](for-corrupted-files)
-##### For Corrupted Files...
+##### <a name="for-corrupted-files"></a> For Corrupted Files...
 
 This option attempts to find invalid or corrupted data in resource files of chosen types.
 
 
-[](for-unused-strings)
-##### For Unused Strings
+##### <a name="for-unused-strings"></a> For Unused Strings
 
 This option attempts to determine whether there are string entries in the dialog.tlk that are not referenced by any of the game resources.
 
 
-[](for-illegal-strrefs)
-##### For Illegal StrRefs...
+##### <a name="for-illegal-strrefs"></a> For Illegal StrRefs...
 
 With this option you can find out whether resources of chosen types make use of out-of-range string references.
 
 **Note:** This operation may produce false positives for textual resources (such as 2DA or INI resource types) since Near Infinity cannot always determine whether a number is used as string reference or for something else entirely.
 
 
-[](for-unused-files)
-##### For Unused Files...
+##### <a name="for-unused-files"></a> For Unused Files...
 
 This option checks whether game resources of a given type are referenced by any other game resources. This is a strong indicator that the resource is actually unused by the game, unless their use is hardcoded into the game's executable directly.
 
 
-[](for-mis-indexed-effects)
-##### For Mis-indexed Effects
+##### <a name="for-mis-indexed-effects"></a> For Mis-indexed Effects
 
 This option checks whether effect entries in ITM or SPL resources are indexed correctly, i.e. global effects first, followed by ability effects in increasing order.
 
 
-[](convert)
-#### Convert 
+#### <a name="convert"></a> Convert 
 
 This section allows you to convert graphics resources into a format supported by the game engine.
 
 
-[](bam-converter)
-##### BAM Converter...
+##### <a name="bam-converter"></a> BAM Converter...
 
 See the [BAM Converter documentation](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools-BAM-Converter) for further information.
 
 
-[](image-to-bmp)
-##### Image to BMP...
+##### <a name="image-to-bmp"></a> Image to BMP...
 
 This converter simply converts files of various graphics types into BMP files Infinity Engine games can use. It's mainly intended to create files of the rather exotic 32-bit BMP variant for item descriptions of Enhanced Edition games. This BMP subtype isn't properly supported by many free or commercial graphics tools and has therefore been added to Near Infinity for convenience.
 
@@ -135,16 +119,14 @@ Converted files will be placed into the selected output directory. In case a fil
 Enabling transparency support instructs the converter to create the 32-bit variant of the BMP format. With the option "Fix premultiplied alpha" you can properly convert source files containing premultiplied alpha values which is supported by some graphics formats.
 
 
-[](image-to-mos)
-##### Image to MOS...
+##### <a name="image-to-mos"></a> Image to MOS...
 
 This converter allows you convert graphics files into the legacy MOS V1 or compressed MOSC format. You can also choose to convert files into the new (PVRZ-based) MOS V2 format which is supported by the Enhanced Edition games.
 
 **MOS V2:** The "PVRZ start index" is requires as these files implicitly make use of PVRZ files of the filename format `MOSxxxx.PVRZ` where `xxxx` is a positive numeric value in the range 0 through 99999. Enhanced Edition games already contain a number of `MOSxxxx.PVRZ` files. That's why it is recommended to use indices >= 1000. WeiDU already contains functions to take care of this issue automatically.
 
 
-[](image-to-pvrz)
-##### Image to PVRZ...
+##### <a name="image-to-pvrz"></a> Image to PVRZ...
 
 With this converter you can produce PVRZ files directly. PVRZ files are compressed textures which are used by the new variants of BAM, MOS or TIS files. Theoretically these games also allow you to use PVRZ files directly.
 
@@ -155,8 +137,7 @@ Converted files will be placed into the selected output directory. In case a fil
 The compression type lets you choose the specific target format. Press the "?" button next to it for detailed information.
 
 
-[](image-to-tis)
-##### Image to TIS...
+##### <a name="image-to-tis"></a> Image to TIS...
 
 This converter allows you to convert graphics files into the legacy TIS V1 format. You can also choose to convert files into the new (PVRZ-based) TIS V2 format which is supported by the Enhanced Edition games.
 
@@ -165,16 +146,14 @@ You can choose how many tiles you want to convert. This is mainly useful if you 
 You can also choose the TIS version to convert into. Press the "?" button next to it for detailed information.
 
 
-[](ids-browser)
-#### IDS Browser
+#### <a name="ids-browser"></a> IDS Browser
 
 Opens a dialog where you can browse through available IDS resources and optionally insert a selected value in an opened BCS resource. The "Insert reference" feature only works for BCS resources opened in the main window of Near Infinity.
 
 **Shortcut:** `Ctrl+B` (Mac OS X: `Command+B`)
 
 
-[](script-drop-zone)
-#### Script Drop Zone
+#### <a name="script-drop-zone"></a> Script Drop Zone
 
 This option allows you to drag and drop script files from your file manager into one of the regions.
 
@@ -185,8 +164,7 @@ The region marked as "Decompiler drop zone (BCS/BS)" accepts compiled BCS/BS scr
 **Shortcut:** `Ctrl+Z` (Mac OS X: `Command+Z`)
 
 
-[](mass-export)
-#### Mass Export...
+#### <a name="mass-export"></a> Mass Export...
 
 With the Mass Exporter you can export all available game resources of the selected type(s) into a chosen output directory. Press the `Shift` key while selecting file types to select whole ranges. Press `Ctrl` (or `Command` key on OS X) to select multiple individual file types.
 
@@ -204,14 +182,12 @@ You can also enable or disable a number of options for specific file types:
 - If `Overwrite existing files` is selected then existing files of the same name will be overwritten. Otherwise these files will be automatically skipped.
 
 
-[](show-clipboard)
-#### Show Clipboard
+#### <a name="show-clipboard"></a> Show Clipboard
 
 Opens a dialog which lists all removable structures that have been copied into the clipboard from structured resources. "Clear" removes all entries from the clipboard.
 
 
-[](show-debug-console)
-#### Show Debug Console
+#### <a name="show-debug-console"></a> Show Debug Console
 
 This option opens the debug console. It is mainly useful for diagnostic purposes.
 

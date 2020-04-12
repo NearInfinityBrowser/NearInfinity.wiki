@@ -8,41 +8,36 @@
 
 ## Search Menu
 
-[](stringref)
-#### StringRef...
+#### <a name="stringref"></a> StringRef...
 
 This option allows you to search for text passages in the `dialog.tlk`. You can choose whether to match whole words, match case or evaluate regular expressions. Pressing the "Find Next" button will advance to the next match until none are found anymore. Press the "New Search" button to reset the current search.
 
 **Shortcut:** `Ctrl+L` (Mac OS X: `Command+L`)
 
 
-[](cre-itm-spl-sto)
-#### CRE/ITM/SPL/STO...
+#### <a name="cre-itm-spl-sto"></a> CRE/ITM/SPL/STO...
 
 With this option you can find resources by their (identified or unidentified) names. Select either of `CRE`, `ITM`, `SPL` or `STO` and enter the partial or full name to find.
 
 **Shortcut:** `Ctrl+I` (Mac OS X: `Command+I`)
 
 
-[](advanced-search)
 #### Advanced search
 
-##### Advanced search...
+##### <a name="advanced-search"></a> Advanced search...
 
 This is a powerful and flexible tool to search for almost any kind of information in structured resources, such as `ARE`, `CRE`, `ITM` or `SPL`. A detailed description can be found in the [Advanced Search Documentation](Documentation-Search-Advanced).
 
 **Shortcut:** `Ctrl+Alt+A` (Mac OS X: `Command+Option+A`)
 
 
-[](extended-search)
-##### Legacy extended search...
+##### <a name="extended-search"></a> Legacy extended search...
 
 Allows you to filter resources by a multitude of keywords or values. With the option "Custom Filters" you can also search for field names and data not covered by the predefined filter entries. It's less powerful than the [`Advanced search`](#advanced-search), but more convenient to use.
 
 **Shortcut:** `Ctrl+Alt+X` (Mac OS X: `Command+Option+X`)
 
 
-[](text-search)
-#### Text search
+#### <a name="text-search"></a> Text search
 
 Provides a simple text search for the resource types `2DA`, `BCS`, `DLG`, `IDS`, `INI` and `LUA`. You can choose whether to match whole words, case or regular expressions.

@@ -8,34 +8,29 @@
 
 ## Help Menu
 
-[](about-near-infinity)
-#### About Near Infinity
+#### <a name="about-near-infinity"></a> About Near Infinity
 
 Displays information about Near Infinity. It includes current version, links to relevant sites, the original author, contributors and license information.
 
 
-[](near-infinity-wiki)
-#### Near Infinity Wiki
+#### <a name="near-infinity-wiki"></a> Near Infinity Wiki
 
 Opens this Wiki in your default web browser.
 
 **Shortcut:** `F1`
 
 
-[](near-infinity-license)
-#### Near Infinity License
+#### <a name="near-infinity-license"></a> Near Infinity License
 
 Displays the Near Infinity License text.
 
 
-[](third-party-licenses)
-#### Third-party Licenses
+#### <a name="third-party-licenses"></a> Third-party Licenses
 
 Displays the licence text for third-party libraries used by Near Infinity.
 
 
-[](update-settings)
-#### Update Settings...
+#### <a name="update-settings"></a> Update Settings...
 
 [![Update Settings](preview/ni-updater-settings.jpg "Update Settings")](images/ni-updater-settings.png)
 
@@ -52,7 +47,6 @@ The `Proxy server` section is only relevant if you're using a proxy server to ac
 You can also enable `Automatically check for updates`. When activated Near Infinity will periodically check for new updates defined by the selected interval.
 
 
-[](check-for-updates)
-#### Check for Updates
+#### <a name="check-for-updates"></a> Check for Updates
 
 With this option you can manually check for new Near Infinity releases.

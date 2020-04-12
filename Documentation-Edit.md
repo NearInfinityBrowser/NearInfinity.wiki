@@ -1,11 +1,10 @@
-1. [String table](#dialog-tlk)
+1. [String table](#string-table)
 1. [BIFF](#biff)
 
 
 ## Edit Menu
 
-[](dialog-tlk)
-#### String table
+#### <a name="string-table"></a> String table
 
 With this option you can open a string editor for the `Dialog.tlk` and female `DialogF.tlk` (if available). In Enhanced Edition games you can control via [`Options->TLK Language (EE only)`](Documentation-Options#tlk-language) which version to open.
 
@@ -15,7 +14,7 @@ The editor allows you to add new strings, delete or edit existing entries. It is
 
 
 [](biff)
-#### BIFF
+#### <a name="biff"></a> BIFF
 
 Allows you to inspect or modify the content of BIFF archives. **Note:** This option is currently unavailable because of potential side effects in Enhanced Edition games.
 

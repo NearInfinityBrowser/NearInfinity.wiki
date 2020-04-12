@@ -12,8 +12,7 @@
 
 ## Game Menu
 
-[](open-file)
-#### Open File...
+#### <a name="open-file"></a> Open File...
 
 Use this option to open supported files that are not directly related to the current game. You can either choose from a file selection dialog or drag and drop the file from your file manager into the drop region.
 
@@ -22,64 +21,56 @@ You can also open internal game resources this way by selecting `Open internal f
 **Shortcut:** `Ctrl+I` (Mac OS X: `Command+I`)
 
 
-[](open-game)
-#### Open Game...
+#### <a name="open-game"></a> Open Game...
 
 This option allows you to open a new game. The new game is determined by the file `chitin.key` which is part of every Infinity Engine game installation. Near Infinity remembers the last game and automatically opens it when you start this tool the next time. (**Note:** Game installations found in the same folder of the `NearInfinity.jar` always take priority.)
 
 **Shortcut:** `Ctrl+O` (Mac OS X: `Command+O`)
 
 
-[](refresh-tree)
-#### Refresh Tree
+#### <a name="refresh-tree"></a> Refresh Tree
 
 You can use this option to instruct Near Infinity to reset all temporary caches. It is mainly useful if you want Near Infinity to detect new resources added to the override folder(s) of the game.
 
 **Shortcut:** `F5`
 
 
-[](release-dialog-tlk-lock)
-#### Release Dialog.tlk Lock
+#### <a name="release-dialog-tlk-lock"></a> Release Dialog.tlk Lock
 
 With this option you can force Near Infinity to close the `Dialog.tlk` (and `DialogF.tlk` file if available) if it had been opened previously. Use it if you've made any changes to this file outside of Near Infinity and you want to make these changes visible.
 
 
-[](game-properties)
-#### Game Properties...
+#### <a name="game-properties"></a> Game Properties...
 
 This option displays a summary of relevant game properties. It includes the path(s), available languages, the location of the game's configuration file and an overview of supported resource types.
 
 
-[](bookmarked-games)
-#### Bookmarked games
+#### <a name="bookmarked-games"></a> Bookmarked games
 
 This submenu allows you to bookmark games with a user-defined name. It is mainly useful if you are a modder and have installed many differently configured game installations in parallel. 
 
 
-[](add-current-game)
-##### Add current game...
+##### <a name="add-current-game"></a> Add current game...
 
 This option will add the currently opened game to the bookmark list. You can specify a custom name for it. The name will also be displayed in the window title bar of Near Infinity if available.
 
 **Shortcut:** `Alt+Ctrl+B` (Mac OS X: `Command+Option+B`)
 
 
-[](edit-bookmarks)
-##### Edit bookmarks...
+##### <a name="edit-bookmarks"></a> Edit bookmarks...
 
 [![Bookmark Editor](preview/ni-bookmark-editor.jpg "Bookmark Editor")](images/ni-bookmark-editor.png)
 
 Opens a simple bookmark editor. It allows you to remove bookmarked games, change their names or move their position in the bookmark list.
 
 
-[](recently-opened-games)
-#### Recently opened games
+#### <a name="recently-opened-games"></a> Recently opened games
 
 This submenu stores a list of the most recently opened games for easy access.
 
 
 [](quit)
-#### Quit
+#### <a name="quit"></a> Quit
 
 Closes Near Infinity.
 

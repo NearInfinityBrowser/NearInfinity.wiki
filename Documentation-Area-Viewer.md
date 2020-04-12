@@ -9,8 +9,7 @@
    1. [Area Viewer Settings](#area-viewer-settings)
 
 
-[](overview)
-## Overview
+## <a name="overview"></a> Overview
 
 [![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)  
 *BG2 Docks at day in the Area Viewer using "Auto-fit" zoom with all available layers enabled*
@@ -22,8 +21,7 @@ The viewer is divided into [the main view](#the-main-view), a [control bar](#are
 **Note:** The Area Viewer requires a lot of system and video memory. If it doesn't open or you can't see the map in the main view you may have to reserve more memory for Near Infinity. The [FAQ](FAQ#maps-opened-in-the-area-viewer) provides possible solutions for this issue.
 
 
-[](the-main-view)
-## The Main View
+## <a name="the-main-view"></a> The Main View
 
 Here you can inspect the visual representation of the map. You can move the map by either using the scrollbars at the edges of the view or by pressing the left mouse button on any unoccupied region and moving the mouse cursor around.
 
@@ -32,8 +30,7 @@ While you're moving the mouse cursor over the map the [Information Panel](#infor
 Layered objects on the map can be selected to open their respective resource structures in a new window. If two or more objects are placed over each other at the same map location you can select the desired object from a context menu opened by right-clicking on the object or objects. The mouse cursor transforms into a "Hand" symbol when you are over a selectable layered object.
 
 
-[](area-viewer-controls)
-## Area Viewer Controls
+## <a name="area-viewer-controls"></a> Area Viewer Controls
 
 The controls at the right side of the viewer window allow you to manipulate various aspects about how the map is represented in the main view area. It is divided into the [`Visual State` section](#visual-state-section) for setting global states of the map, the [`Layers` section](#layers-section) which allows you to enable or disable individual layers of map elements and the [`Mini maps` section](#mini-maps-section) which allows you to blend in various mini maps related to the area.
 
@@ -42,8 +39,7 @@ The high number of elements in the controls panel use up a lot of vertical space
 Below the controls panel you can find the `Information` panel. It provides additional information about the map location and potential layered objects under the mouse cursor.
 
 
-[](visual-state-section)
-#### Visual State Section
+#### <a name="visual-state-section"></a> Visual State Section
 
 The `Visual State` section provides options applied to the map as a whole. With the `Time` button you can select a specific time of day. The map will automatically adapt the lighting conditions when needed or even display a separate night map if available. If `Enable time schedules` is active it will also update the visibility of certain map elements at a specific time, such as actors or ambient sounds.
 
@@ -65,8 +61,7 @@ With the `Draw closed` checkbox you can control whether to display open or close
 With the `Zoom map` feature you can freely zoom in or out of the map. The `Auto-fit` option will show the whole map in the current main view without the need to scroll the map.
 
 
-[](layers-section)
-#### Layers Section
+#### <a name="layers-section"></a> Layers Section
 
 This section includes all elements found in ARE and WED resources that can be placed somewhere on the map, such as ARE's actors, regions or background animations or WED's door and wall polygons. These objects are either displayed as icons on the map or are using polygons if available.
 
@@ -127,8 +122,7 @@ Wall polygons are displayed as green polygons. These objects define how objects 
 *BG2 "Docks" map with many active layers.*
 
 
-[](mini-maps-section)
-#### Mini Maps Section
+#### <a name="mini-maps-section"></a> Mini Maps Section
 
 Areas in Infinity Engine games are always accompanied by small maps that define walkable areas, lighting conditions and relative heights. These maps can be blended into the current map by using one of the available options:
 - `Display search map` - Defines walkable and blocked areas. Also defines the footstep sounds for walkable areas. ([Example screenshot](images/area-viewer-search-map.jpg))
@@ -137,14 +131,12 @@ Areas in Infinity Engine games are always accompanied by small maps that define 
 
 You can only select one map at a time. The map opacity can be modified in the [`Area Viewer Settings`](#area-viewer-settings).
 
-[](information-panel)
-#### Information Panel
+#### <a name="information-panel"></a> Information Panel
 
 This panel displays information about the map location and potential layered objects under the current mouse cursor position.
 
 
-[](additional-options)
-## Additional options
+## <a name="additional-options"></a> Additional options
 
 The area viewer also contains a small toolbar at the top of the window. The first two buttons can be used to display the associated ARE ([[images/area-viewer-button-mapAre.png]]) and WED ([[images/area-viewer-button-mapWed.png]]) resources respectively. The two buttons next to it open the `Songs` ([[images/area-viewer-button-songs.png]]) and `Rest encounters` ([[images/area-viewer-button-rest.png]]) structures from the associated ARE resource.
 
@@ -153,8 +145,7 @@ The first button ([[images/area-viewer-button-settings.png]]) in the second grou
 The single button of the third group ([[images/area-viewer-button-export.png]]) can be used to export the current map state to a graphics file in PNG format. It includes the map background, enabled overlays and activated mini maps. Layered objects are not included.
 
 
-[](area-viewer-settings)
-#### Area Viewer Settings
+#### <a name="area-viewer-settings"></a> Area Viewer Settings
 
 [![Area Viewer: Settings Dialog](preview/area-viewer-settings-dialog.jpg "Area Viewer: Settings Dialog")](images/area-viewer-settings-dialog.png)
 

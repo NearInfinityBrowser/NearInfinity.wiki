@@ -1,7 +1,6 @@
 This section of the Wiki deals with frequently asked questions or problems you may encounter when using Near Infinity.
 
-[](maps-opened-in-the-area-viewer)
-#### Maps opened in the Area Viewer of Near Infinity are black or don't open at all.
+#### <a name="maps-opened-in-the-area-viewer"></a> Maps opened in the Area Viewer of Near Infinity are black or don't open at all.
 
 The area viewer is very memory intensive. It can happen if you have installed a 32-bit version of the Java Runtime Environment (JRE) or your system has insufficient memory. One way to reserve more memory for Near Infinity is by running the tool **`Hide NI DOS`**. It starts Near Infinity with enhanced memory settings. You can find the link somewhere in the first post of [this topic](http://www.shsforums.net/topic/45358-nearinfinity/?p=490464).
 
@@ -14,16 +13,14 @@ On Windows you can also set system-wide parameters in the Java Control Panel dia
 
 ----
 
-[](i-can-see-the-following-message)
-#### I can see the following message in NI's Debug Console: `WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0x80000002. Windows RegCreateKeyEx(...) returned error code 5.`
+#### <a name="i-can-see-the-following-message"></a> I can see the following message in NI's Debug Console: `WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0x80000002. Windows RegCreateKeyEx(...) returned error code 5.`
 
 This message may come up on Windows if Near Infinity can't create a registry key for storing its own settings for some reason. To solve this issue open the registry by calling `regedit.exe` and navigate to the key `HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft`. Create a new key `Prefs` by right-clicking on `JavaSoft`, selecting `New`→`Key` and entering the text `Prefs` into the edit field if there isn't one.
 Navigate to the key `HKEY_CURRENT_USER\Software\JavaSoft` and check whether the key `Prefs` is present. If it is not then create a new key the same way as described before.
 
 ----
 
-[](the-game-is-not-properly-detected)
-#### The game is not properly detected by NI. It displays "Unknown game" in the title bar or "Game Properties".
+#### <a name="the-game-is-not-properly-detected"></a> The game is not properly detected by NI. It displays "Unknown game" in the title bar or "Game Properties".
 
 NI checks for specific files or game resources to determine the correct game type. Detection may fail if specific files are not present (as not all of them are required to run the game), or available files are causing ambiguities.
 

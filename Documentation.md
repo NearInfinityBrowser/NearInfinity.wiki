@@ -7,8 +7,7 @@
 1. [Misc. Features](#misc-features)
 1. [More Options](#more-options)
 
-[](the-navigation-bar)
-## The Navigation Bar
+## <a name="the-navigation-bar"></a> The Navigation Bar
 
 [![Navigation Bar](preview/ni-navi-main.jpg "Navigation Bar")](images/ni-navi-main.png)
 
@@ -26,16 +25,14 @@ At the bottom of the navigation bar you can see two big buttons labeled *"Back"*
 Changes made to resources outside of Near Infinity (such as adding new resources, renaming or deleting resources) are not automatically detected by the resource tree. Use the [`Game Menu->Refresh tree`](Documentation-Game#refresh-tree) option or simply press `F5` to scan for resource updates.
 
 
-[](the-main-window)
-## The Main Window
+## <a name="the-main-window"></a> The Main Window
 
 [![Main window](preview/ni-main.jpg "Main Window")](images/ni-main.png)
 
 The main window is the place where most of the action is happening. Whenever you select a resource in the resource tree it will be automatically opened in the main window. Depending on the resource type you can choose whether to view resources, edit resources on structure-level or even on binary level. For that reason many resource types allow you to change the view by selecting different tabs on top of the main view area. The most commonly used tabs are labeled "View", "Edit" and "Raw".
 
 
-[](the-view-tab)
-#### The View Tab
+#### <a name="the-view-tab"></a> The View Tab
 
 The layout of View areas depend on the type of the selected resource. Some resource types are limited to a single View area while other types provide no View tab at all. In general the View tab provides a summary of the most important properties arranged in a clear layout.
 
@@ -46,8 +43,7 @@ The layout of View areas depend on the type of the selected resource. Some resou
 *The View area of ITM resources also includes a visual representation of the item if available.*
 
 
-[](the-edit-tab)
-#### The Edit Tab
+#### <a name="the-edit-tab"></a> The Edit Tab
 
 The Edit tab is probably the most important area for inspecting or modifying game resources. It is only available for structured resources, i.e. resources containing a sequence of data fields and (nested) structures.
 
@@ -82,8 +78,7 @@ Many structured resources contain substructures which themselves can contain eve
 *Structures are presented in their own windows. You can deal with them the same way as with the main structure.*
 
 
-[](the-raw-tab)
-#### The Raw Tab
+#### <a name="the-raw-tab"></a> The Raw Tab
 
 This tab provides a hex editor which allows you to modify resources on binary level. Colored blocks and a visual representation of the structure at the cursor position can help you find the data you are looking for. Data modified in the Raw tab is automatically updated in the Edit tab and vice versa. 
 
@@ -93,8 +88,7 @@ The hex editor also provides a context menu you can open by right-clicking into 
 *Cursor is positioned at the icon resource reference in the "Item Ability 0" substructure.*
 
 
-[](more-tabs)
-#### More Tabs
+#### <a name="more-tabs"></a> More Tabs
 
 Several resource types provide even more or completely different tabs.
 
@@ -107,8 +101,7 @@ Several resource types provide even more or completely different tabs.
 [![DLG tree view](preview/ni-main-dlg-tree.jpg "DLG tree view")](images/ni-main-dlg-tree.png)
 
 
-[](misc-features)
-#### Misc. Features
+#### <a name="misc-features"></a> Misc. Features
 
 Near Infinity supports basic drag and drop operations to open external files. Simply drag a file from your file manager and drop it into the Near Infinity window.
 
@@ -122,8 +115,8 @@ At the bottom part of `Edit` and `Raw` tabs you can always find some or all of t
 - `Remove`: With this option you can remove one or more selected removable structures from the resource. (**Caution:** Removing entries from complex resources may take some time.)
 
 
-[](more-options)
-## More Options
+## <a name="more-options"></a> More Options
+
 * [`Game menu`](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Game) - About opening games, managing bookmarks and more.
 * [`File menu`](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-File) - About creating new resources from scratch and generic resource-based operations.
 * [`Edit menu`](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Edit) - About editing TLK files, game configuration files and BIFF archives.

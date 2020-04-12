@@ -9,22 +9,19 @@
 
 ## File Menu
 
-[](new-resource)
-#### New Resource
+#### <a name="new-resource"></a> New Resource
 
 This submenu contains a list of available resource types. Select one of them to create a new resource of that type from scratch.
 
 **Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
 
 
-[](open-in-new-window)
-#### Open in New Window
+#### <a name="open-in-new-window"></a> Open in New Window
 
 This option opens a duplicate view of the selected resource in a child window. Alternatively you can right-click on the selected resource in the navigation bar and select `Open in new window` from the context menu.
 
 
-[](export)
-#### Export...
+#### <a name="export"></a> Export...
 
 By selecting this option you can create a copy of the selected resource under a different name in a folder of your choice.
 
@@ -33,25 +30,21 @@ By selecting this option you can create a copy of the selected resource under a 
 **Note 2:** The exported resource is not automatically registered as an internal resource if it's located in any of the override folders. You have to refresh the resource tree either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or its shortcut `F5`.
 
 
-[](add-copy-of)
-#### Add Copy Of...
+#### <a name="add-copy-of"></a> Add Copy Of...
 
 This option works similarly to [`Export...`](#export). However, you can only choose the file name without extension and the resource is automatically saved into the game's override folder. You don't have to refresh the resource tree either.
 
 
-[](rename)
-#### Rename...
+#### <a name="rename"></a> Rename...
 
 This option enables you to rename the selected resource. It is only supported for resources present as actual file in any of the override folders.
 
 
-[](delete)
-#### Delete
+#### <a name="delete"></a> Delete
 
 With this option you can delete the selected resource from the file system. Only resources present as actual file in any of the override folder will be removed.
 
 
-[](restore-backup)
-#### Restore backup
+#### <a name="restore-backup"></a> Restore backup
 
 This option allows you to undo the latest changes made to the currently selected resource. It is only available if you saved the resource previously with [`Options->Backup on save`](Documentation-Options#backup-on-save) enabled.

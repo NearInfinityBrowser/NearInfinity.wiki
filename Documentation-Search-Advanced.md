@@ -103,7 +103,7 @@ This section allows you to define the actual search pattern for the field conten
 
 [[images/ni-search-advanced-filter-value-number.png|alt=Value number]]
 
-`Number` can be used to search for numeric field data. It is possible to search for a single numeric value, or a numeric range by enabling the `Numeric range` checkbox. Just like the numeric input for field names you can either enter decimal or hexadecimal values. A right-click on the input field allows you to change display mode. Additionally you can use the direction keys up and down to increase or decrease the current value by 1 (or by 10 if you press `CTRL` or `Command`).
+`Number` can be used to search for numeric field data. It is possible to search for a single numeric value, or a numeric range by enabling the `Numeric range` checkbox. Just like the numeric input for field names you can either enter decimal or hexadecimal values. A right-click on the input field allows you to change display mode. Additionally you can use the `UP` and `DOWN` direction keys to increase or decrease the current value by 1 (or by 10 if you press `CTRL` or `Command`).
 
 [[images/ni-search-advanced-filter-value-resource.png|alt=Value resource]]
 
