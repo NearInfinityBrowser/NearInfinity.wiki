@@ -52,4 +52,9 @@ Everything else is treated as "Unknown game" and uses basic BG2 compatibility by
 
 Files are checked by existence only. To force detection of a specific game you can simply create empty files or copy over existing files and rename them accordingly.
 
+Alternatively you can manually override game detection by using command line parameters. For more details call Near Infinity from the command line with the `-help` option:
+```bash
+java -jar NearInfinity.jar -help
+```
+
 ----

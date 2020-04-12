@@ -1,7 +1,7 @@
 1. [InfinityAmp](#infinityamp)
 1. [Keyfile Cleanup](#keyfile-cleanup)
 1. [Check](#check)
-   1. [Triggers & Actions](#triggers-and-actions)
+   1. [Dialogues](#dialogues)
    1. [Scripts](#scripts)
    1. [For CRE Items Not in Inventory](#for-cre-items-not-in-inventory)
    1. [For Illegal ResourceRefs...](#for-illegal-resourcerefs)
@@ -45,18 +45,18 @@ This option scans the game for empty BIFF files and removes nonexisting BIFF ref
 [](check)
 #### Check
 
-[](triggers-and-actions)
-##### Triggers & Actions
+[](dialogues)
+##### Dialogues
 
 This option checks whether script triggers or actions in DLG resources contain any kind of issues. The results table shows errors or warnings in separate tabs.
 
-You can choose whether to check  `All Dialogues` or `Override Dialogues Only`.
+You can choose whether to check  `All` or `Override Only`.
 
 
 [](scripts)
 ##### Scripts
 
-Similar to [Triggers & Actions](#triggers-and-actions) this option checks all BCS resources of the game for any kind of issues. The results table shows errors or warnings in separate tabs.
+Similar to [Dialogues](#dialogues) this option checks all BCS resources of the game for any kind of issues. The results table shows errors or warnings in separate tabs.
 
 
 [](for-cre-items-not-in-inventory)
@@ -191,14 +191,15 @@ The region marked as "Decompiler drop zone (BCS/BS)" accepts compiled BCS/BS scr
 With the Mass Exporter you can export all available game resources of the selected type(s) into a chosen output directory. Press the `Shift` key while selecting file types to select whole ranges. Press `Ctrl` (or `Command` key on OS X) to select multiple individual file types.
 
 You can also enable or disable a number of options for specific file types:
+- `Include extra folders` includes files found in folders, such as "Characters" or "Portraits" (except saved games).
 - `Convert sounds` converts compressed WAV files into the uncompressed WAV format which can be played back with any sound player.
 - `Convert CHR=>CRE` converts CHR files into the CRE format.
 - `Decompile scripts` converts BCS or BS files into script source (BAF) files.
-- Some text files are encrypted so that the user cannot tinker with them easily. `Decrypt text files` automatically decrypts these files.
+- `Decrypt text files`: Some text files are encrypted so that the user cannot tinker with them easily. This option automatically decrypts these files.
 - `Decompress BAM/MOS` converts compressed BAMC or MOSC files into their uncompressed BAM V1 or MOS V1 counterparts.
 - `Export MOS/PVRZ/TIS as PNG` converts all of resources of the mentioned types into PNG graphics files. The converter attempts to retain the tile ratio for TIS files specified in associated WED files is possible.
-- `Convert TIS to` allows you to convert all TIS files into "Palette-based" TIS V1 files or "PVRZ-based" TIS V2 files.
-- `Export BAM frames as PNG` allows you to decode all BAM frames into individual PNG files. (**Caution:** This option will produce a huge number of files!)
+- `Convert TIS to...` allows you to convert all TIS files into `Palette-based` or `PVRZ-based` TIS files.
+- `Export BAM frames as...` allows you to decode all BAM frames into individual `PNG` or `BMP` files. (**Caution:** This option will produce a huge number of files!)
 - `Export MVE as AVI` converts MVE movies into the AVI format which can be played back with any video player.
 - If `Overwrite existing files` is selected then existing files of the same name will be overwritten. Otherwise these files will be automatically skipped.
 
@@ -206,7 +207,7 @@ You can also enable or disable a number of options for specific file types:
 [](show-clipboard)
 #### Show Clipboard
 
-Opens a dialog which lists all removable structures you have copied into the clipboard from structured resources. "Clear" removes all entries from the clipboard.
+Opens a dialog which lists all removable structures that have been copied into the clipboard from structured resources. "Clear" removes all entries from the clipboard.
 
 
 [](show-debug-console)

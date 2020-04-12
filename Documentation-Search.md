@@ -1,6 +1,8 @@
 1. [StringRef...](#stringref)
 1. [CRE/ITM/SPL/STO...](#cre-itm-spl-sto)
-1. [Extended search...](#extended-search)
+1. [Advanced search...](#advanced-search)
+  1. [Advanced search...](#advanced-search)
+  1. [Legacy extended search...](#extended-search)
 1. [Text search](#text-search)
 
 
@@ -9,7 +11,7 @@
 [](stringref)
 #### StringRef...
 
-This option allows you to search for text passages in the `dialog.tlk`. You can choose whether to match whole words, case-sensitively or regular expressions. Pressing the "Find Next" button will advance to the next match until none are found anymore. Press the "New Search" button to reset the current search.
+This option allows you to search for text passages in the `dialog.tlk`. You can choose whether to match whole words, match case or evaluate regular expressions. Pressing the "Find Next" button will advance to the next match until none are found anymore. Press the "New Search" button to reset the current search.
 
 **Shortcut:** `Ctrl+L` (Mac OS X: `Command+L`)
 
@@ -22,10 +24,20 @@ With this option you can find resources by their (identified or unidentified) na
 **Shortcut:** `Ctrl+I` (Mac OS X: `Command+I`)
 
 
-[](extended-search)
-#### Extended search...
+[](advanced-search)
+#### Advanced search
 
-This search dialog allows you to filter resources by a multitude of keywords or values. With the option "Custom Filters" you can also search for field names and data not covered by the predefined filter entries.
+##### Advanced search...
+
+This is a powerful and flexible tool to search for almost any kind of information in structured resources, such as `ARE`, `CRE`, `ITM` or `SPL`. A detailed description can be found in the [Advanced Search Documentation](Documentation-Search-Advanced).
+
+**Shortcut:** `Ctrl+Alt+A` (Mac OS X: `Command+Option+A`)
+
+
+[](extended-search)
+##### Legacy extended search...
+
+Allows you to filter resources by a multitude of keywords or values. With the option "Custom Filters" you can also search for field names and data not covered by the predefined filter entries. It's less powerful than the [`Advanced search`](#advanced-search), but more convenient to use.
 
 **Shortcut:** `Ctrl+Alt+X` (Mac OS X: `Command+Option+X`)
 
@@ -33,4 +45,4 @@ This search dialog allows you to filter resources by a multitude of keywords or 
 [](text-search)
 #### Text search
 
-Provides a  simple text search for the resource types `2DA`, `BCS`, `DLG`, `IDS`, `INI` and `LUA`. You can choose whether to match whole words, case-sensitively or regular expressions.
+Provides a simple text search for the resource types `2DA`, `BCS`, `DLG`, `IDS`, `INI` and `LUA`. You can choose whether to match whole words, case or regular expressions.

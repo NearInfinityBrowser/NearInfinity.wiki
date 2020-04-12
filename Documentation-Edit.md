@@ -1,6 +1,4 @@
-1. [Dialog.tlk](#dialog-tlk)
-1. [baldur.ini](#baldur-ini)
-1. [Var.var](#var-var)
+1. [String table](#dialog-tlk)
 1. [BIFF](#biff)
 
 
@@ -16,21 +14,9 @@ The editor allows you to add new strings, delete or edit existing entries. It is
 **Shortcut:** `Ctrl+S` (Mac OS X: `Command+S`)
 
 
-[](baldur-ini)
-#### baldur.ini / baldur.lua
-
-Opens the `baldur.ini` (`icewind.ini`, `icewind2.ini` or `torment.ini`) in a text editor. In Enhanced Edition games it will open the `baldur.lua` file instead.
-
-
-[](var-var)
-#### Var.var
-
-(**Only available in Planescape Torment.**) Opens the file `Var.var` for editing which contains all global variable declarations of the game.
-
-
 [](biff)
 #### BIFF
 
-Allows you to inspect or modify the content of BIFF archives.
+Allows you to inspect or modify the content of BIFF archives. **Note:** This option is currently unavailable because of potential side effects in Enhanced Edition games.
 
 **Shortcut:** `Ctrl+E` (Mac OS X: `Command+E`)

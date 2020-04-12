@@ -9,7 +9,7 @@
 [](what-is-near-infinity)
 ## What is Near Infinity?
 
-Near Infinity (or short: NI) is an open source browser and editor for resources of [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) games, such as [Baldur's Gate](https://en.wikipedia.org/wiki/Baldur's_Gate), [Icewind Dale](https://en.wikipedia.org/wiki/Icewind_Dale) or [Planescape Torment](https://en.wikipedia.org/wiki/Planescape:_Torment). It has been written in [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) and can therefore be used on any platform supported by Java, which includes Windows, Mac OS X and Linux. The source code is licensed under the [GNU Lesser General Public License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
+Near Infinity (or short: NI) is an open source browser and editor for resources of [Infinity Engine](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) games, such as [Baldur's Gate](https://en.wikipedia.org/wiki/Baldur's_Gate), [Icewind Dale](https://en.wikipedia.org/wiki/Icewind_Dale) or [Planescape Torment](https://en.wikipedia.org/wiki/Planescape:_Torment). It has been written in [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) and can therefore be used on any platform supported by Java, which includes Windows, Mac OS X and Linux. The source code is licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
 
 
 [](features-overview)
@@ -35,12 +35,12 @@ Near Infinity and all of its features are platform independent and can therefore
 - [Icewind Dale: Enhanced Edition](https://en.wikipedia.org/wiki/Icewind_Dale:_Enhanced_Edition)
 - [Icewind Dale II](https://en.wikipedia.org/wiki/Icewind_Dale_II)
 - [Planescape: Torment](https://en.wikipedia.org/wiki/Planescape:_Torment)
-- [Planescape Torment: Enhanced Edition](https://en.wikipedia.org/wiki/Planescape:_Torment#Enhanced_Edition_.282017.29)
+- [Planescape Torment: Enhanced Edition](https://en.wikipedia.org/wiki/Planescape:_Torment#Enhanced_Edition)
 
 **Supported game variants:**
 - [BG1Tutu](http://www.pocketplane.net/tutu) / [EasyTutu](http://usoutpost31.com/easytutu/)
 - [Baldur's Gate Trilogy](http://readme.spellholdstudios.net/BGTReadme.htm) (BGT)
-- [Enhanced Edition Trilogy](http://gibberlings3.net/forums/index.php?showforum=195) (EET)
+- [Enhanced Edition Trilogy](https://www.gibberlings3.net/forums/forum/195-enhanced-edition-trilogy/) (EET)
 
 Near Infinity is still being actively developed. To keep it up to date you can make use of the [Update Check](Documentation-Help#check-for-updates) feature.
 
@@ -48,7 +48,7 @@ Near Infinity is still being actively developed. To keep it up to date you can m
 [](requirements)
 ## Requirements
 
-Near Infinity has been written in Java. To run it you have to install a [Java Runtime Environment](http://www.java.com/en/download/) (JRE) on your system. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install the 64-bit version of the JRE if you're running a 64-bit operating system as some features of Near Infinity require a lot of system or video memory.
+Near Infinity has been written in Java. To run it you have to install a [Java Runtime Environment](https://www.java.com/en/download/) (JRE) on your system. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install the 64-bit version of the JRE if you're running a 64-bit operating system as some features of Near Infinity require a lot of system or video memory.
 
 
 [](download-and-links)
@@ -70,7 +70,7 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 - [Discussion on Beamdog Forums](https://forums.beamdog.com/discussion/30593/new-versions-of-nearinfinity-available/)
 - [Discussion on PPG Forums](http://forums.pocketplane.net/index.php/board,85.0.html) *(outdated)*
 - [Infinity Engine Structures Description Project](https://gibberlings3.github.io/iesdp/) (IESDP) - Provides useful information about Infinity Engine resources.
-- [IESDP Updates and Info category at the G3 Forums](http://gibberlings3.net/forums/index.php?showforum=54) - Another source of useful information that may not have been added to the IESDP yet.
+- [IESDP Updates and Info category at the G3 Forums](https://www.gibberlings3.net/forums/forum/54-iesdp-updates-and-info/) - Another source of useful information that may not have been added to the IESDP yet.
 
 
 [](credits)
@@ -85,5 +85,6 @@ Additional developers *(in chronological order)*:
 - Valerio Bigiani (aka The Bigg)
 - Fredrik Lindgren (aka Wisp)
 - Argent77
+- Mingun
 
 Current Near Infinity logo by Cuv and Troodon80.

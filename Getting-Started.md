@@ -11,17 +11,17 @@
 
 Near Infinity doesn't have to be installed. You can simply put the file `NearInfinity.jar` into a folder of your choice. For ease of use you can put it directly into the root folder of your game installation. That way you don't have to manually select which game to open as described in the chapter [First steps](#first-steps).
 
-A [Java Runtime Environment](http://www.java.com/en/download/) (JRE) is needed to run it, however. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install a 64-bit JRE if you're running a 64-bit operating system.
+A [Java Runtime Environment](https://www.java.com/en/download/) (JRE) is needed to run it, however. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install a 64-bit JRE if you're running a 64-bit operating system.
 
 
 [](building-near-infinity-manually)
 #### Building Near Infinity manually
 
-You can also build Near Infinity from source by yourself. That way you can use the latest features without having to wait for the next official release.
+It is also possible to build Near Infinity from source. That way you can use the latest features without having to wait for the next official release.
 
 The following tools are required for the build process:
-- [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Near infinity requires version 8 or higher. Make sure that the `bin` folder is in your path.
-- [Apache Ant](http://ant.apache.org/)
+- [Java SE Development Kit](https://www.oracle.com/java/technologies/javase-downloads.html) - Near infinity requires version 8 or higher. Make sure that the `bin` folder is in your path.
+- [Apache Ant](https://ant.apache.org/)
 
 See the `Project` section of the [Download and Links](Home#download-and-links) chapter to find out where you can download the latest Near Infinity sources.
 
@@ -43,6 +43,8 @@ Alternatively you can start Near Infinity directly with the following command fr
 java -jar NearInfinity.jar
 ```
 
+Near Infinity does also support optional arguments to specify the game path or to enforce detection of a specific game type. For more details call Near Infinity from the command line with the argument `-help`.
+
 
 [](first-steps)
 ## First Steps
@@ -55,19 +57,21 @@ After you have successfully selected a game you should see a navigation bar at t
 [](how-to-navigate-to-resources)
 #### How to Navigate to Resources
 
-The most direct way to select a game resource is by using the navigation bar on the left side. Internal resources are filtered by type while resources added by mods can be found in a folder named `override` or spread out over the type folders. You can change how overridden files are filtered by [`Options Menu->Show Override Files`](Documentation-Options#show-override-files).
+The most direct way to select a game resource is by using the navigation bar on the left side. Internal resources are filtered by type while resources added by mods can usually be found in a folder named `override` or spread out over the various type folders. You can change how overridden files are filtered by [`Options Menu->Show Override Files`](Documentation-Options#show-override-files).
 
 On top of the navigation bar you can find a quick search button ([[images/magnify16.png]]). Clicking on it opens a popup panel where you can enter the desired resource name. A dynamic list will show you all files matching the currently entered text. Simply select the entry in the list and press enter to open the resource. Alternatively you can click either of the three buttons next to the search field to open the selected resource in the main window, a separate window or cancel the whole search operation.
 
-In many cases you don't know the actual name of the resource. In this case you can try your luck with one of the many search options found in the [`Search Menu`](Documentation-Search).
+Often you don't know the actual name of the resource. In these cases you can try your luck with one of the many search options found in the [`Search Menu`](Documentation-Search).
 
 For `CRE`, `ITM`, `SPL` or `STO` files you can open [`Search Menu->CRE/ITM/SPL/STO...`](Documentation-Search#cre-itm-spl-sto) and enter the full or partial name in the search field. Select the resource type and click on the Search button or press Enter to execute the search.
 
-To search for keywords in text files you can select [`Search Menu->Text Search`](Documentation-Search#text-search) followed by the resource type to search.
+To search for keywords or passages in text files you can select [`Search Menu->Text Search`](Documentation-Search#text-search) followed by the resource type to search.
 
 To search for certain string references used in dialogs or descriptions you can select [`Search Menu->StringRef...`](Documentation-Search#stringref).
 
-The [`Search Menu->Extended search...`](Documentation-Search#extended-search) allows you to search for one or more keywords or values in any given field of structured resources.
+The [`Search Menu->Advanced Search->Legacy extended search...`](Documentation-Search#extended-search) allows you to search for one or more keywords or values in any given field of structured resources. This search feature was recently superseded by the Advanced Search.
+
+The [`Search Menu->Advanced Search->Advanced search...`](Documentation-Search-Advanced) is more powerful and flexible than the legacy extended search. However, these advantages come with a slight decrease in convenience and a steeper learning curve.
 
 
 [](how-to-edit-resources)
@@ -83,7 +87,7 @@ Near Infinity is also able to view and edit files of unknown or unsupported form
 [](how-to-search-for-resources)
 #### How to Search for Resources
 
-Near Infinity provides many options to search for resources. Many of them are described in more detail in the [`Search Menu` Documentation](Documentation-Search) while others are accessible from the opened resource files themselves. This chapter deals with searching for resource references.
+Near Infinity provides many options to search for resources. Some of them are described in more detail in the [`Search Menu` Documentation](Documentation-Search) while others are accessible from the opened resource files themselves. This chapter deals with searching for resource references.
 
 Many game resources are referenced by other resources in various ways. For example, `CRE`, `ITM` or `SPL` resources are commonly referenced in script files, either directly or indirectly. `ARE` resources can refer to related `BCS`, `WED` and even `CRE` or `ITM` resources, while `ARE` resources themselves can be referenced in script files again.
 

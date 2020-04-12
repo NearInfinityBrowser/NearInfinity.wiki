@@ -12,7 +12,7 @@
 
 [![Navigation Bar](preview/ni-navi-main.jpg "Navigation Bar")](images/ni-navi-main.png)
 
-The navigation bar on the left side of the Near Infinity window provides a tree-like structure with a list of folders for each resource type and a number of additional folders which represent special folders of the game. Each folder can be expanded or collapsed by clicking left of the folder symbol or using the "Expand" ([[images/expand16.png|alt=Expand folder]]) or "Collapse" ([[images/collapse16.png|alt=Collapse folder]]) buttons from the toolbar at the top. A small number of folder may contain additional subfolders (such as the "Music" or "Save" folder).
+The navigation bar on the left side of the Near Infinity window provides a tree-like structure with a list of folders for each resource type and a number of additional folders which represent special folders of the game. Each folder can be expanded or collapsed by clicking left of the folder symbol or using the "Expand" ([[images/expand16.png|alt=Expand folder]]) or "Collapse" ([[images/collapse16.png|alt=Collapse folder]]) buttons from the toolbar at the top. A small number of folder may contain additional subfolders (such as the "Music" or "Save" folder). The folder "Special" is a virtual folder and contains various configuration files related to the game, such as `baldur.ini`, `baldur.lua` or `Var.var`. You can also access `WeiDU.log` if available.
 
 Selected resources are automatically opened in the main window of Near Infinity. Alternatively you can right-click on a resource entry to display a context menu where you can select various actions related to that resource.
 
@@ -23,7 +23,7 @@ The toolbar on top of the resource tree provides buttons to expand or collapse a
 
 At the bottom of the navigation bar you can see two big buttons labeled *"Back"* and *"Forward"*. These buttons can be used to navigate back and forth between previously selected resources and the current resource.
 
-Changes made to resources outside of Near Infinity (such as adding new resources, renaming or deleting resources) are not automatically detected by the resource tree. Use the [Refresh tree](Documentation-Game#refresh-tree) option to scan for new resources.
+Changes made to resources outside of Near Infinity (such as adding new resources, renaming or deleting resources) are not automatically detected by the resource tree. Use the [`Game Menu->Refresh tree`](Documentation-Game#refresh-tree) option or simply press `F5` to scan for resource updates.
 
 
 [](the-main-window)
@@ -53,12 +53,14 @@ The Edit tab is probably the most important area for inspecting or modifying gam
 
 The edit area is laid out as a table with two or (optionally) three columns. The first column "Attribute" specifies field and structure names for identification purposes. These fields can be selected but not edited. The second column "Value" contains the actual resource data. Value fields can be generally divided into data fields which can be edited directly or structures which may contain fields or even more structures.
 
+The [`Options menu`](Documentation-Options#show-hex-offsets) provides an option to enable a third column "Offset" in the Edit tab. It displays the absolute offset of each field and structure from the start of the resources as a hexadecimal number.
+
 Near Infinity provides a wide range of different data field types to offer a convenient way to edit data. Numeric data can either be modified directly or edited in special GUI elements displayed in the bottom region of the Edit tab. To edit data directly either double click into the field you want to edit or select the field and press `F2`. Press `Enter` to accept the new data or press `Esc` to discard them.
 
 [![Edit value inlined](preview/ni-main-edit-value-inlined.jpg "Edit value inlined")](images/ni-main-edit-value-inlined.png)  
 *Modifying a numeric value inlined.*
 
-Many data types are providing their own GUI to shield you from the raw and in many cases difficult to read data. To modify raw data anyway you can right-click on the field and select one of the many "Edit as..." options. You can always return to the original field type by selecting the "Reset field type" option.
+Many data types provide their own GUI elements to shield you from the raw and in many cases difficult to read data. To modify raw data anyway you can right-click on the field and select one of the many "Edit as..." options. You can always return to the original field type by selecting the "Reset field type" option.
 
 [![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)  
 *Selecting a new value from a list of IDS entries. (Don't forget to press "Update value" to apply the new value.)*
@@ -66,20 +68,18 @@ Many data types are providing their own GUI to shield you from the raw and in ma
 [![Special edit controls](preview/ni-main-edit-value-color.jpg "Special edit controls")](images/ni-main-edit-value-color.png)  
 *A more specialized field type for selecting color ranges.*
 
-Textual data can be modified in a similar way as numeric data. Sometimes you can edit text directly, but most of the time Near Infinity offers a GUI to help you select a new value.
+Textual data can be modified in a similar way to numeric data. Sometimes you can edit text directly, but most of the time Near Infinity offers GUI elements to help you select a new value.
 
 [![Select resource from list](preview/ni-main-edit-text-resref.jpg "Select resource from list")](images/ni-main-edit-text-resref.png)  
 *Selecting a new script resource. (Don't forget to press "Update value" to apply the new resource.)*
 
-Many structure resources contain substructures which themselves can contain even more substructures. Selecting a structure provides a read-only overview of the data contained within. To access the fields in the structure either double-click on it or select it and press the "View/Edit" button at the bottom.
+Many structured resources contain substructures which themselves can contain even more substructures. Selecting a structure provides a read-only overview of the data contained within. To access the fields in the structure either double-click on it or select it and press the "View/Edit" button at the bottom.
 
 [![Substructure overview](preview/ni-main-edit-struct-view.jpg "Substructure overview")](images/ni-main-edit-struct-view.png)  
 *Overview of an item structure in CRE resources.*
 
 [![Substructure edit window](preview/ni-main-edit-struct-window.jpg "Substructure edit window")](images/ni-main-edit-struct-window.png)  
 *Structures are presented in their own windows. You can deal with them the same way as with the main structure.*
-
-The [`Options menu`](Documentation-Options#show-hex-offsets) provides an option to enable a third column "Offset" in the Edit tab. It displays the absolute offset of each field and structure from the start of the resources as a hexadecimal number.
 
 
 [](the-raw-tab)
@@ -96,7 +96,7 @@ The hex editor also provides a context menu you can open by right-clicking into 
 [](more-tabs)
 #### More Tabs
 
-A number of resource types provide even more or completely different tabs.
+Several resource types provide even more or completely different tabs.
 
 `BCS` and `BS` resources don't provide view, edit or raw tabs. Instead you can switch between `Script source` and `Script code` tabs. The `Script source` tab provides an editor for the decompiled script source. In the `Script code` tab you can inspect the compiled byte code of BCS scripts.
 

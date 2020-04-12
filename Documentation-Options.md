@@ -3,15 +3,20 @@
 1. [Ignore Read Errors](#ignore-read-errors)
 1. [Show Unknown Resource Types](#show-unknown-resource-types)
 1. [Show Hex Offsets](#show-hex-offsets)
+1. [Show Search Names in Resource Tree](#show-search-names-in-resource-tree)
+1. [Show Overridden Files in Bold in Resource Tree](#show-overridden-files-in-bold-in-resource-tree)
 1. [Autocheck for Overrides](#autocheck-for-overrides)
+1. [Keep View after Copy Operation](#keep-view-after-copy-operation)
 1. [Show StrRefs in View Tabs](#show-strrefs-in-view-tabs)
-1. [Show Icons in DLG Tree Viewer](#show-icons-in-dlg-tree-viewer)
+1. [Show Colored Offset Fields in Edit Tabs](#show-colored-offset-fields-in-edit-tabs)
 1. [Show Colored Blocks in Raw Tabs](#show-colored-blocks-in-raw-tabs)
 1. [Script Compiler](#script-compiler)
 1. [Text Editor](#text-editor)
+1. [Dialog Tree Viewer](#dialog-tree-viewer)
 1. [Show ResourceRefs As](#show-resourcerefs-as)
 1. [Show Override Files](#show-override-files)
 1. [Default Structure Display](#default-structure-display)
+1. [Change Global Font Size](#change-global-font-size)
 1. [Look and Feel](#look-and-feel)
 1. [Text Font](#text-font)
 1. [TLK Charset](#tlk-charset)
@@ -50,10 +55,28 @@ Enable this option if you want to see resources with invalid filenames or resour
 This option adds a third column to structured resources in the "Edit" tab which displays the absolute offsets for each data field.
 
 
+[](show-search-names-in-resource-tree)
+#### Show Search Names in Resource Tree
+
+Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0.
+
+
+[](show-overridden-files-in-bold-in-resource-tree)
+#### Show Overridden Files in Bold in Resource Tree
+
+This option will show game resources in the resource tree in bold when they are present in the override folder. It is mostly useful in conjunction with [`Show Override Files`](#show-override-files) set to `In ??? Folders (CRE, SPL, ...)` or `Split Between ??? and Override Folders`.
+
+
 [](autocheck-for-overrides)
 #### Autocheck for Overrides
 
 This option instructs Near Infinity to check whether resources have been overridden each time a resource has been requested. If this option has been disabled then Near Infinity will only check for the existence of overridden resources after [opening a new game](Documentation-Game#open-game) or [refreshing the resource tree](Documentation-Game#refresh-tree).
+
+
+[](keep-view-after-copy-operation)
+#### Keep View after Copy Operation
+
+By default the `Add copy of` operation on a resource will automatically select the newly created file. Enable this option to keep the original file selected.
 
 
 [](show-strrefs-in-view-tabs)
@@ -61,10 +84,11 @@ This option instructs Near Infinity to check whether resources have been overrid
 
 If this option is enabled you can see the string reference numbers for each string in game resources.
 
-[](show-icons-in-dlg-tree-viewer)
-#### Show Icons in DLG Tree Viewer
 
-This option controls whether to show small graphical icons in front of state or reply nodes in the DLG tree view tab.
+[](show-colored-offset-fields-in-edit-tabs)
+#### Show Colored Offset Fields in Edit Tabs
+
+Enable this option to colorize offset fields in structured resources.
 
 
 [](show-colored-blocks-in-raw-tabs)
@@ -76,8 +100,9 @@ With this option you can control whether data structures are colored in Raw tabs
 [](script-compiler)
 #### Script Compiler
 
-- **Autocheck BCS** Enabling this option instructs Near Infinity to automatically check each opened BCS resource for errors.
-- **Show more compiler warnings** With this option enabled the script compiler will generate an additional set of less severe warning messages.
+- **Autocheck BCS:** Enabling this option instructs Near Infinity to automatically check each opened BCS resource for errors.
+- **Show more compiler warnings:** With this option enabled the script compiler will generate an additional set of less severe warning messages.
+- **Autogenerate BCS comments:** Enable this option to show helpful comments containing creature/item/spell names or resolved string references.
 
 
 [](text-editor)
@@ -97,15 +122,29 @@ With this option you can control whether data structures are colored in Raw tabs
   - **Color Scheme for LUA** allows you to choose a syntax highlighting scheme of your choice for LUA files which are only available in Enhanced Edition games.
   - **Color Scheme for SQL** allows you to choose a syntax highlighting scheme of your choice for SQL files which are only available in Enhanced Edition games.
   - **Color Scheme for text strings** allows you to choose a simple syntax highlighting scheme of your choice for text strings from the dialog.tlk.
+  - **Color Scheme for WeiDU log** allows you to choose a simple syntax highlighting scheme of your choice for the WeiDU.log.
   - **Enable Syntax Highlighting for GLSL** enables or disables syntax highlighting for GLSL resources.
   - **Enable Syntax Highlighting for LUA** enables or disables syntax highlighting for LUA resources.
   - **Enable Syntax Highlighting for SQL** enables or disables syntax highlighting for SQL resources.
   - **Enable Syntax Highlighting for text strings** enables or disables syntax highlighting for text strings from the dialog.tlk.
+  - **Enable Syntax Highlighting WeiDU.log** enables or disables syntax highlighting for the WeiDU.log.
   - **Enable Code Folding for GLSL** enables or disables the code folding feature for GLSL resources. With this feature you can hide or unhide blocks of code for better readability.
 - **Show Spaces and Tabs** displays special symbols to identify spaces and tabs in the text editor.
 - **Show End of Line** displays special symbols for line breaks.
 - **Show Highlighted Current Line:** If enabled text resources display a different background color for the line containing the text cursor.
 - **Show Line Numbers** displays line numbers on the left margin of the opened text file if enabled.
+
+
+[](dialog-tree-viewer)
+#### Dialog Tree Viewer
+
+- **Show icons:** Enable to show a symbolic icon in front of each state or response node to quickly tell them apart.
+- **Always show State 0:** Enable to always show the State 0 entry as a starting state in the tree. May be useful for debugging purposes.
+- **Show colored entries from other dialogs:** Enable to colorize entries from external DLG resources.
+- **Break cycles (NWN like tree):** Enable to breaks duplicate state/response cycles. They will instead link to the first available cycle. Prevents infinite recursion in the dialog tree.
+- **Use different color for responses (PC replies):** Enable to colorize response nodes.
+- **Show state/response numbers:** Enable to show state and response numbers in front of the respective nodes. Enabling this option is strongly recommended.
+
 
 [](show-resourcerefs-as)
 #### Show ResourceRefs As
@@ -132,6 +171,12 @@ Controls how to filter resources in the navigation bar that can be found in the 
 Controls which tab is displayed by default when you open a structured resource (such as `ARE`, `CRE`, `ITM` or `SPL`).
 
 Available options: `View` and `Edit`.
+
+
+[](change-global-font-size)
+#### Change Global Font Size
+
+Allows you to scale all text in Near Infinity. This option is mainly intended as a work-around for the inability of UI controls to scale depending on DPI settings of the display. It is recommended to use settings identical or close to the display scaling settings of your operating system. You may have to restart Near Infinity for the changes to take effect.
 
 
 [](look-and-feel)

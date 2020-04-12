@@ -14,7 +14,7 @@
 
 This submenu contains a list of available resource types. Select one of them to create a new resource of that type from scratch.
 
-**Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`, or restart Near Infinity.
+**Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
 
 
 [](open-in-new-window)
@@ -26,17 +26,17 @@ This option opens a duplicate view of the selected resource in a child window. A
 [](export)
 #### Export...
 
-By selecting this option you can create a copy of the selected resource under a different name.
+By selecting this option you can create a copy of the selected resource under a different name in a folder of your choice.
 
 **Note:** Modifications made to the currently selected resource are not exported unless saved.
 
-**Note 2:** The saved resource is not automatically registerd as an internal resource. You have to refresh the resource tree either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or its shortcut `F5`.
+**Note 2:** The exported resource is not automatically registered as an internal resource if it's located in any of the override folders. You have to refresh the resource tree either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or its shortcut `F5`.
 
 
 [](add-copy-of)
 #### Add Copy Of...
 
-This option works similar to [`Export...`](#export). However, you can only choose the file name without extension and the resource is automatically saved into the game's override folder. You don't have to refresh the resource tree either.
+This option works similarly to [`Export...`](#export). However, you can only choose the file name without extension and the resource is automatically saved into the game's override folder. You don't have to refresh the resource tree either.
 
 
 [](rename)
