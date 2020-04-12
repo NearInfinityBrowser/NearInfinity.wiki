@@ -15,8 +15,6 @@ In addition, it is possible to export or import filter configurations, which all
 
 The results list consists of a detailed description of all matches, which can be used to jump directly to the requested resource field or can be exported as a text file.
 
-// Depending on a chosen filter mode only resources matching all filters, one or more filters or exactly one filter are added to the results list.
-
 
 [](advanced-search-dialog)
 ## The Advanced Search Dialog
@@ -120,7 +118,7 @@ This section allows you to define the actual search pattern for the field conten
 
 `Bitfield`: This type allows you to search for specific flags or flag combination in various ways.
 
-[[imagesni-search-advanced-filter-value-bitfield-flags.png/|alt=Value bitfield flags]]
+[[images/ni-search-advanced-filter-value-bitfield-flags.png/|alt=Value bitfield flags]]
 
 Click on `Set options...` to open a list of bits to select or unselect. You can enable or disable bits individually or use the buttons at the bottom to operate on all bits at once.
 
