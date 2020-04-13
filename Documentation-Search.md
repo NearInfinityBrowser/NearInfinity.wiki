@@ -26,7 +26,7 @@ With this option you can find resources by their (identified or unidentified) na
 
 ##### <a name="advanced-search"></a> Advanced search...
 
-This is a powerful and flexible tool to search for almost any kind of information in structured resources, such as `ARE`, `CRE`, `ITM` or `SPL`. A detailed description can be found in the [Advanced Search Documentation](Documentation-Search-Advanced).
+This is a powerful and flexible tool to search for almost any kind of information in structured resources, such as `ARE`, `CRE`, `ITM` or `SPL`. A detailed description can be found in the [Advanced Search Documentation](Documentation-Advanced-Search).
 
 **Shortcut:** `Ctrl+Alt+A` (Mac OS X: `Command+Option+A`)
 

@@ -5,7 +5,7 @@
   * [File Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-File)
   * [Edit Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Edit)
   * [Search Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Search)
-    * [Advanced Search](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Search-Advanced)
+    * [Advanced Search](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Advanced-Search)
   * [Tools Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools)
     * [BAM Converter](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools-BAM-Converter)
   * [Options Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Options)

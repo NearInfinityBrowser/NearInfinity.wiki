@@ -66,7 +66,7 @@ To search for certain string references used in dialogs or descriptions you can 
 
 The [`Search Menu->Advanced Search->Legacy extended search...`](Documentation-Search#extended-search) allows you to search for one or more keywords or values in any given field of structured resources. This search feature was recently superseded by the Advanced Search.
 
-The [`Search Menu->Advanced Search->Advanced search...`](Documentation-Search-Advanced) is more powerful and flexible than the legacy extended search. However, these advantages come with a slight decrease in convenience and a steeper learning curve.
+The [`Search Menu->Advanced Search->Advanced search...`](Documentation-Advanced-Search) is more powerful and flexible than the legacy extended search. However, these advantages come with a slight decrease in convenience and a steeper learning curve.
 
 
 #### <a name="how-to-edit-resources"></a> How to Edit Resources
