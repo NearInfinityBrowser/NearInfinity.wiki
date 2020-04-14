@@ -90,7 +90,7 @@ This section deals with field names. It is possible to target fields by `Name`, 
 
 `Absolute Offset` can be used to define an absolute numeric offset from the start of the resource. This option is useful if the field can be found at a fixed position within the resource. "Structure level" settings are ignored in this mode since field position is fixed.
 
-**Hint:** Offset input can be done in decimal notation (just by entering the number) or hexadecimal notation (by using "0x" prefix or "h" suffix). The input control will automatically change mode to the last notation entered. Alternativaly you can right-click to change notation manually.
+**Hint:** Offset input can be done in decimal notation (just by entering the number) or hexadecimal notation (by using "0x" prefix or "h" suffix). The input control will automatically change mode to the last notation entered. Alternatively you can right-click to change notation manually.
 
 
 ### <a name="filter-dialog-value"></a> Value
