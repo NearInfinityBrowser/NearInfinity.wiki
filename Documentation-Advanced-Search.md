@@ -123,23 +123,23 @@ The bottom-most option of the filter dialog, `Invert match`, inverts the search 
 
 #### Example 1: Filter only enchanted longswords equippable by the player
 
-[[images/ni-search-advanced-example1.png|alt=Example: Filter enchanted longswords available to the player]]
+[[images/ni-search-advanced-example1.png|alt=Example: Filter enchanted longswords available to the player]]  
 **Configuration file:** <a href="files/itm_enchanted_longswords.xml" download>itm_enchanted_longswords.xml</a>
 
 
 #### Example 2: Filter items exclusively available to shamans
 
-[[images/ni-search-advanced-example2.png|alt=Example: Filter items exclusively available to shamans]] 
+[[images/ni-search-advanced-example2.png|alt=Example: Filter items exclusively available to shamans]]  
 **Configuration file:** <a href="files/itm_restrict_shaman_only.xml" download>itm_restrict_shaman_only.xml</a>
 
 
 #### Example 3: Filter hostile creatures carrying superior healing potions which can be looted by the player
 
-[[images/ni-search-advanced-example3.png|alt=Example: Filter hostile creatures carrying superior healing potions]] 
+[[images/ni-search-advanced-example3.png|alt=Example: Filter hostile creatures carrying superior healing potions]]  
 **Configuration file:** <a href="files/cre_with_droppable_potn55.xml" download>cre_with_droppable_potn55.xml</a>
 
 
 #### Example 4: Filter all weapons dealing fire damage
 
-[[images/ni-search-advanced-example4.png|alt=Example: Filter weapons dealing fire damage]] 
+[[images/ni-search-advanced-example4.png|alt=Example: Filter weapons dealing fire damage]]  
 **Configuration file:** <a href="files/itm_dealing_fire_damage.xml" download>itm_dealing_fire_damage.xml</a>
