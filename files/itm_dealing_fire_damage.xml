@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<advancedsearch version="1">
+    <resourcetype>ITM</resourcetype>
+    <mode>and</mode>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Weapon proficiency</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="number">
+            <input type="min">0</input>
+            <input type="max">0</input>
+        </pattern>
+        <invert>1</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0">
+            <child>Item ability</child>
+            <child>Effect</child>
+        </structure>
+        <field type="name">
+            <input type="value">Type</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="number">
+            <input type="min">12</input>
+            <input type="max">12</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0">
+            <child>Item ability</child>
+            <child>Effect</child>
+        </structure>
+        <field type="name">
+            <input type="value">Damage type</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="text">
+            <input type="value">FIRE</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0">
+            <child>Item ability</child>
+            <child>Effect</child>
+        </structure>
+        <field type="name">
+            <input type="value">Amount</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="number">
+            <input type="min">0</input>
+            <input type="max">0</input>
+        </pattern>
+        <invert>1</invert>
+    </filter>
+</advancedsearch>

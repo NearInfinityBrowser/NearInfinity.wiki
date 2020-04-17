@@ -34,7 +34,7 @@ The **filter list** consists of all the filter entries you have defined to narro
 
 Filters can be added, edited or removed from the list. This can be done with the buttons below the filter list or by a context menu by right-clicking into the list box.
 - `Add filter...` Opens the filter dialog to define a new filter that is added to the list. The filter dialog is described in more detail [down below](#filter-dialog).
-- `Clone filter...` Opens the filter dialog to define a new filter with cloned settings from the currently selected filter. This is useful if you want to add multiple filters with similar definitions. This option is only available from the context menu.
+- `Clone filter...` Opens the filter dialog to define a new filter with cloned settings from the currently selected filter. This is useful if you want to add multiple filters with similar definitions.
 - `Edit filter...` Opens an existing filter in the filter dialog where you can make changes.
 - `Remove filter` Removes the selected filter from the list.
 - `Remove all filters` Clears the whole filter list at once.
@@ -135,18 +135,22 @@ The bottom-most option of the filter dialog, `Invert match`, inverts the search 
 #### Example 1: Filter only enchanted longswords equippable by the player
 
 [[images/ni-search-advanced-example1.png|alt=Example: Filter enchanted longswords available to the player]]
+**Configuration file:** <a href="files/itm_enchanted_longswords.xml" download="itm_enchanted_longswords.xml">itm_enchanted_longswords.xml</a>
 
 
 #### Example 2: Filter items exclusively available to shamans
 
 [[images/ni-search-advanced-example2.png|alt=Example: Filter items exclusively available to shamans]] 
+**Configuration file:** <a href="files/itm_restrict_shaman_only.xml" download="itm_restrict_shaman_only.xml">itm_restrict_shaman_only.xml</a>
 
 
 #### Example 3: Filter hostile creatures carrying superior healing potions which can be looted by the player
 
 [[images/ni-search-advanced-example3.png|alt=Example: Filter hostile creatures carrying superior healing potions]] 
+**Configuration file:** <a href="files/cre_with_droppable_potn55.xml" download="cre_with_droppable_potn55.xml">cre_with_droppable_potn55.xml</a>
 
 
 #### Example 4: Filter all weapons dealing fire damage
 
 [[images/ni-search-advanced-example4.png|alt=Example: Filter weapons dealing fire damage]] 
+**Configuration file:** <a href="files/itm_dealing_fire_damage.xml" download="itm_dealing_fire_damage.xml">itm_dealing_fire_damage.xml</a>

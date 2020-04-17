@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<advancedsearch version="1">
+    <resourcetype>ITM</resourcetype>
+    <mode>and</mode>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Category</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="text">
+            <input type="value">Large swords</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Weapon proficiency</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="text">
+            <input type="value">PROFICIENCYLONGSWORD</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Enchantment</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="number">
+            <input type="min">0</input>
+            <input type="max">0</input>
+        </pattern>
+        <invert>1</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Flags</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="bitfield">
+            <input type="value">0xc</input>
+            <input type="mode">and</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+</advancedsearch>

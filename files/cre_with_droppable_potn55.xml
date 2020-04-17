@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<advancedsearch version="1">
+    <resourcetype>CRE</resourcetype>
+    <mode>and</mode>
+    <filter>
+        <structure group="1" recursive="0" regex="0"/>
+        <field type="name">
+            <input type="value">Allegiance</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="text">
+            <input type="value">ENEMY</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0">
+            <child>Item</child>
+        </structure>
+        <field type="name">
+            <input type="value">Item</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="resource">
+            <input type="value">POTN55</input>
+            <input type="ext">ITM</input>
+        </pattern>
+        <invert>0</invert>
+    </filter>
+    <filter>
+        <structure group="1" recursive="0" regex="0">
+            <child>Item</child>
+        </structure>
+        <field type="name">
+            <input type="value">Flags</input>
+            <input type="case">0</input>
+            <input type="regex">0</input>
+        </field>
+        <pattern type="bitfield">
+            <input type="value">0x8</input>
+            <input type="mode">and</input>
+        </pattern>
+        <invert>1</invert>
+    </filter>
+</advancedsearch>
