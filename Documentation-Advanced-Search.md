@@ -127,7 +127,6 @@ The bitfield `Mode` controls how flags are considered a match:
 
 
 [[images/ni-search-advanced-filter-invert-match.png|alt=Invert match]]
-
 The bottom-most option of the filter dialog, `Invert match`, inverts the search result for this filter, so that only resource fields NOT matching the filter definition will be added to the results list.
 
 
