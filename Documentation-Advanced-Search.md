@@ -39,6 +39,9 @@ Filters can be added, edited or removed from the list. This can be done with the
 - `Remove filter` Removes the selected filter from the list.
 - `Remove all filters` Clears the whole filter list at once.
 
+[[images/ni-search-advanced-resource-add-filter.png|alt=Resource: Add to Advanced Search]]  
+**Hint:** For convenience it is possible to auto-generate filters from an opened structured resource. Select the field you want to filter in the `Edit` tab and right-click to open the context menu. Select `Add to Advanced Search` to have a new filter added to the search dialog with the data from the resource field. Resource type will be set automatically in the Advanced Search dialog to match the selected resource.
+
 The `Save filters...` button can be used to export the current search configuration. A save dialog prompts you for the location and name of the configuration file. With the `Load filters...` button you can import an existing configuration file. This operation will overwrite current settings.
 
 Configuration is saved as xml data and should be mostly self-explanatory, so it is possible to make changes with external text editors or even create your own configuration files from scratch.
