@@ -1,15 +1,15 @@
-1. [Backup on Save](#backup-on-save)
+1. [Backup on save](#backup-on-save)
 1. [Ignore Override](#ignore-override)
-1. [Ignore Read Errors](#ignore-read-errors)
-1. [Show Unknown Resource Types](#show-unknown-resource-types)
-1. [Show Hex Offsets](#show-hex-offsets)
-1. [Show Search Names in Resource Tree](#show-search-names-in-resource-tree)
-1. [Show Overridden Files in Bold in Resource Tree](#show-overridden-files-in-bold-in-resource-tree)
+1. [Ignore read errors](#ignore-read-errors)
+1. [Show unknown resource types](#show-unknown-resource-types)
+1. [Show hex offsets](#show-hex-offsets)
+1. [Show search names in resource tree](#show-search-names-in-resource-tree)
+1. [Show overridden files in bold in resource tree](#show-overridden-files-in-bold-in-resource-tree)
 1. [Autocheck for Overrides](#autocheck-for-overrides)
-1. [Keep View after Copy Operation](#keep-view-after-copy-operation)
-1. [Show StrRefs in View Tabs](#show-strrefs-in-view-tabs)
-1. [Show Colored Offset Fields in Edit Tabs](#show-colored-offset-fields-in-edit-tabs)
-1. [Show Colored Blocks in Raw Tabs](#show-colored-blocks-in-raw-tabs)
+1. [Keep view after copy operation](#keep-view-after-copy-operation)
+1. [Show Strrefs in View tabs](#show-strrefs-in-view-tabs)
+1. [Show colored structures in Edit tabs](#show-colored-structures-in-edit-tabs)
+1. [Show colored blocks in Raw tabs](#show-colored-blocks-in-raw-tabs)
 1. [Script Compiler](#script-compiler)
 1. [Text Editor](#text-editor)
 1. [Dialog Tree Viewer](#dialog-tree-viewer)
@@ -25,7 +25,7 @@
 
 ## Options Menu
 
-#### <a name="backup-on-save"></a> Backup on Save
+#### <a name="backup-on-save"></a> Backup on save
 
 Enabling this option instructs Near Infinity to make a backup of a resource whenever you save any modifications. Backups can be restored either by right-clicking on a resource in the navigation bar and selecting "Restore backup" from the context menu or by selecting a resource in the navigation bar and choosing [`Restore backup`](Documentation-File#restore-backup) from the `File` menu.
 
@@ -35,27 +35,27 @@ Enabling this option instructs Near Infinity to make a backup of a resource when
 This option instructs Near Infinity to ignore any files found in the override folder(s) of the game. It can be used to inspect resources in their original state.
 
 
-#### <a name="ignore-read-errors"></a> Ignore Read Errors
+#### <a name="ignore-read-errors"></a> Ignore read errors
 
 Enable this option to prevent displaying error message dialogs when you attempt to open corrupted or unreadable resources. Error message will be displayed in the status bar instead.
 
 
-#### <a name="show-unknown-resource-types"></a> Show Unknown Resource Types
+#### <a name="show-unknown-resource-types"></a> Show unknown resource types
 
 Enable this option if you want to see resources with invalid filenames or resource types that are not supported by the current game or not (yet) recognized by Near Infinity at all.
 
 
-#### <a name="show-hex-offsets"></a> Show Hex Offsets
+#### <a name="show-hex-offsets"></a> Show hex offsets
 
 This option adds a third column to structured resources in the "Edit" tab which displays the absolute offsets for each data field.
 
 
-#### <a name="show-search-names-in-resource-tree"></a> Show Search Names in Resource Tree
+#### <a name="show-search-names-in-resource-tree"></a> Show search names in resource tree
 
 Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0.
 
 
-#### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show Overridden Files in Bold in Resource Tree
+#### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show overridden files in bold in resource tree
 
 This option will show game resources in the resource tree in bold when they are present in the override folder. It is mostly useful in conjunction with [`Show Override Files`](#show-override-files) set to `In ??? Folders (CRE, SPL, ...)` or `Split Between ??? and Override Folders`.
 
@@ -65,22 +65,22 @@ This option will show game resources in the resource tree in bold when they are 
 This option instructs Near Infinity to check whether resources have been overridden each time a resource has been requested. If this option has been disabled then Near Infinity will only check for the existence of overridden resources after [opening a new game](Documentation-Game#open-game) or [refreshing the resource tree](Documentation-Game#refresh-tree).
 
 
-#### <a name="keep-view-after-copy-operation"></a> Keep View after Copy Operation
+#### <a name="keep-view-after-copy-operation"></a> Keep view after copy operation
 
 By default the `Add copy of` operation on a resource will automatically select the newly created file. Enable this option to keep the original file selected.
 
 
-#### <a name="show-strrefs-in-view-tabs"></a> Show StrRefs in View Tabs
+#### <a name="show-strrefs-in-view-tabs"></a> Show Strrefs in View tabs
 
 If this option is enabled you can see the string reference numbers for each string in game resources.
 
 
-#### <a name="show-colored-offset-fields-in-edit-tabs"></a> Show Colored Offset Fields in Edit Tabs
+#### <a name="show-colored-structures-in-edit-tabs"></a> Show colored structures in Edit tabs
 
-Enable this option to colorize offset fields in structured resources.
+Enable this option to colorize substructures as well as their associated offset and count fields in structured resources.
 
 
-#### <a name="show-colored-blocks-in-raw-tabs"></a> Show Colored Blocks in Raw Tabs
+#### <a name="show-colored-blocks-in-raw-tabs"></a> Show colored blocks in Raw tabs
 
 With this option you can control whether data structures are colored in Raw tabs of structured resources.
 
