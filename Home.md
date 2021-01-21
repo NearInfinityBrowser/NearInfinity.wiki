@@ -73,13 +73,15 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 
 Near Infinity &copy; 2001-2005 by Jon Olav Hauglid.
 
-Additional developers *(in chronological order)*:
+Additional developers and contributors:
+- Argent77
+- Bubb
 - devSin
+- Fredrik Lindgren (aka Wisp)
 - FredSRichardson
+- Mingun
 - Taimon
 - Valerio Bigiani (aka The Bigg)
-- Fredrik Lindgren (aka Wisp)
-- Argent77
-- Mingun
+- winterheart
 
 Current Near Infinity logo by Cuv and Troodon80.
