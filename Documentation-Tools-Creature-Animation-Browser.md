@@ -56,6 +56,8 @@ This panel allows you to set options which influence the visual appearance of th
 - **Show overlay borders:** Enable this option to draw bounding boxes around the individual sprite layers.
 - **Enable palette replacement:** Monster animations may contain global palette replacements (such as bear animations which come as cave bear, black bear or polar bear). Character animations may also use a false color palette to support individual coloring of skin, hair, cloth, weapon or armor (see color options in the [Creature Selection Panel](#creature-selection-panel). This option controls whether these palette-related features are applied.
 
+Below the options panel a list of creature animation attributes can be inspected. The `View/Edit INI` button allows you to edit the related animation definition file if available.
+
 [![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)  
 *Create animation with activated helper options.*
 
@@ -80,5 +82,5 @@ The `Loop` option controls whether playback is looped.
 
 The `Sequence` control allows you to select a specific action sequence associated with the current creature animation. By default the `Stand` sequence is preselected if available.
 
-[[images/creature-browser-controls-sequence.png]]
+[[images/creature-browser-controls-sequence.png]]  
 *Selecting a new action sequence.*
