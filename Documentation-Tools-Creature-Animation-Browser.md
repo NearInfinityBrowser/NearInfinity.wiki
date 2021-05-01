@@ -36,7 +36,7 @@ Since the creature selection panel takes up lots of screen space it can be toggl
 
 This panel allows you to set options which influence the visual appearance of the creature animation.
 
-[![Creature Browser: Settings panel](preview/creature-browser-settings.jpg "Creature Browser: Settings panel")](images/creature-browser-settings.png)
+[[images/creature-browser-settings.png]]
 
 - **Zoom:** This option magnifies the creature animation to the chosen percentage. The button next to the selection control can be used to center display on the creature if a background image is selected.
 - **Frame rate:** Defines the playback rate of the animation. By default the animation is played back at 15 frames per seconds.
@@ -56,13 +56,13 @@ This panel allows you to set options which influence the visual appearance of th
 - **Show overlay borders:** Enable this option to draw bounding boxes around the individual sprite layers.
 - **Enable palette replacement:** Monster animations may contain global palette replacements (such as bear animations which come as cave bear, black bear or polar bear). Character animations may also use a false color palette to support individual coloring of skin, hair, cloth, weapon or armor (see color options in the [Creature Selection Panel](#creature-selection-panel). This option controls whether these palette-related features are applied.
 
-[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)
+[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)  
 *Create animation with activated helper options.*
 
 
 ## <a name="media-control-panel"></a> Control Panel
 
-[![Creature Browser: Control panel](preview/creature-browser-controls.jpg "Creature Browser: Control panel")](images/creature-browser-controls.png)
+[[images/creature-browser-controls.png]]
 
 This panel controls playback as well as orientation and action sequence of the creature animation.
 
@@ -80,5 +80,5 @@ The `Loop` option controls whether playback is looped.
 
 The `Sequence` control allows you to select a specific action sequence associated with the current creature animation. By default the `Stand` sequence is preselected if available.
 
-![Sequence selection](images/creature-browser-controls-sequence.png "Sequence selection")
+[[images/creature-browser-controls-sequence.png]]
 *Selecting a new action sequence.*
