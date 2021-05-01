@@ -1,5 +1,6 @@
 1. [New Resource](#new-resource)
 1. [Open in New Window](#open-in-new-window)
+1. [Find references...](#find-references)
 1. [Export...](#export)
 1. [Add Copy Of...](#add-copy-of)
 1. [Rename...](#rename)
@@ -19,6 +20,11 @@ This submenu contains a list of available resource types. Select one of them to 
 #### <a name="open-in-new-window"></a> Open in New Window
 
 This option opens a duplicate view of the selected resource in a child window. Alternatively you can right-click on the selected resource in the navigation bar and select `Open in new window` from the context menu.
+
+
+#### <a name="find-references"></a> Find references...
+
+This option enables you to check whether the selected resource is referenced by any other resources of the game. A selection dialog allows you to restrict the search to specific resource types. By default the most relevant types are already preselected. However, you can freely enable or disable resource types on the list, either manually or by using the buttons at the bottom of the dialog.
 
 
 #### <a name="export"></a> Export...

@@ -1,8 +1,9 @@
 1. [Backup on save](#backup-on-save)
+1. [Allow launching games](#allow-launching-games)
 1. [Ignore Override](#ignore-override)
 1. [Ignore read errors](#ignore-read-errors)
 1. [Show unknown resource types](#show-unknown-resource-types)
-1. [Show hex offsets](#show-hex-offsets)
+1. [Show table columns](#show-table-columns)
 1. [Show search names in resource tree](#show-search-names-in-resource-tree)
 1. [Show overridden files in bold in resource tree](#show-overridden-files-in-bold-in-resource-tree)
 1. [Autocheck for Overrides](#autocheck-for-overrides)
@@ -30,6 +31,17 @@
 Enabling this option instructs Near Infinity to make a backup of a resource whenever you save any modifications. Backups can be restored either by right-clicking on a resource in the navigation bar and selecting "Restore backup" from the context menu or by selecting a resource in the navigation bar and choosing [`Restore backup`](Documentation-File#restore-backup) from the `File` menu.
 
 
+#### <a name="allow-launching-games"></a> Allow launching games
+
+Enabling this option allows you to launch the game directly from Near Infinity. The game executable is determined based on the detected game. Custom executables can be defined by using [bookmarks](Documentation-Game#bookmarked-games).
+
+![Launch Game button](images/ni-launch-game-button.png "Launch Game button")
+*The "Launch Game" button can be found at the top of the resource selection panel.*
+
+![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")
+*A popup menu shows up if more than one potential game executables are available.*
+
+
 #### <a name="ignore-override"></a> Ignore Override
 
 This option instructs Near Infinity to ignore any files found in the override folder(s) of the game. It can be used to inspect resources in their original state.
@@ -45,14 +57,19 @@ Enable this option to prevent displaying error message dialogs when you attempt 
 Enable this option if you want to see resources with invalid filenames or resource types that are not supported by the current game or not (yet) recognized by Near Infinity at all.
 
 
-#### <a name="show-hex-offsets"></a> Show hex offsets
+#### <a name="show-table-columns"></a> Show table columns
 
-This option adds a third column to structured resources in the "Edit" tab which displays the absolute offsets for each data field.
+This section allows you to customize the table view of structured resources.
+
+- **Show field offsets:** This option adds a third column to structured resources in the "Edit" tab which displays the absolute offsets for each data field.
+- **Show relative field offsets:** This option adds relative offsets to the offset column. It is only available for substructures. Requires the option `Show field offsets` to be enabled.
+- **Show field sizes:** This option adds a fourth column to structured resources in the "Edit" tab which displays the size of fields and substructures in bytes.
+- **Field size as hex number:** If this option is enabled then field size values are displayed in hexadecimal notation. Requires the option `Show field sizes` to be enabled.
 
 
 #### <a name="show-search-names-in-resource-tree"></a> Show search names in resource tree
 
-Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0.
+Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0. Other games will show search names only for selected `ARE` resources.
 
 
 #### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show overridden files in bold in resource tree
@@ -166,19 +183,19 @@ Allows you to choose how to render the graphical user interface (GUI) of Near In
 
 **Examples:**
 
-[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)  
+[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)
 *Look & Feel: Metal*
 
-[![Look and Feel: Nimbus](preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](images/gui-scheme-nimbus.png)  
+[![Look and Feel: Nimbus](preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](images/gui-scheme-nimbus.png)
 *Look & Feel: Nimbus*
 
-[![Look and Feel: CDE/Motif](preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](images/gui-scheme-motif.png)  
+[![Look and Feel: CDE/Motif](preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](images/gui-scheme-motif.png)
 *Look & Feel: CDE/Motif*
 
-[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)  
+[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)
 *Look & Feel: Native (Windows)*
 
-[![Look and Feel: Mac OS X](preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](images/gui-scheme-native-osx.png)  
+[![Look and Feel: Mac OS X](preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](images/gui-scheme-native-osx.png)
 *Look & Feel: Native (Mac OS X)*
 
 

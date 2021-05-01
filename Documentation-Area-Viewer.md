@@ -11,7 +11,7 @@
 
 ## <a name="overview"></a> Overview
 
-[![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)  
+[![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)
 *BG2 Docks at day in the Area Viewer using "Auto-fit" zoom with all available layers enabled*
 
 The Area Viewer can be used to create a graphical representation of a map with any of its content, such as actors, regions, door and wall polygons, or optionally display search, height or light maps as semi-transparent overlays. You can choose specific daylight conditions, enable time schedules or display still or animated (water) overlays.
@@ -43,13 +43,13 @@ Below the controls panel you can find the `Information` panel. It provides addit
 
 The `Visual State` section provides options applied to the map as a whole. With the `Time` button you can select a specific time of day. The map will automatically adapt the lighting conditions when needed or even display a separate night map if available. If `Enable time schedules` is active it will also update the visibility of certain map elements at a specific time, such as actors or ambient sounds.
 
-[![Area Viewer: At Day](preview/area-viewer-day.jpg "Area Viewer: At Day")](images/area-viewer-day.jpg)  
+[![Area Viewer: At Day](preview/area-viewer-day.jpg "Area Viewer: At Day")](images/area-viewer-day.jpg)
 *Map by day.*
 
-[![Area Viewer: At Dawn/Dusk](preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](images/area-viewer-dawn.jpg)  
+[![Area Viewer: At Dawn/Dusk](preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](images/area-viewer-dawn.jpg)
 *Map at dusk or dawn.*
 
-[![Area Viewer: At Night](preview/area-viewer-night.jpg "Area Viewer: At Night")](images/area-viewer-night.jpg)  
+[![Area Viewer: At Night](preview/area-viewer-night.jpg "Area Viewer: At Night")](images/area-viewer-night.jpg)
 *Map at night (using separate night map).*
 
 With the `Draw closed` checkbox you can control whether to display open or closed doors. The term `door` is used very loosely in this context. A number of maps are making use of doors in very creative ways (e.g. for displaying the evil/good challenge room designs on the BG2 Pocket Plane map).
@@ -66,15 +66,21 @@ With the `Zoom map` feature you can freely zoom in or out of the map. The `Auto-
 This section includes all elements found in ARE and WED resources that can be placed somewhere on the map, such as ARE's actors, regions or background animations or WED's door and wall polygons. These objects are either displayed as icons on the map or are using polygons if available.
 
 **Actors:**
-Actors are displayed as icons in different colors to visualize their initial allegiance. Not all actors are defined directly in the ARE resource though. Actors spawned by associated INI files can be made out by a small "INI" text at the top-right of their icons. Hovering over them with the mouse cursor displays their actual creature name in the `Information` panel as well as a tooltip. Selecting an actor icon opens its associated `Actor` structure from the ARE resource or the relevant INI file.
+Actors can be displayed as icons in different colors to visualize their initial allegiance. It is also possible to display the actual creature animation, either as still frame or as animated version. Not all actors are defined directly in the ARE resource though. Actors spawned by associated INI files can be made out by a small "INI" text at the top-right of their icons. Global actors from saved games can be made out by a small "GAM" text instead. Hovering over them with the mouse cursor displays their actual creature name in the `Information` panel as well as a tooltip. Selecting an actor icon opens its associated `Actor` structure from the ARE resource, the relevant INI file or the associated saved game structure.
 
-Available icons:  
+Available icons:
 - [[images/area-viewer-icon-actor-blue.png]] Neutral actors defined directly in the ARE resources.
 - [[images/area-viewer-icon-actor-blue-ini.png]] Neutral actors defined in an associated INI resource.
+- [[images/area-viewer-icon-actor-blue-gam.png]] Neutral global actors defined in the associated saved game.
 - [[images/area-viewer-icon-actor-green.png]] Friendly actors defined directly in the ARE resource.
 - [[images/area-viewer-icon-actor-green-ini.png]] Friendly actors defined in an associated INI resource.
+- [[images/area-viewer-icon-actor-green-gam.png]] Friendly global actors defined in the associated saved game.
 - [[images/area-viewer-icon-actor-red.png]] Hostile actors defined directly in the ARE resource.
 - [[images/area-viewer-icon-actor-red-ini.png]] Hostile actors defined in an associated INI resource.
+- [[images/area-viewer-icon-actor-red-gam.png]] Hostile global actors defined in the associated saved game.
+
+[![Area Viewer: Real actor animations](preview/area-viewer-actor-animations.jpg "Area Viewer: Real actor animations")](images/area-viewer-actor-animations.jpg)
+*Real actor animations with their visible selection circle.*
 
 **Regions:**
 Regions are displayed as red polygons. You can find out more about individual regions by hovering over them with the mouse cursor. The `Information` panel on the right as well as a tooltip will show the name and type of the region. Selecting a region polygon opens its associated `Trigger` structure from the ARE resource.
@@ -118,7 +124,7 @@ Door polygons are displayed as light purple polygons. These objects are defined 
 **Wall Polygons**
 Wall polygons are displayed as green polygons. These objects define how objects behind it are covered. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a wall polygon opens its associated `Wall polygon` structure from the WED resource.
 
-[![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)  
+[![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)
 *BG2 "Docks" map with many active layers.*
 
 

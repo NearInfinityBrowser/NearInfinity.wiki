@@ -33,7 +33,7 @@ This is a powerful and flexible tool to search for almost any kind of informatio
 
 ##### <a name="extended-search"></a> Legacy extended search...
 
-Allows you to filter resources by a multitude of keywords or values. With the option "Custom Filters" you can also search for field names and data not covered by the predefined filter entries. It's less powerful than the [`Advanced search`](#advanced-search), but more convenient to use.
+Allows you to filter resources by a multitude of keywords or values. With the option "Custom Filters" you can also search for field names and data not covered by the predefined filter entries. It's less powerful than the [`Advanced search`](#advanced-search), but more convenient to use. **Note:** This search is not maintained anymore and may be removed in a future update.
 
 **Shortcut:** `Ctrl+Alt+X` (Mac OS X: `Command+Option+X`)
 

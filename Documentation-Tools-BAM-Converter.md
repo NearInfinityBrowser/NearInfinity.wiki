@@ -30,7 +30,7 @@ The `Frames` tab deals with anything frames-related and also provides controls f
 
 The frames list and related buttons on the left side controls the frames which are used to define animation sequences.
 
-The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.  
+The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.
 **Note:** Both `Add...` options can only import frames to the frames list. Cycle definitions from selected BAM files or resources are ignored.
 
 `Import BAM file...` can be used to import full frames and cycle definitions from a selected BAM file. If frames or cycles have already been defined then a dialog lets you choose whether to append frames and cycles from the selected file or replace the whole content. `Import BAM resource...` lets you choose from a list of internal game resources instead.
@@ -44,9 +44,9 @@ The buttons on the right side can be used to manipulate the frames order. The "U
 
 #### <a name="frame-information"></a> Frame Information
 
-On the right side you can see two regions labeled `Frame x` and `Quick Preview`. 
+On the right side you can see two regions labeled `Frame x` and `Quick Preview`.
 
-The `Quick Preview` can give you a visual representation of the selected frame, including its center position. 
+The `Quick Preview` can give you a visual representation of the selected frame, including its center position.
 
 The `Frame x` section provides information about the selected frame's dimension and allows you to inspect or modify its center position. If you selected `Legacy (v1)` in the `BAM Version` field of the Output options you can also choose whether to compress the frame. (**Hint:** You can define the center position of multiple frames at once by selecting more than one frame from the list and enter the desired values. You can also prepend the values by `++` or `--` to move the center coordinates for each frame in positive or negative directions by the specified amount.)
 
@@ -55,7 +55,7 @@ The `Frame x` section provides information about the selected frame's dimension 
 
 This section allows you specify the BAM output format. Supported formats are `Legacy (v1)` and `PVRZ-based (v2)`.
 
-`Legacy (v1)` lets you create a BAM file in the format supported by the non-enhanced Infinity Engine games. The checkbox `Compress BAM` controls whether to create uncompressed `BAM V1` files (when unchecked) or compressed `BAMC` files (when checked). 
+`Legacy (v1)` lets you create a BAM file in the format supported by the non-enhanced Infinity Engine games. The checkbox `Compress BAM` controls whether to create uncompressed `BAM V1` files (when unchecked) or compressed `BAMC` files (when checked).
 
 You have also the opportunity to inspect or modify the palette of the resulting BAM file. Click on the `Palette...` button to open a new dialog:
 
@@ -153,14 +153,14 @@ The `Cancel` button should be self-explanatory. It cancels the whole BAM creatio
 
 With the `Save output file...` button you can finally generate the resulting BAM file based on the current BAM configuration.
 
-The checkbox `Close dialog after conversion` should be self-explanatory as well. Selecting it causes the converter to close automatically after saving the resulting BAM file.  
+The checkbox `Close dialog after conversion` should be self-explanatory as well. Selecting it causes the converter to close automatically after saving the resulting BAM file.
 **Caution:** You will lose the whole BAM configuration if you enable this option.
 
 With the `Options...` button you can open the [BAM Converter Options](#options). It is explained in more detail in the next chapter.
 
 Pressing the `BAM session` button opens a list of two options:
 - `Export session...` allows you to export the current BAM configuration into a human-readable INI file. The stored data includes the list of frames and their center coordinates, cycle definitions and post-processing filters. A selection dialog allows you to skip one or more of these options.
-- `Import session...` allows you to import BAM data from a specified INI file. You can import frames, their center coordinates, cycle definition and post-processing filters. Old data in the converter will be overwritten.  
+- `Import session...` allows you to import BAM data from a specified INI file. You can import frames, their center coordinates, cycle definition and post-processing filters. Old data in the converter will be overwritten.
 **Hint:** Skipping certain elements from importing allows you, for example, to clone frame coordinates, cycle definitions and/or post-processing filters for another set of previously added frames.
 
 
@@ -168,9 +168,9 @@ Pressing the `BAM session` button opens a list of two options:
 
 [![BAM Converter: Options Dialog](preview/ni-bam-converter-options.jpg "BAM Converter: Options Dialog")](images/ni-bam-converter-options.png)
 
-`Options...` opens an Options dialog where you can define a number of global settings affecting the BAM generation process in one way or another. 
+`Options...` opens an Options dialog where you can define a number of global settings affecting the BAM generation process in one way or another.
 
-With the `Default BAM version` you can choose which BAM output version is selected by default when you open the BAM Converter. 
+With the `Default BAM version` you can choose which BAM output version is selected by default when you open the BAM Converter.
 
 The `Default root path` allows you to specify the directory which is initially selected when you open the file dialog for importing files or saving the resulting BAM file. Clear this field to use the root directory of the current game.
 

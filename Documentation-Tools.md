@@ -1,3 +1,4 @@
+1. [Creature Animation Browser](#creature-animation-browser)
 1. [InfinityAmp](#infinityamp)
 1. [Keyfile Cleanup](#keyfile-cleanup)
 1. [Check](#check)
@@ -25,6 +26,11 @@
 
 
 ## Tools Menu
+
+#### <a name="creature-animation-browser"></a> Creature Animation Browser
+
+Opens a full-featured browser and viewer for creature animations. See the [Creature Animation Browser documentation](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools-Creature-Animation-Browser) for further information.
+
 
 #### <a name="infinityamp"></a> InfinityAmp
 
@@ -98,7 +104,7 @@ This option checks whether game resources of a given type are referenced by any 
 This option checks whether effect entries in ITM or SPL resources are indexed correctly, i.e. global effects first, followed by ability effects in increasing order.
 
 
-#### <a name="convert"></a> Convert 
+#### <a name="convert"></a> Convert
 
 This section allows you to convert graphics resources into a format supported by the game engine.
 

@@ -1,7 +1,6 @@
 1. [Open File...](#open-file)
 1. [Open Game...](#open-game)
 1. [Refresh Tree](#refresh-tree)
-1. [Release Dialog.tlk Lock](#release-dialog-tlk-lock)
 1. [Game Properties...](#game-properties)
 1. [Bookmarked games](#bookmarked-games)
    1. [Add current game...](#add-current-game)
@@ -35,11 +34,6 @@ You can use this option to instruct Near Infinity to reset all temporary caches.
 **Shortcut:** `F5`
 
 
-#### <a name="release-dialog-tlk-lock"></a> Release Dialog.tlk Lock
-
-With this option you can force Near Infinity to close the `Dialog.tlk` (and `DialogF.tlk` file if available) if it had been opened previously. Use it if you've made any changes to this file outside of Near Infinity and you want to make these changes visible.
-
-
 #### <a name="game-properties"></a> Game Properties...
 
 This option displays a summary of relevant game properties. It includes the path(s), available languages, the location of the game's configuration file and an overview of supported resource types.
@@ -47,7 +41,7 @@ This option displays a summary of relevant game properties. It includes the path
 
 #### <a name="bookmarked-games"></a> Bookmarked games
 
-This submenu allows you to bookmark games with a user-defined name. It is mainly useful if you are a modder and have installed many differently configured game installations in parallel. 
+This submenu allows you to bookmark games with a user-defined name. It is mainly useful if you are a modder and have installed many differently configured game installations in parallel.
 
 
 ##### <a name="add-current-game"></a> Add current game...

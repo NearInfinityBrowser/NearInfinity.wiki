@@ -17,7 +17,7 @@ Selected resources are automatically opened in the main window of Near Infinity.
 
 The toolbar on top of the resource tree provides buttons to expand or collapse a single tree node or all nodes at once. The magnifier symbol ([[images/magnify16.png|alt=Find resource]]) on the right can be used to quickly jump to a specific resource in the resource tree. A list of matching entries will be updated whenever you type something into the search field. You can use the buttons next to the search field to open the selected resource in the main window, a new window or cancel the operation. Alternatively you can press `Enter` to open the selected resource in the main window, `Alt+Enter` to open it in a new window or `Esc` to cancel the whole operation.
 
-![Find resource](images/ni-navi-quicksearch.png "Find resource")  
+![Find resource](images/ni-navi-quicksearch.png "Find resource")
 *Using the "Find resource" feature to quickly jump to a desired resource.*
 
 At the bottom of the navigation bar you can see two big buttons labeled *"Back"* and *"Forward"*. These buttons can be used to navigate back and forth between previously selected resources and the current resource.
@@ -36,10 +36,10 @@ The main window is the place where most of the action is happening. Whenever you
 
 The layout of View areas depend on the type of the selected resource. Some resource types are limited to a single View area while other types provide no View tab at all. In general the View tab provides a summary of the most important properties arranged in a clear layout.
 
-[![BMP resource view](preview/ni-main-view-bmp.jpg "BMP resource view")](images/ni-main-view-bmp.png)  
+[![BMP resource view](preview/ni-main-view-bmp.jpg "BMP resource view")](images/ni-main-view-bmp.png)
 *BMP resources are limited to a single View area.*
 
-[![ITM resource view](preview/ni-main-view-itm.jpg "ITM resource view")](images/ni-main-view-itm.png)  
+[![ITM resource view](preview/ni-main-view-itm.jpg "ITM resource view")](images/ni-main-view-itm.png)
 *The View area of ITM resources also includes a visual representation of the item if available.*
 
 
@@ -53,38 +53,38 @@ The [`Options menu`](Documentation-Options#show-hex-offsets) provides an option 
 
 Near Infinity provides a wide range of different data field types to offer a convenient way to edit data. Numeric data can either be modified directly or edited in special GUI elements displayed in the bottom region of the Edit tab. To edit data directly either double click into the field you want to edit or select the field and press `F2`. Press `Enter` to accept the new data or press `Esc` to discard them.
 
-[![Edit value inlined](preview/ni-main-edit-value-inlined.jpg "Edit value inlined")](images/ni-main-edit-value-inlined.png)  
+[![Edit value inlined](preview/ni-main-edit-value-inlined.jpg "Edit value inlined")](images/ni-main-edit-value-inlined.png)
 *Modifying a numeric value inlined.*
 
 Many data types provide their own GUI elements to shield you from the raw and in many cases difficult to read data. To modify raw data anyway you can right-click on the field and select one of the many "Edit as..." options. You can always return to the original field type by selecting the "Reset field type" option.
 
-[![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)  
+[![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)
 *Selecting a new value from a list of IDS entries. (Don't forget to press "Update value" to apply the new value.)*
 
-[![Special edit controls](preview/ni-main-edit-value-color.jpg "Special edit controls")](images/ni-main-edit-value-color.png)  
+[![Special edit controls](preview/ni-main-edit-value-color.jpg "Special edit controls")](images/ni-main-edit-value-color.png)
 *A more specialized field type for selecting color ranges.*
 
 Textual data can be modified in a similar way to numeric data. Sometimes you can edit text directly, but most of the time Near Infinity offers GUI elements to help you select a new value.
 
-[![Select resource from list](preview/ni-main-edit-text-resref.jpg "Select resource from list")](images/ni-main-edit-text-resref.png)  
+[![Select resource from list](preview/ni-main-edit-text-resref.jpg "Select resource from list")](images/ni-main-edit-text-resref.png)
 *Selecting a new script resource. (Don't forget to press "Update value" to apply the new resource.)*
 
 Many structured resources contain substructures which themselves can contain even more substructures. Selecting a structure provides a read-only overview of the data contained within. To access the fields in the structure either double-click on it or select it and press the "View/Edit" button at the bottom.
 
-[![Substructure overview](preview/ni-main-edit-struct-view.jpg "Substructure overview")](images/ni-main-edit-struct-view.png)  
+[![Substructure overview](preview/ni-main-edit-struct-view.jpg "Substructure overview")](images/ni-main-edit-struct-view.png)
 *Overview of an item structure in CRE resources.*
 
-[![Substructure edit window](preview/ni-main-edit-struct-window.jpg "Substructure edit window")](images/ni-main-edit-struct-window.png)  
+[![Substructure edit window](preview/ni-main-edit-struct-window.jpg "Substructure edit window")](images/ni-main-edit-struct-window.png)
 *Structures are presented in their own windows. You can deal with them the same way as with the main structure.*
 
 
 #### <a name="the-raw-tab"></a> The Raw Tab
 
-This tab provides a hex editor which allows you to modify resources on binary level. Colored blocks and a visual representation of the structure at the cursor position can help you find the data you are looking for. Data modified in the Raw tab is automatically updated in the Edit tab and vice versa. 
+This tab provides a hex editor which allows you to modify resources on binary level. Colored blocks and a visual representation of the structure at the cursor position can help you find the data you are looking for. Data modified in the Raw tab is automatically updated in the Edit tab and vice versa.
 
 The hex editor also provides a context menu you can open by right-clicking into the editor. It offers basic edit features as well as directly jumping to the selected data structure in the "Edit" tab.
 
-[![Raw tab: hex editor](preview/ni-main-raw.jpg "Raw tab: hex editor")](images/ni-main-raw.png)  
+[![Raw tab: hex editor](preview/ni-main-raw.jpg "Raw tab: hex editor")](images/ni-main-raw.png)
 *Cursor is positioned at the icon resource reference in the "Item Ability 0" substructure.*
 
 

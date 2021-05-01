@@ -7,6 +7,7 @@
   * [Search Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Search)
     * [Advanced Search](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Advanced-Search)
   * [Tools Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools)
+    * [Creature Animation Browser](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools-Creature-Animation-Browser)
     * [BAM Converter](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Tools-BAM-Converter)
   * [Options Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Options)
   * [Help Menu](https://github.com/NearInfinityBrowser/NearInfinity/wiki/Documentation-Help)
