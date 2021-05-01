@@ -35,10 +35,10 @@ Enabling this option instructs Near Infinity to make a backup of a resource when
 
 Enabling this option allows you to launch the game directly from Near Infinity. The game executable is determined based on the detected game. Custom executables can be defined by using [bookmarks](Documentation-Game#bookmarked-games).
 
-![Launch Game button](images/ni-launch-game-button.png "Launch Game button")
+![Launch Game button](images/ni-launch-game-button.png "Launch Game button")  
 *The "Launch Game" button can be found at the top of the resource selection panel.*
 
-![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")
+![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")  
 *A popup menu shows up if more than one potential game executables are available.*
 
 
@@ -183,19 +183,19 @@ Allows you to choose how to render the graphical user interface (GUI) of Near In
 
 **Examples:**
 
-[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)
+[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)  
 *Look & Feel: Metal*
 
-[![Look and Feel: Nimbus](preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](images/gui-scheme-nimbus.png)
+[![Look and Feel: Nimbus](preview/gui-scheme-nimbus.jpg "Look and Feel: Nimbus")](images/gui-scheme-nimbus.png)  
 *Look & Feel: Nimbus*
 
-[![Look and Feel: CDE/Motif](preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](images/gui-scheme-motif.png)
+[![Look and Feel: CDE/Motif](preview/gui-scheme-motif.jpg "Look and Feel: CDE/Motif")](images/gui-scheme-motif.png)  
 *Look & Feel: CDE/Motif*
 
-[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)
+[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)  
 *Look & Feel: Native (Windows)*
 
-[![Look and Feel: Mac OS X](preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](images/gui-scheme-native-osx.png)
+[![Look and Feel: Mac OS X](preview/gui-scheme-native-osx.jpg "Look and Feel: Mac OS X")](images/gui-scheme-native-osx.png)  
 *Look & Feel: Native (Mac OS X)*
 
 
