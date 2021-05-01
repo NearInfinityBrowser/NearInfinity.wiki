@@ -159,6 +159,8 @@ In the Settings dialog you can define the behavior of the Area Viewer and some o
 
 On the left side you can define the stacking order of layered objects. Since objects of different layers can overlap each other it is important to place objects on top that are smaller and therefore more difficult to select. The default order follows this principle and places small and/or more frequently used layers on top of others. You can change this order at any time.
 
+The `Actor animations` section controls the visual appearance of actors on the map. The options `Draw selection circle` and `Draw personal space indicator` toggle visibility of additional markers for the animated view of actors. `Enable accurate color blending` allows you to enable or disable special blending mods of selected creature animations (such as gaseous clouds or wisps). Special blending modes may incur a noticeable performance penalty. In this case it's recommended to turn this option off.
+
 The `Background animations` section controls whether and how background animations are displayed with a border around their frames. The option `Show animations regardless of their active state` controls whether disabled animations (indicated by gray symbols) are displayed when selecting either of the "Show actual animation" options.
 
 In the `Visual quality` section you can define how map tilesets (i.e. background graphics) or background animations are filtered when you zoom into or out of the map. `Nearest neighbor filtering` is fast and produces sharp pixels. `Bilinear filtering` interpolates neighboring pixels to create smoother graphics. `Optimal filtering` will automatically select `Nearest neighbor filtering` when zooming in and `Bilinear filtering` when zooming out.
