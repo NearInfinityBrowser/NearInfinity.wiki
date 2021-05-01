@@ -17,7 +17,7 @@ The Creature Animation Browser can be opened from `Tools menu -> Creature Animat
 
 ## <a name="creature-selection-panel"></a> Creature Selection Panel
 
-[![Creature Browser: Selection panel](preview/creature-browser-cre-selection.jpg "Creature Browser: Selection panel")](images/creature-browser-cre-selection.png)
+[[images/creature-browser-cre-selection.png]]
 
 This panel allows you to select the creature resource for display. Once selected it is possible to change selected properties of the creature. A virtual creature with default equipment and coloring is preselected if the browser is opened directly from the menu.
 
