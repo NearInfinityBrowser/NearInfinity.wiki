@@ -29,7 +29,7 @@ The color selections influence the base colors of the creature as well as of equ
 
 Press the "Apply" button to make creature selection or any changes to the creature visible. The "Reset" button allows you to revert properties to their defaults as defined by the creature resource.
 
-Since the creature selection panel takes up lots of screen space it can be toggled on and off by the "Hide" button in the top-right corner.
+Since the creature selection panel takes up lots of screen space it can be toggled on and off by the "Hide panel" button in the top-right corner.
 
 
 ## <a name="settings-panel"></a> Settings Panel
@@ -39,13 +39,13 @@ This panel allows you to set options which influence the visual appearance of th
 [[images/creature-browser-settings.png]]
 
 - **Zoom:** This option magnifies the creature animation to the chosen percentage. The button next to the selection control can be used to center display on the creature if a background image is selected.
-- **Frame rate:** Defines the playback rate of the animation. By default the animation is played back at 15 frames per seconds.
+- **Frame rate:** Defines the playback rate of the animation. By default the animation is played back at 15 frames per second.
 - **Background:** This option allows you to change the viewer background to a predefined or customized color. Alternatively you can choose from a selected number of background images.
 - **Enable filtering:** Enable this option to turn on bilinear filtering. Filtering is only effective for zoom factors greater or less than 100 %.
 - **Show selection circle:** This option toggles visibility of the creature's selection circle. The selection circle color can be overridden by the "Status" option in the creature selection panel. Among the three base allegiances "friendly", "neutral" and "hostile" it is also possible to enable the "Panicked" status. The size of the selection circle does *not* indicate how much space it occupies on the map. This is defined by the `Show personal space` option below.
 - **Use ornate selection circle:** This option activates the Planescape-Torment-style selection circle. It is enabled by default for PST and PST:EE.
-- **Show personal space:** This option visualizes the search map tiles blocked by the creature. A humanoid creature usually take up less space than a giant creature or a dragon. It can be defined independently from the selection circle size.
-- **Enable translucency:** This option can be used to toggle visibility of translucency effects applied to the creature. It does nothing if no translucency is active.
+- **Show personal space:** This option visualizes the search map tiles blocked by the creature. A humanoid creature usually take up less space than a giant creature or a dragon. It is defined independently from the selection circle size.
+- **Enable translucency:** This option can be used to toggle visibility of translucency effects applied to the creature. It does nothing if no translucency effect is applied.
 - **Enable blur effect:** This option can be used to toggle visibility of the blur effect. It does nothing if no blur effect is active.
 - **Enable tint effect:** This option can be used to toggle visibility of special tint effects applied to the creature. It does nothing if no tint effect is active.
 - **Enable blending:** A small number of creature animations provide special blending effects, such as Wisps, Movanic Devas, or Gaseous Clouds. This option can be used to turn blending on and off.
@@ -53,10 +53,10 @@ This panel allows you to set options which influence the visual appearance of th
 - **Show helmet overlay:** This option toggles visibility of the helmet sprite. Does nothing if no separate helmet sprite is defined.
 - **Show weapon overlay:** This option toggles visibility of the weapon sprite. Does nothing if no separate weapon sprite is defined.
 - **Show shield overlay:** This option toggles visibility of the shield sprite, which also includes off-hand weapons. Does nothing if no separate shield sprite is defined.
-- **Show overlay borders:** Enable this option to draw bounding boxes around the individual sprite layers.
-- **Enable palette replacement:** Monster animations may contain global palette replacements (such as bear animations which come as cave bear, black bear or polar bear). Character animations may also use a false color palette to support individual coloring of skin, hair, cloth, weapon or armor (see color options in the [Creature Selection Panel](#creature-selection-panel). This option controls whether these palette-related features are applied.
+- **Show overlay borders:** Enable this option to draw bounding boxes around the individual sprite layers or segments.
+- **Enable palette replacement:** Monster animations may contain global palette replacements (such as bear animations which may come as cave bear, black bear or polar bear). Character animations may also use a false color palette to support individual coloring of skin, hair, cloth, weapon or armor (see color options in the [Creature Selection Panel](#creature-selection-panel)). This option controls whether these palette-related features are applied.
 
-Below the options panel a list of creature animation attributes can be inspected. The `View/Edit INI` button allows you to edit the related animation definition file if available.
+Below the options panel a list of creature animation attributes can be inspected. The `View/Edit INI` button allows you to edit the related animation definition if available. Otherwise this button is disabled.
 
 [![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)  
 *Create animation with activated helper options.*
@@ -76,7 +76,7 @@ The playback control provides the following options (from left to right):
 - **Forward:** Advances one frame.
 - **Move to end:** Jumps to the last frame of the animation sequence.
 
-Direction below is a slider that controls the orientation of the creature animation. It is set to southern direction by default. Moving the slider to the left rotates counter-clockwise over west to north. Moving the slider to the right rotates clockwise over east to north. The number of available directions is defined by the animation type.
+Below the playback controls is a slider that controls the orientation of the creature animation. It is set to southern direction by default. Moving the slider to the left rotates counter-clockwise over west to north. Moving the slider to the right rotates clockwise over east to north. The number of available directions is defined by the animation type.
 
 The `Loop` option controls whether playback is looped.
 
