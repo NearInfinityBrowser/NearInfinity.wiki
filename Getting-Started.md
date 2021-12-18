@@ -10,7 +10,7 @@
 
 Near Infinity doesn't have to be installed. You can simply put the file `NearInfinity.jar` into a folder of your choice. For ease of use you can put it directly into the root folder of your game installation. That way you don't have to manually select which game to open as described in the chapter [First steps](#first-steps).
 
-A [Java Runtime Environment](https://www.java.com/en/download/) (JRE) is needed to run it, however. Current Near Infinity releases require Java 8 or higher. It is highly recommended to install a 64-bit JRE if you're running a 64-bit operating system.
+A [Java Runtime Environment](https://www.java.com/en/download/) (JRE) is needed to run it, however. Current Near Infinity releases require Java 8 or later. It is highly recommended to install a 64-bit JRE if you're running a 64-bit operating system.
 
 
 #### <a name="building-near-infinity-manually"></a> Building Near Infinity manually
@@ -18,7 +18,7 @@ A [Java Runtime Environment](https://www.java.com/en/download/) (JRE) is needed 
 It is also possible to build Near Infinity from source. That way you can use the latest features without having to wait for the next official release.
 
 The following tools are required for the build process:
-- [Java SE Development Kit](https://www.oracle.com/java/technologies/javase-downloads.html) - Near infinity requires version 8 or higher. Make sure that the `bin` folder is in your path.
+- Either [Oracle's Java SE Development Kit](https://www.oracle.com/java/technologies/downloads/) or [OpenJDK](https://adoptium.net/releases.html) - Near infinity requires version 8 or later. Make sure that the `bin` folder is in your path.
 - [Apache Ant](https://ant.apache.org/)
 
 See the `Project` section of the [Download and Links](Home#download-and-links) chapter to find out where you can download the latest Near Infinity sources.

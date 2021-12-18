@@ -30,8 +30,9 @@ The `Frames` tab deals with anything frames-related and also provides controls f
 
 The frames list and related buttons on the left side controls the frames which are used to define animation sequences.
 
-The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.
-**Note:** Both `Add...` options can only import frames to the frames list. Cycle definitions from selected BAM files or resources are ignored.
+The `Add...` button provides a number of options how you want to populate the frames list. `Add file(s)...` allows you to select one or more graphics files that can be added to the frames list. The converter attempts to keep the properties of the selected source files. For example, transparency from PNG files or the original palette from selected BAM files. `Add resource(s)...` allows you to select one or more internal game resources that can be added to the frames list.<br />
+**Note 1:** Both `Add...` options can only import frames to the frames list. Cycle definitions from selected BAM files or resources are ignored.<br />
+**Note 2:** The BAM Converter supports drag and drop functionality for files and folders. Simply drag file or folders from the system's file explorer to the frames list. A visual marker will show where the files will be inserted if there are already frames available in the list.
 
 `Import BAM file...` can be used to import full frames and cycle definitions from a selected BAM file. If frames or cycles have already been defined then a dialog lets you choose whether to append frames and cycles from the selected file or replace the whole content. `Import BAM resource...` lets you choose from a list of internal game resources instead.
 

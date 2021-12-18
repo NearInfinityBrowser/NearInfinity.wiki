@@ -141,6 +141,7 @@ With this option you can control whether data structures are colored in Raw tabs
 #### <a name="dialog-tree-viewer"></a> Dialog Tree Viewer
 
 - **Show icons:** Enable to show a symbolic icon in front of each state or response node to quickly tell them apart.
+- **Sort states by weight:** Enable to sort root states in the same order as they are processed by the game engine. Otherwise, they are ordered by their appearance in the DLG resource.
 - **Always show State 0:** Enable to always show the State 0 entry as a starting state in the tree. May be useful for debugging purposes.
 - **Show colored entries from other dialogs:** Enable to colorize entries from external DLG resources.
 - **Break cycles (NWN like tree):** Enable to breaks duplicate state/response cycles. They will instead link to the first available cycle. Prevents infinite recursion in the dialog tree.

@@ -9,6 +9,7 @@
    1. [For Unknown IDS References](#for-unknown-ids-references)
    1. [For Corrupted Files...](#for-corrupted-files)
    1. [For Unused Strings](#for-unused-strings)
+   1. [For String Encoding Errors](#for-string-encoding-errors)
    1. [For Illegal StrRefs...](#for-illegal-strrefs)
    1. [For Unused Files...](#for-unused-files)
    1. [For Mis-indexed Effects](#for-mis-indexed-effects)
@@ -85,6 +86,11 @@ This option attempts to find invalid or corrupted data in resource files of chos
 ##### <a name="for-unused-strings"></a> For Unused Strings
 
 This option attempts to determine whether there are string entries in the dialog.tlk that are not referenced by any of the game resources.
+
+
+##### <a name="for-string-encoding-errors"></a> For String Encoding Errors
+
+This option attempts to detect malformed character encodings in the string table. It checks for malformed UTF-8 encodings in Enhanced Edition games, and unintended UTF-8 byte sequences in the original games.
 
 
 ##### <a name="for-illegal-strrefs"></a> For Illegal StrRefs...
