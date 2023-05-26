@@ -55,13 +55,14 @@ Near Infinity has been written in Java. To run it you have to install a [Java Ru
 - [AstroBryGuy's Mac OS X specific app packages](https://github.com/AstroBryGuy/NearInfinity-OSX/releases/latest)
 
 **Project:**
-- [Argent77's branch](https://github.com/Argent77/NearInfinity/)
-- [Official branch](https://github.com/NearInfinityBrowser/NearInfinity/) *(may not be up to date)*
+- [Argent77's branch](https://github.com/Argent77/NearInfinity/) *(active fork)*
+- [Official branch](https://github.com/NearInfinityBrowser/NearInfinity/)
 
 **Original version:**
-- [Website](http://www.idi.ntnu.no/~joh/ni/) *(for educational purposes)*
+- [Website](https://web.archive.org/web/20210414022553/https://folk.idi.ntnu.no/joh/ni/) *(archived version; for educational purposes)*
 
 **Related links:**
+- [Discussions on GitHub](https://github.com/NearInfinityBrowser/NearInfinity/discussions)
 - [Discussion on Spellhold Studios](http://www.shsforums.net/topic/45358-nearinfinity/)
 - [Discussion on Beamdog Forums](https://forums.beamdog.com/discussion/30593/new-versions-of-nearinfinity-available/)
 - [Discussion on PPG Forums](http://forums.pocketplane.net/index.php/board,85.0.html) *(outdated)*
