@@ -12,7 +12,7 @@ The Creature Animation Browser can be used to view the animation of any creature
 
 Creature animations can be displayed in any supported orientation and action sequence. It is possible to loop playback or advance animations frame by frame. To simulate different environments it is possible to choose from a set of different background colors and images.
 
-The Creature Animation Browser can be opened from `Tools menu -> Creature Animation Browser`. It is also possible to open it from the `Animation` tab of a selected CRE resource.
+The Creature Animation Browser can be opened from `Tools menu > Creature Animation Browser`. It is also possible to open it from the `Animation` tab of a selected CRE resource.
 
 
 ## <a name="creature-selection-panel"></a> Creature Selection Panel
@@ -58,7 +58,7 @@ This panel allows you to set options which influence the visual appearance of th
 
 Below the options panel a list of creature animation attributes can be inspected. The `View/Edit INI` button allows you to edit the related animation definition if available. Otherwise this button is disabled.
 
-[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)  
+[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)
 *Create animation with activated helper options.*
 
 
@@ -82,5 +82,5 @@ The `Loop` option controls whether playback is looped.
 
 The `Sequence` control allows you to select a specific action sequence associated with the current creature animation. By default the `Stand` sequence is preselected if available.
 
-[[images/creature-browser-controls-sequence.png]]  
+[[images/creature-browser-controls-sequence.png]]
 *Selecting a new action sequence.*

@@ -1,22 +1,22 @@
 1. [Overview](#overview)
 1. [The Main View](#the-main-view)
 1. [Area Viewer Controls](#area-viewer-controls)
-   1. [Visual State Section](#visual-state-section)
-   1. [Layers Section](#layers-section)
-   1. [Mini Maps Section](#mini-maps-section)
-   1. [Information Panel](#information-panel)
+   - [Visual State Section](#visual-state-section)
+   - [Layers Section](#layers-section)
+   - [Mini Maps Section](#mini-maps-section)
+   - [Information Panel](#information-panel)
 1. [Additional Options](#additional-options)
    1. [Area Viewer Settings](#area-viewer-settings)
 
 
 ## <a name="overview"></a> Overview
 
-[![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)  
+[![Area Viewer: Zoomed-out map](preview/area-viewer-auto-fit.jpg "Area Viewer: Zoomed-out map")](images/area-viewer-auto-fit.jpg)
 *BG2 Docks at day in the Area Viewer using "Auto-fit" zoom with all available layers enabled*
 
 The Area Viewer can be used to create a graphical representation of a map with any of its content, such as actors, regions, door and wall polygons, or optionally display search, height or light maps as semi-transparent overlays. You can choose specific daylight conditions, enable time schedules or display still or animated (water) overlays.
 
-The viewer is divided into [the main view](#the-main-view), a [control bar](#area-viewer-controls) at the right side and a [button bar](#additional-options) at the top of the viewer.
+The viewer is divided into [the main view](#the-main-view), a [control bar](#area-viewer-controls) on the right side, and a [button bar](#additional-options) at the top of the viewer.
 
 **Note:** The Area Viewer requires a lot of system and video memory. If it doesn't open or you can't see the map in the main view you may have to reserve more memory for Near Infinity. The [FAQ](FAQ#maps-opened-in-the-area-viewer) provides possible solutions for this issue.
 
@@ -32,7 +32,7 @@ Layered objects on the map can be selected to open their respective resource str
 
 ## <a name="area-viewer-controls"></a> Area Viewer Controls
 
-The controls at the right side of the viewer window allow you to manipulate various aspects about how the map is represented in the main view area. It is divided into the [`Visual State` section](#visual-state-section) for setting global states of the map, the [`Layers` section](#layers-section) which allows you to enable or disable individual layers of map elements and the [`Mini maps` section](#mini-maps-section) which allows you to blend in various mini maps related to the area.
+The controls on the right side of the viewer window allow you to manipulate various aspects about how the map is represented in the main view area. It is divided into a [`Visual State` section](#visual-state-section) for setting global states of the map, a [`Layers` section](#layers-section) that allows you to enable or disable individual layers of map elements, and a [`Mini maps` section](#mini-maps-section) that allows you to blend in various mini "meta-maps" related to the area.
 
 The high number of elements in the controls panel use up a lot of vertical space. You can reduce the vertical space somewhat by clicking on the small node symbols next to the section labels to collapse or expand the respective sections if needed.
 
@@ -43,20 +43,20 @@ Below the controls panel you can find the `Information` panel. It provides addit
 
 The `Visual State` section provides options applied to the map as a whole. With the `Time` button you can select a specific time of day. The map will automatically adapt the lighting conditions when needed or even display a separate night map if available. If `Enable time schedules` is active it will also update the visibility of certain map elements at a specific time, such as actors or ambient sounds.
 
-[![Area Viewer: At Day](preview/area-viewer-day.jpg "Area Viewer: At Day")](images/area-viewer-day.jpg)  
+[![Area Viewer: At Day](preview/area-viewer-day.jpg "Area Viewer: At Day")](images/area-viewer-day.jpg)
 *Map by day.*
 
-[![Area Viewer: At Dawn/Dusk](preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](images/area-viewer-dawn.jpg)  
+[![Area Viewer: At Dawn/Dusk](preview/area-viewer-dawn.jpg "Area Viewer: At Dawn/Dusk")](images/area-viewer-dawn.jpg)
 *Map at dusk or dawn.*
 
-[![Area Viewer: At Night](preview/area-viewer-night.jpg "Area Viewer: At Night")](images/area-viewer-night.jpg)  
+[![Area Viewer: At Night](preview/area-viewer-night.jpg "Area Viewer: At Night")](images/area-viewer-night.jpg)
 *Map at night (using separate night map).*
 
 With the `Draw closed` checkbox you can control whether to display open or closed doors. The term `door` is used very loosely in this context. A number of maps are making use of doors in very creative ways (e.g. for displaying the evil/good challenge room designs on the BG2 Pocket Plane map).
 
-`Show grid` will overlay a 64x64 pixels grid on the map to make the individual tiles of the map background more visible.
+`Show grid` will overlay a 64x64 pixels grid on the map to make individual tiles of the map background more visible.
 
-`Enable overlays` is useful to display water or lava overlays seen on many maps. You can also animate them by activating the `Animate overlays` checkbox. This option requires a lot of CPU power, however, which may cause the map to become less responsive on bigger maps.
+`Enable overlays` is useful to display water or lava overlays seen on many maps. You can also animate them by activating the `Animate overlays` checkbox. This option requires a lot of CPU power, however, which may cause the map to become less responsive for bigger areas.
 
 With the `Zoom map` feature you can freely zoom in or out of the map. The `Auto-fit` option will show the whole map in the current main view without the need to scroll the map.
 
@@ -79,8 +79,8 @@ Available icons:
 - [[images/area-viewer-icon-actor-red-ini.png]] Hostile actors defined in an associated INI resource.
 - [[images/area-viewer-icon-actor-red-gam.png]] Hostile global actors defined in the associated saved game.
 
-[![Area Viewer: Real actor animations](preview/area-viewer-actor-animations.jpg "Area Viewer: Real actor animations")](images/area-viewer-actor-animations.jpg)  
-*Real actor animations with their visible selection circle.*
+[![Area Viewer: Real actor animations](preview/area-viewer-actor-animations.jpg "Area Viewer: Real actor animations")](images/area-viewer-actor-animations.jpg)
+*Real actor animations with their visible selection circles.*
 
 **Regions:**
 Regions are displayed as red polygons. You can find out more about individual regions by hovering over them with the mouse cursor. The `Information` panel on the right as well as a tooltip will show the name and type of the region. Selecting a region polygon opens its associated `Trigger` structure from the ARE resource.
@@ -116,7 +116,7 @@ Spawn points are represented by a question mark icon ([[images/area-viewer-icon-
 Map transitions are not actual map elements. They are rather defined as simple fields in the ARE resources themselves. This feature is mainly used by BG1. Map transitions are displayed as yellow polygons at the borders of the map. Selecting a map transition simply opens the associated ARE resource in a new window.
 
 **Projectile Traps**
-Projectile traps are represented as trap icons ([[images/area-viewer-icon-trap.png]]). They are only very rarely used directly on maps. Instead you can find them on maps in saved games after setting traps by your thieves. Selecting a trap opens its associated `Projectile trap` structure from the ARE resource.
+Projectile traps are represented as trap icons ([[images/area-viewer-icon-trap.png]]). They are rarely used directly on maps. Instead you can find them on maps in saved games after setting traps by your thieves. Selecting a trap opens its associated `Projectile trap` structure from the ARE resource.
 
 **Door Polygons**
 Door polygons are displayed as light purple polygons. These objects are defined in WED resources and only indirectly linked to the "Door" structures from ARE resources. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a door polygon opens its associated `Door` structure from the WED resource.
@@ -124,7 +124,7 @@ Door polygons are displayed as light purple polygons. These objects are defined 
 **Wall Polygons**
 Wall polygons are displayed as green polygons. These objects define how objects behind it are covered. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a wall polygon opens its associated `Wall polygon` structure from the WED resource.
 
-[![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)  
+[![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)
 *BG2 "Docks" map with many active layers.*
 
 
@@ -146,9 +146,9 @@ This panel displays information about the map location and potential layered obj
 
 The area viewer also contains a small toolbar at the top of the window. The first two buttons can be used to display the associated ARE ([[images/area-viewer-button-mapAre.png]]) and WED ([[images/area-viewer-button-mapWed.png]]) resources respectively. The two buttons next to it open the `Songs` ([[images/area-viewer-button-songs.png]]) and `Rest encounters` ([[images/area-viewer-button-rest.png]]) structures from the associated ARE resource.
 
-The first button ([[images/area-viewer-button-settings.png]]) in the second group can be used to open the [`Settings dialog`](#area-viewer-settings) described in more detail below. With the second button ([[images/area-viewer-button-refresh.png]]) you can force the viewer to reload the whole map. This operation requires a lot of memory though.
+The first button ([[images/area-viewer-button-settings.png]]) of the second icon group can be used to open the [`Settings dialog`](#area-viewer-settings). It is described in more detail below. With the second button ([[images/area-viewer-button-refresh.png]]) you can force the viewer to reload the whole map. This operation requires a lot of memory though.
 
-The single button of the third group ([[images/area-viewer-button-export.png]]) can be used to export the current map state to a graphics file in PNG format. It includes the map background, enabled overlays and activated mini maps. Layered objects are not included.
+The single button of the third group ([[images/area-viewer-button-export.png]]) can be used to export the current map state to a graphics file in PNG format. It includes the map background, enabled overlays and activated mini maps. Whether layered objects are included as well can be controlled in the Settings dialog.
 
 
 #### <a name="area-viewer-settings"></a> Area Viewer Settings
@@ -159,7 +159,9 @@ In the Settings dialog you can define the behavior of the Area Viewer and some o
 
 On the left side you can define the stacking order of layered objects. Since objects of different layers can overlap each other it is important to place objects on top that are smaller and therefore more difficult to select. The default order follows this principle and places small and/or more frequently used layers on top of others. You can change this order at any time.
 
-The `Actor animations` section controls the visual appearance of actors on the map. The options `Draw selection circle` and `Draw personal space indicator` toggle visibility of additional markers for the animated view of actors. `Enable accurate color blending` allows you to enable or disable special blending modes of selected creature animations (such as gaseous clouds or wisps). Special blending modes may incur a noticeable performance penalty. In this case it's recommended to turn this option off.
+Directly below is the `Show icon labels for` section, where you can control whether layer icons should also show additional info labels. Otherwise, more details about a layer object can found in tooltips or the information panel when you hover the mouse cursor over the object.
+
+The `Actor animations` section controls the visual appearance of actors on the map. The options `Draw selection circle` and `Draw personal space indicator` toggle visibility of additional markers for the animated view of actors. `Enable accurate color blending` allows you to enable or disable special blending modes of selected creature animations (such as gaseous clouds or wisps). Special blending modes may incur a noticeable performance penalty. In this case it is recommended to turn this option off.
 
 The `Background animations` section controls whether and how background animations are displayed with a border around their frames. The option `Show animations regardless of their active state` controls whether disabled animations (indicated by gray symbols) are displayed when selecting either of the "Show actual animation" options.
 
@@ -169,6 +171,10 @@ The `Frame rates` section controls how fast overlays and background animations a
 
 The `Mini map opacity` section lets you choose how translucent overlayed mini maps should be. The default of 50% is a good balance to see both the mini map colors as well as the underlying map background.
 
-If the checkbox `Remember all visual settings` is selected then Near Infinity will store the current state of selected controls in the [`Area Viewer Controls`](#area-viewer-controls) section.
+The `Misc. settings` section provides several options that define the general behavior of the viewer:
+- `Include layer items when exporting maps as graphics` will include all enabled layers in the graphics file export if activated.
+- `Use individual color shades for region types` will add some color variations to layers that are represented as polygons to make it easier to tell layer elements of the same type apart.
+- `Use mouse wheel to zoom map` will increase or decrease map zoom when yuu use the mouse wheel.
+- `Remember all visual settings` stores the current state of selected controls in the [`Area Viewer Controls`](#area-viewer-controls) section and restores them when another map is opened in the viewer.
 
 Pressing the `Set defaults` button resets all settings in the dialog to the defaults.

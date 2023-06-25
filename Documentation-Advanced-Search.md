@@ -1,9 +1,9 @@
 1. [Overview](#overview)
 1. [The Advanced Search Dialog](#advanced-search-dialog)
 1. [The Filter Dialog](#filter-dialog)
-   1. [Structure level](#filter-dialog-structure-level)
-   1. [Field](#filter-dialog-field)
-   1. [Value](#filter-dialog-value)
+   - [Structure level](#filter-dialog-structure-level)
+   - [Field](#filter-dialog-field)
+   - [Value](#filter-dialog-value)
 1. [Filter Examples](#filter-examples)
 
 ## <a name="overview"></a> Overview
@@ -39,14 +39,14 @@ Filters can be added, edited or removed from the list. This can be done with the
 - `Remove filter` Removes the selected filter from the list.
 - `Remove all filters` Clears the whole filter list at once.
 
-[[images/ni-search-advanced-resource-add-filter.png|alt=Resource: Add to Advanced Search]]  
+[[images/ni-search-advanced-resource-add-filter.png|alt=Resource: Add to Advanced Search]]
 **Hint:** For convenience it is possible to auto-generate filters from an opened structured resource. Select the field you want to filter in the `Edit` tab and right-click to open the context menu. Select `Add to Advanced Search` to have a new filter added to the search dialog with the data from the resource field. Resource type will be set automatically in the Advanced Search dialog to match the selected resource.
 
 The `Save filters...` button can be used to export the current search configuration. A save dialog prompts you for the location and name of the configuration file. With the `Load filters...` button you can import an existing configuration file. This operation will overwrite current settings.
 
 Configuration is saved as xml data and should be mostly self-explanatory, so it is possible to make changes with external text editors or even create your own configuration files from scratch.
 
-[![Advanced Search Dialog](preview/ni-search-advanced-main3.jpg)](images/ni-search-advanced-main3.png)  
+[![Advanced Search Dialog](preview/ni-search-advanced-main3.jpg)](images/ni-search-advanced-main3.png)
 The `Search` button initiates the actual search operation. Depending on resource type and number of filters it may take a while to finish. The operation makes use of all available CPU cores to speed up the search.
 
 If results are found they are added to the results list. To open a results entry either double-click on an entry or select an entry and use the `Open...` button. The resource will open in the NI main window and should jump to the specified resource field. With `Open in new window` you can open the resource in a separate window instead.
@@ -56,13 +56,13 @@ The `Save...` button allows you to save the results list into a text file.
 
 ## <a name="filter-dialog"></a> The Filter Dialog
 
-[![Filter Dialog](preview/ni-search-advanced-filter.jpg)](images/ni-search-advanced-filter.png)  
+[![Filter Dialog](preview/ni-search-advanced-filter.jpg)](images/ni-search-advanced-filter.png)
 This dialog allows you to set up a single search filter. It is divided into the three sections structure level, field and value as well as the global settings `Invert match`.
 
 <a name="filter-dialog-structure-level"></a>
 #### Structure level
 
-[[images/ni-search-advanced-filter-structure-level.png|alt=Structure level]]  
+[[images/ni-search-advanced-filter-structure-level.png|alt=Structure level]]
 Here you can define the substructure you want to search in. The structure layout is based on the resource representation in Near Infinity. For example, ITM resources may include `Item ability` and `Effect` substructures with `Item ability` containing `Effect` structures as well. To address fields in `Effect` structures within `Item ability` structures you have to add a `Item ability` node to `[root]` and then a `Effect` node to the `Item ability` node.
 
 The `+` button is used to add new structure nodes. Nodes are only added to the bottom-most node in the structure tree. With the `...` button you can edit the text of an existing node. Alternatively either press `F2` or click the select node once and wait a second. The `-` button removes the currently selected node and all child nodes.
@@ -78,13 +78,13 @@ Enable `Group filters` to ensure that all filters targetting the same substructu
 
 This section deals with field names. It is possible to target fields by `Name`, `Relative Offset` or `Absolute offset`.
 
-[[images/ni-search-advanced-filter-field-name.png|alt=Field name]]  
+[[images/ni-search-advanced-filter-field-name.png|alt=Field name]]
 `Name` allows you to specify a search pattern textually for the field name. If option `Match case` is set then text is matched case-sensitive. Set option `Use regular expression` to evaluate the text input as regular expression. Otherwise the text is matched directly against field names.
 
-[[images/ni-search-advanced-filter-field-ofsrel.png|alt=Field relative offset]]  
+[[images/ni-search-advanced-filter-field-ofsrel.png|alt=Field relative offset]]
 `Relative Offset` can be used to define a numeric offset relative to the start of the target structure defined in the "Structure level" section. This is useful if the field name in question changes depending on the context. This mode does not support the `Recursive` option of the "Structure level" section.
 
-[[images/ni-search-advanced-filter-field-ofsabs.png|alt=Field absolute offset]]  
+[[images/ni-search-advanced-filter-field-ofsabs.png|alt=Field absolute offset]]
 `Absolute Offset` can be used to define an absolute numeric offset from the start of the resource. This option is useful if the field can be found at a fixed position within the resource. "Structure level" settings are ignored in this mode since field position is fixed.
 
 **Hint:** Offset input can be done in decimal notation (just by entering the number) or hexadecimal notation (by using "0x" prefix or "h" suffix). The input control will automatically change mode to the last notation entered. Alternatively you can right-click to change notation manually.
@@ -94,22 +94,22 @@ This section deals with field names. It is possible to target fields by `Name`, 
 
 This section allows you to define the actual search pattern for the field content. The following types are available:
 
-[[images/ni-search-advanced-filter-value-text.png|alt=Value text]]  
+[[images/ni-search-advanced-filter-value-text.png|alt=Value text]]
 `Text`: This is the most generic value type. It is matched against all field types that produce some kind of text output, which includes regular text fields, resource references and even numeric fields or string references (as well as their referenced content). By default a partial textual comparison is performed that doesn't take case into account. Option `Match case` can be enabled to match case-sensitive. Set option `Use regular expression` to evaluate text input as a regular expression.
 
-[[images/ni-search-advanced-filter-value-number.png|alt=Value number]]  
+[[images/ni-search-advanced-filter-value-number.png|alt=Value number]]
 `Number` can be used to search for numeric field data. It is possible to search for a single numeric value, or a numeric range by enabling the `Numeric range` checkbox. Just like the numeric input for field names you can either enter decimal or hexadecimal values. A right-click on the input field allows you to change display mode. Additionally you can use the `UP` and `DOWN` direction keys to increase or decrease the current value by 1 (or by 10 if you press `CTRL` or `Command`).
 
-[[images/ni-search-advanced-filter-value-resource.png|alt=Value resource]]  
+[[images/ni-search-advanced-filter-value-resource.png|alt=Value resource]]
 `Resource` type can be used to select a specific resource to search for. With this type selected only resource references will be searched.
 
-[[images/ni-search-advanced-filter-value-bitfield.png|alt=Value bitfield]]  
+[[images/ni-search-advanced-filter-value-bitfield.png|alt=Value bitfield]]
 `Bitfield`: This type allows you to search for specific flags or flag combination in various ways.
 
-[[images/ni-search-advanced-filter-value-bitfield-flags.png|alt=Value bitfield flags]]  
+[[images/ni-search-advanced-filter-value-bitfield-flags.png|alt=Value bitfield flags]]
 Click on `Set options...` to open a list of bits to select or unselect. You can enable or disable bits individually or use the buttons at the bottom to operate on all bits at once.
 
-[[images/ni-search-advanced-filter-value-bitfield-mode.png|alt=Value bitfield mode]]  
+[[images/ni-search-advanced-filter-value-bitfield-mode.png|alt=Value bitfield mode]]
 The bitfield `Mode` controls how flags are considered a match:
 - `Exact match` results only in a match if all (selected and unselected) flags in the flags panel are identical to the flags in the resource field.
 - `Match all set bits (AND)` results in a match if at least all selected flags in the flags panel are also set in the resource field.
@@ -117,7 +117,7 @@ The bitfield `Mode` controls how flags are considered a match:
 - `Match one set bit (XOR)` results only in a match if exactly one selected flag in the flags panel is also set in the resource field.
 
 
-[[images/ni-search-advanced-filter-invert-match.png|alt=Invert match]]  
+[[images/ni-search-advanced-filter-invert-match.png|alt=Invert match]]
 The bottom-most option of the filter dialog, `Invert match`, inverts the search result for this filter, so that only resource fields NOT matching the filter definition will be added to the results list.
 
 
@@ -126,23 +126,23 @@ The bottom-most option of the filter dialog, `Invert match`, inverts the search 
 
 #### Example 1: Filter only enchanted longswords equippable by the player
 
-[[images/ni-search-advanced-example1.png|alt=Example: Filter enchanted longswords available to the player]]  
+[[images/ni-search-advanced-example1.png|alt=Example: Filter enchanted longswords available to the player]]
 **Configuration file:** <a href="files/itm_enchanted_longswords.xml" download>itm_enchanted_longswords.xml</a>
 
 
 #### Example 2: Filter items exclusively available to shamans
 
-[[images/ni-search-advanced-example2.png|alt=Example: Filter items exclusively available to shamans]]  
+[[images/ni-search-advanced-example2.png|alt=Example: Filter items exclusively available to shamans]]
 **Configuration file:** <a href="files/itm_restrict_shaman_only.xml" download>itm_restrict_shaman_only.xml</a>
 
 
 #### Example 3: Filter hostile creatures carrying superior healing potions which can be looted by the player
 
-[[images/ni-search-advanced-example3.png|alt=Example: Filter hostile creatures carrying superior healing potions]]  
+[[images/ni-search-advanced-example3.png|alt=Example: Filter hostile creatures carrying superior healing potions]]
 **Configuration file:** <a href="files/cre_with_droppable_potn55.xml" download>cre_with_droppable_potn55.xml</a>
 
 
 #### Example 4: Filter all weapons dealing fire damage
 
-[[images/ni-search-advanced-example4.png|alt=Example: Filter weapons dealing fire damage]]  
+[[images/ni-search-advanced-example4.png|alt=Example: Filter weapons dealing fire damage]]
 **Configuration file:** <a href="files/itm_dealing_fire_damage.xml" download>itm_dealing_fire_damage.xml</a>

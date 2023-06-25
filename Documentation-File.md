@@ -14,7 +14,7 @@
 
 This submenu contains a list of available resource types. Select one of them to create a new resource of that type from scratch.
 
-**Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
+**Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game > Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
 
 
 #### <a name="open-in-new-window"></a> Open in New Window
@@ -33,7 +33,7 @@ By selecting this option you can create a copy of the selected resource under a 
 
 **Note:** Modifications made to the currently selected resource are not exported unless saved.
 
-**Note 2:** The exported resource is not automatically registered as an internal resource if it's located in any of the override folders. You have to refresh the resource tree either via menu [`Game->Refresh Tree`](Documentation-Game#refresh-tree) or its shortcut `F5`.
+**Note 2:** The exported resource is not automatically registered as an internal resource if it's located in any of the override folders. You have to refresh the resource tree either via menu [`Game > Refresh Tree`](Documentation-Game#refresh-tree) or its shortcut `F5`.
 
 
 #### <a name="add-copy-of"></a> Add Copy Of...
@@ -53,4 +53,4 @@ With this option you can delete the selected resource from the file system. Only
 
 #### <a name="restore-backup"></a> Restore backup
 
-This option allows you to undo the latest changes made to the currently selected resource. It is only available if you saved the resource previously with [`Options->Backup on save`](Documentation-Options#backup-on-save) enabled.
+This option allows you to undo the latest changes made to the currently selected resource. It is only available if you saved the resource previously with [`Options > Backup on save`](Documentation-Options#backup-on-save) enabled.

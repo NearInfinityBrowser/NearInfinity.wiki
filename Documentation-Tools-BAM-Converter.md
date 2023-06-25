@@ -1,21 +1,21 @@
 1. [Overview](#overview)
 1. [The Frames Tab](#the-frames-tab)
-   1. [The Frames List](#the-frames-list)
-   1. [Frame Information](#frame-information)
-   1. [Output Options](#output-options)
+   - [The Frames List](#the-frames-list)
+   - [Frame Information](#frame-information)
+   - [Output Options](#output-options)
 1. [The Cycles Tab](#the-cycles-tab)
 1. [The Preview Tab](#the-preview-tab)
 1. [The Post-Processing Tab](#the-post-processing-tab)
-   1. [Color Filters](#color-filters)
-   1. [Transformation Filters](#transformation-filters)
-   1. [Output Filters](#output-filters)
+   - [Color Filters](#color-filters)
+   - [Transformation Filters](#transformation-filters)
+   - [Output Filters](#output-filters)
 1. [Output and Settings](#output-and-settings)
-   1. [Options](#options)
+   - [Options](#options)
 
 
 ## <a name="overview"></a> Overview
 
-The BAM Converter is a sophisticated tool to create new BAM animations or modify existing BAM resources. It can import and output all BAM variants supported by Infinity Engine games, which includes uncompressed `BAM V1`, compressed `BAMC` and the new `BAM V2` format. You can open it from `Tools menu -> Convert -> BAM Converter...` or, in the case of editing existing BAMs, use the `Edit BAM` button for selected BAM resources.
+The BAM Converter is a sophisticated tool to create new BAM animations or modify existing BAM resources. It can import and output all BAM variants supported by Infinity Engine games, which includes uncompressed `BAM V1`, compressed `BAMC` and the new `BAM V2` format. You can open it from `Tools menu > Convert > BAM Converter...` or, in the case of editing existing BAMs, use the `Edit BAM` button for selected BAM resources.
 
 The converter is divided into a number of selectable tabs. Each tab provides controls to create or modify specific aspects of BAM animations which are described in more detail in the following chapters.
 
@@ -82,7 +82,7 @@ The `Cycles` tab is divided into three main sections:
 
 The top-left `Cycles` sections provides a list of cycle definitions and related buttons. `Add cycle` adds a new empty cycle right after the selected entry. `Remove cycle(s)` removes all selected cycles from the list. With `Remove all` you can clear the whole cycles list. The button on the right of the list can be used to move one or more selected cycles up or down.
 
-The `Cycle x` section at the bottom of the converter can be used to add, remove or move frames within a cycle. When you add a new cycle to the list it is empty by default. This section allows you to fill it with frame indices. On the left side you can see the list of `Available frames`. The right side represents the `Current cycle`. To add frames to the cycle definition select one or more frames in the `Available frames` list and use the `->` button to add them to the `Current cycle` list. To remove frames from the cycle you can select one or more frames in the `Current cycle` list and use the `<-` button. You can also change the order of frames in the cycle by using the "Up" and "Down" buttons on the right.
+The `Cycle x` section at the bottom of the converter can be used to add, remove or move frames within a cycle. When you add a new cycle to the list it is empty by default. This section allows you to fill it with frame indices. On the left side you can see the list of `Available frames`. The right side represents the `Current cycle`. To add frames to the cycle definition select one or more frames in the `Available frames` list and use the `🠖` button to add them to the `Current cycle` list. To remove frames from the cycle you can select one or more frames in the `Current cycle` list and use the `🠔` button. You can also change the order of frames in the cycle by using the "Up" and "Down" buttons on the right.
 
 The top-right section can be used to automate simple cycle-related tasks. The section offers action for selected cycles only or all cycles at once. You can also select the `Quick Preview` tab to make it easier adding the right frames to the selected cycle in the `Cycle x` section at the bottom of the window.
 
