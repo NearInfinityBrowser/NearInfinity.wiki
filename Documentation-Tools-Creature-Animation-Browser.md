@@ -58,7 +58,7 @@ This panel allows you to set options which influence the visual appearance of th
 
 Below the options panel a list of creature animation attributes can be inspected. The `View/Edit INI` button allows you to edit the related animation definition if available. Otherwise this button is disabled.
 
-[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)
+[![Creature Browser: Helper options](preview/creature-browser-helper-options.jpg "Creature Browser: Helper options")](images/creature-browser-helper-options.png)<br/>
 *Create animation with activated helper options.*
 
 
@@ -82,5 +82,5 @@ The `Loop` option controls whether playback is looped.
 
 The `Sequence` control allows you to select a specific action sequence associated with the current creature animation. By default the `Stand` sequence is preselected if available.
 
-[[images/creature-browser-controls-sequence.png]]
+[[images/creature-browser-controls-sequence.png]]<br/>
 *Selecting a new action sequence.*

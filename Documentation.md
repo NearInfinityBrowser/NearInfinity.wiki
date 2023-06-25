@@ -60,7 +60,7 @@ Near Infinity provides a wide range of different data field types to offer a con
 
 Many data types provide their own GUI elements to shield you from the raw and in many cases difficult to read data. To modify raw data anyway you can right-click on the field and select one of the many "Edit as..." options. You can always return to the original field type by selecting the "Reset field type" option.
 
-[![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)
+[![Select value from list](preview/ni-main-edit-value-bitmap.jpg "Select value from list")](images/ni-main-edit-value-bitmap.png)<br/>
 *Selecting a new value from a list of IDS entries. (Don't forget to press "Update value" to apply the new value.)*
 
 [![Special edit controls](preview/ni-main-edit-value-color.jpg "Special edit controls")](images/ni-main-edit-value-color.png)<br/>

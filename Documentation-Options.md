@@ -23,10 +23,10 @@ Enabling this option instructs Near Infinity to make a backup of a resource when
 
 Enabling this option allows you to launch the game directly from Near Infinity. The game executable is determined based on the detected game. Custom executables can be defined by using [bookmarks](Documentation-Game#bookmarked-games).
 
-![Launch Game button](images/ni-launch-game-button.png "Launch Game button")
+![Launch Game button](images/ni-launch-game-button.png "Launch Game button")<br/>
 *The "Launch Game" button can be found at the top of the resource selection panel.*
 
-![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")
+![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")<br/>
 *A popup menu shows up if more than one potential game executables are available.*
 
 
@@ -325,22 +325,22 @@ This option allows you to choose how to render the graphical user interface (GUI
 
 **Examples:**
 
-[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)
+[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)<br/>
 *Look & Feel: Metal (all platforms)*
 
-[![Look and Feel: Metal](preview/gui-scheme-flatlaf-dark.jpg "Look and Feel: FlatLaf Dark")](images/gui-scheme-flatlaf-dark.png)
+[![Look and Feel: Metal](preview/gui-scheme-flatlaf-dark.jpg "Look and Feel: FlatLaf Dark")](images/gui-scheme-flatlaf-dark.png)<br/>
 *Look & Feel: FlatLaf Dark (all platforms)*
 
-[![Look and Feel: Metal](preview/gui-scheme-flatlaf-macos-light.jpg "Look and Feel: FlatLaf macOS Light")](images/gui-scheme-flatlaf-macos-light.png)
+[![Look and Feel: Metal](preview/gui-scheme-flatlaf-macos-light.jpg "Look and Feel: FlatLaf macOS Light")](images/gui-scheme-flatlaf-macos-light.png)<br/>
 *Look & Feel: FlatLaf macOS Light (all platforms)*
 
-[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)
+[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)<br/>
 *Look & Feel: Native (Windows only)*
 
-[![Look and Feel: macOS](preview/gui-scheme-native-macos.jpg "Look and Feel: macOS")](images/gui-scheme-native-macos.png)
+[![Look and Feel: macOS](preview/gui-scheme-native-macos.jpg "Look and Feel: macOS")](images/gui-scheme-native-macos.png)<br/>
 *Look & Feel: Native (macOS only)*
 
-[![Look and Feel: Linux](preview/gui-scheme-native-linux.jpg "Look and Feel: GTK+")](images/gui-scheme-native-linux.png)
+[![Look and Feel: Linux](preview/gui-scheme-native-linux.jpg "Look and Feel: GTK+")](images/gui-scheme-native-linux.png)<br/>
 *Look & Feel: Native (Linux only)*
 
 
