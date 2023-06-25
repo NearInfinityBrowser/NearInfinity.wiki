@@ -10,6 +10,8 @@
 
 ## Preferences
 
+The Preferences dialog provides the means to change the general behavior of the application, such as visibility of resources, global color schemes, or how game resources are presented. The settings are divided into different categories.
+
 ### <a name="general"></a> General
 
 [![Script editor](preview/ni-preferences-general.jpg "General category")](images/ni-preferences-general.png)
