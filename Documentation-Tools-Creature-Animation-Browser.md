@@ -36,7 +36,7 @@ Since the creature selection panel takes up lots of screen space it can be toggl
 
 This panel allows you to set options which influence the visual appearance of the creature animation.
 
-[[images/creature-browser-settings.png]]
+[![Creature Animation Browser](preview/creature-browser-settings.jpg "Creature Settings Panel")](images/creature-browser-settings.png)
 
 - **Zoom:** This option magnifies the creature animation to the chosen percentage. The button next to the selection control can be used to center display on the creature if a background image is selected.
 - **Frame rate:** Defines the playback rate of the animation. By default the animation is played back at 15 frames per second.
