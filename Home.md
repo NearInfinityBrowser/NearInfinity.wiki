@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/ni-logo-text-dark.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="images/ni-logo-text.png"/>
-  <img src="images/ni-logo-text.png" alt="Near Infinity logo"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/NearInfinityBrowser/NearInfinity/wiki/images/ni-logo-text-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/NearInfinityBrowser/NearInfinity/wiki/images/ni-logo-text.png"/>
+  <img src="https://github.com/NearInfinityBrowser/NearInfinity/wiki/images/ni-logo-text.png" alt="Near Infinity logo"/>
 </picture>
 <!--
 [[images/ni-logo-text.png|alt=Near Infinity logo]]
