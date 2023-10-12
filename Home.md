@@ -1,4 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/ni-logo-text-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="images/ni-logo-text.png"/>
+  <img src="images/ni-logo-text.png" alt="Near Infinity logo"/>
+</picture>
+<!--
 [[images/ni-logo-text.png|alt=Near Infinity logo]]
+-->
 
 1. [What is Near Infinity?](#what-is-near-infinity)
 1. [Features Overview](#features-overview)
