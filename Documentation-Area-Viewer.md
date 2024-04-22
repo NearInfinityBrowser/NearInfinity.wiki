@@ -67,7 +67,7 @@ With the `Zoom map` feature you can freely zoom in or out of the map. The `Auto-
 
 This section includes all elements found in ARE and WED resources that can be placed somewhere on the map, such as ARE's actors, regions or background animations or WED's door and wall polygons. These objects are either displayed as icons on the map or are using polygons if available.
 
-**Actors:**<br/>
+**Actors**<br/>
 Actors can be displayed as icons in different colors to visualize their initial allegiance. It is also possible to display the actual creature animation, either as still frame or as animated version. Not all actors are defined directly in the ARE resource though. Actors spawned by associated INI files can be made out by a small "INI" text at the top-right of their icons. Global actors from saved games can be made out by a small "GAM" text instead. Hovering over them with the mouse cursor displays their actual creature name in the `Information` panel as well as a tooltip. Selecting an actor icon opens its associated `Actor` structure from the ARE resource, the relevant INI file or the associated saved game structure.
 
 Available icons:
@@ -84,7 +84,7 @@ Available icons:
 [![Area Viewer: Real actor animations](preview/area-viewer-actor-animations.jpg "Area Viewer: Real actor animations")](images/area-viewer-actor-animations.jpg)<br/>
 *Real actor animations with their visible selection circles.*
 
-**Regions:**<br/>
+**Regions**<br/>
 Regions are displayed as red polygons. You can find out more about individual regions by hovering over them with the mouse cursor. The `Information` panel on the right as well as a tooltip will show the name and type of the region. Selecting a region polygon opens its associated `Trigger` structure from the ARE resource.
 
 Activate the option `Show target locations` to display activation points of the regions. They are represented by red marker icons for launch points ([[images/area-viewer-icon-region-target-launch.png]]), alternate activation points ([[images/area-viewer-icon-region-target-activation.png]]) and speaker locations ([[images/area-viewer-icon-region-target-speaker.png]]).
