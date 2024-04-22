@@ -123,6 +123,11 @@ This option checks whether game resources of a given type are referenced by any 
 This option checks whether effect entries in ITM or SPL resources are indexed correctly, i.e. global effects first, followed by ability effects in increasing order.
 
 
+##### <a name="for-invalid-effect-opcodes"></a> For Invalid Effect Opcodes...
+
+This option checks whether effect fields in `CRE`, `EFF`, `ITM` or `SPL` resources contain unknown or invalid data.
+
+
 #### <a name="convert"></a> Convert
 
 This section allows you to convert graphics resources into a format supported by the game engine.

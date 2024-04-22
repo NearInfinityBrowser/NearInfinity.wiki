@@ -14,12 +14,17 @@
 
 This submenu contains a list of available resource types. Select one of them to create a new resource of that type from scratch.
 
-**Note:** The saved resource is not automatically detected by the internal resource cache or the navigation bar. You may have to refresh the resource tree, either via menu [`Game > Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
+**Note:** The saved resource is not automatically detected by the internal resource cache or the resource tree. You may have to refresh the resource tree, either via menu [`Game > Refresh Tree`](Documentation-Game#refresh-tree) or the shortcut `F5`. Alternatively restart Near Infinity.
 
 
 #### <a name="open-in-new-window"></a> Open in New Window
 
-This option opens a duplicate view of the selected resource in a child window. Alternatively you can right-click on the selected resource in the navigation bar and select `Open in new window` from the context menu.
+This option opens a duplicate view of the selected resource in a child window. Alternatively you can right-click on the selected resource in the resource tree and select `Open in new window` from the context menu.
+
+
+#### <a name="open-biffed-resource-in-new-window"></a> Open Biffed Resource in New Window
+
+This option attempts to open the biffed version of the selected resource in a child window. That allows you to inspect resources in their original state. Alternatively you can right-click on the selected resource in the resource tree and select `Open biffed resource in new window` from the context menu.
 
 
 #### <a name="find-references"></a> Find references...

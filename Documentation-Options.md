@@ -52,6 +52,16 @@ Enable this option if you want to see resources with invalid filenames or resour
 Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0. Other games will show search names only for selected `ARE` resources.
 
 
+#### <a name="show-icons-in-resource-tree"></a> Show Icons in Resource Tree
+
+Enable this option to show icons alongside names in the resource tree for BMP, ITM and SPL resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
+
+
+#### <a name="show-icons-in-resource-list"></a> Show Icons in Resource List
+
+Enable this option to show icons alongside names in resource selection lists and tables for BMP, ITM and SPL resources as well as portrait thumbnails for characters in GAM resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
+
+
 #### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show Overridden Files in Bold in Resource Tree
 
 If this option is enabled then resources that are listed in the *chitin.key* and are also available in the Override folder will be shown in **bold** in the resource tree. **Note:** This setting has no effect if overridden files are only shown in the override folder (see [`Show Override Files`](#show-override-files) in the "GUI and Text" category.)
@@ -100,10 +110,6 @@ With this option enabled Near Infinity remembers current size and position of ch
 ### <a name="table-columns"></a> Table Columns
 
 [![Script editor](preview/ni-preferences-table-columns.jpg "Table Columns category")](images/ni-preferences-table-columns.png)
-
-#### <a name="show-table-columns"></a> Show table columns
-
-This section allows you to customize the table view of structured resources.
 
 #### <a name="show-field-offsets"></a> Show Field Offsets
 
@@ -168,6 +174,19 @@ Enable this option to highlight the current line with a different background col
 Enable this option to show line numbers on the left side of the text editor.
 
 
+#### <a name="tab-size"></a> Tab Size
+
+This option defines the behavior of tab characters in text resources. Available options are:
+- Expand by 2 Spaces
+- Expand by 4 Spaces
+- Expand by 8 Spaces
+
+
+#### <a name="emulate-tabs-with-spaces"></a> Emulate Tabs with Spaces (Soft Tabs)
+
+Enable this option to automatically convert tab characters into the required number of of spaces in text resources.
+
+
 ### <a name="bcs-and-baf"></a> BCS and BAF
 
 [![Script editor](preview/ni-preferences-bcs-and-baf.jpg "Text Editor category")](images/ni-preferences-bcs-and-baf.png)
@@ -179,7 +198,7 @@ This option allows you to choose the indentation for formatted script sources wh
 
 #### <a name="bcs-color-scheme"></a> BCS Color Scheme
 
-This option allows you to select a color schemes to apply to script sources when option [`Enable BCS Syntax Highlighting`](#bcs-enable-syntax-highlighting) is enabled.
+This option allows you to select a color scheme to apply to script sources when option [`Enable BCS Syntax Highlighting`](#bcs-enable-syntax-highlighting) is enabled.
 
 The following color schemes are available:
 - **Default:** A general-purpose default color scheme.
@@ -215,6 +234,7 @@ This category provides customization options for the following resource types an
 - GLSL
 - INI
 - LUA
+- MENU
 - SQL
 - Dialog.tlk (and DialogF.tlk)
 - WeiDU.log (available on modded installations)
@@ -222,7 +242,7 @@ This category provides customization options for the following resource types an
 
 #### <a name="bcs-color-scheme"></a> Color Scheme
 
-This option allows you to select a color schemes to apply to resource types and files listed above when option [`Enable Syntax Highlighting`](#misc-enable-syntax-highlighting) is enabled.
+This option allows you to select a color scheme to apply to resource types and files listed above when option [`Enable Syntax Highlighting`](#misc-enable-syntax-highlighting) is enabled.
 
 The following color schemes are available:
 - **Default:** A general-purpose default color scheme.
@@ -247,6 +267,16 @@ This option enables the code folding feature for GLSL resources. With this featu
 ### <a name="dialog-tree-viewer"></a> Dialog Tree Viewer
 
 [![Script editor](preview/ni-preferences-dialog-tree-viewer.jpg "Text Editor category")](images/ni-preferences-dialog-tree-viewer.png)
+
+#### <a name="dlg-color-scheme"></a> Color Scheme
+
+This option allows you to select a color scheme for display of dialog triggers and actions when option [`Enable Syntax Highlighting`](#dlg-enable-syntax-highlighting) is enabled.
+
+
+#### <a name="dlg-enable-syntax-highlighting"></a> Enable Syntax Highlighting
+
+This option enables syntax highlighting for dialog triggers and actions.
+
 
 #### <a name="dlg-show-icons"></a> Show Icons
 

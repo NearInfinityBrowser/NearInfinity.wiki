@@ -71,7 +71,6 @@ Alternatively, you can download Near Infinity as a Java JAR file which doesn't h
 **Download:**
 - [Latest release](https://github.com/Argent77/NearInfinity/releases/latest) *(Installers for Windows and macOS as well as a platform-independent Java JAR file)*
 - [Flatpak](https://flathub.org/apps/io.github.nearinfinitybrowser.nearinfinity) *(Linux version)*
-- ~~[AstroBryGuy's macOS-specific app packages](https://github.com/AstroBryGuy/NearInfinity-OSX/releases/latest)~~ *(outdated)*
 
 **Project:**
 - [Argent77's branch](https://github.com/Argent77/NearInfinity/) *(active fork)*

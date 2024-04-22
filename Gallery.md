@@ -85,3 +85,8 @@
 
 [![BAM Converter: Preview tab](preview/gallery-ni-bam-converter-preview.jpg "BAM Converter: Preview tab")](images/ni-bam-converter-preview.png)<br/>
 *The `Preview` tab allows you to inspect a preview of the resulting BAM after applying cycle definitions and post-processing filters.*
+
+----
+
+[![TIS Viewer: Export as PVRZ-based TIS](preview/gallery-ni-tis-export-pvrz.jpg "TIS Viewer: Export as PVRZ-based TIS")](images/gallery-ni-tis-export-pvrz.png)<br/>
+*This feature is available from the `Export...` button of opened TIS resources and allows you to convert palette-based TIS (used by the original games) to the PVRZ-based variant (used by the Enhanced Editions). The options provided by the settings dialog can be used to produce optimal results.*

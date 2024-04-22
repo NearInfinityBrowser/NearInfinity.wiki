@@ -54,7 +54,9 @@ The `Visual State` section provides options applied to the map as a whole. With 
 
 With the `Draw closed` checkbox you can control whether to display open or closed doors. The term `door` is used very loosely in this context. A number of maps are making use of doors in very creative ways (e.g. for displaying the evil/good challenge room designs on the BG2 Pocket Plane map).
 
-`Show grid` will overlay a 64x64 pixels grid on the map to make individual tiles of the map background more visible.
+`Show tile grid` will overlay a 64x64 pixels grid on the map to make individual tiles of the map background more visible.
+
+`Show cell grid` will overlay a 16x12 pixels grid on the map to visualize individual search map cells.
 
 `Enable overlays` is useful to display water or lava overlays seen on many maps. You can also animate them by activating the `Animate overlays` checkbox. This option requires a lot of CPU power, however, which may cause the map to become less responsive for bigger areas.
 
@@ -85,11 +87,15 @@ Available icons:
 **Regions:**
 Regions are displayed as red polygons. You can find out more about individual regions by hovering over them with the mouse cursor. The `Information` panel on the right as well as a tooltip will show the name and type of the region. Selecting a region polygon opens its associated `Trigger` structure from the ARE resource.
 
-**Entranced**
+Activate the option `Show target locations` to display activation points of the regions. They are represented by red marker icons for launch points ([[images/area-viewer-icon-region-target-launch.png]]), alternate activation points ([[images/area-viewer-icon-region-target-activation.png]]) and speaker locations ([[images/area-viewer-icon-region-target-speaker.png]]).
+
+**Entrances**
 Entrances are represented by a small door symbol ([[images/area-viewer-icon-entrance.png]]). Selecting an entrance symbol opens its associated `Entrance` structure from the ARE resource.
 
 **Containers**
 Containers are displayed as cyan/turquoise colored polygons. Hovering over them with the mouse cursor displays their name and type in the `Information` panel as well as a tooltip. Selecting a container polygon opens its associated `Container` structure from the ARE resource.
+
+Activate the option `Show target locations` to display activation points of the containers. They are represented by cyan/turquoise marker icons for launch points ([[images/area-viewer-icon-container-target-launch.png]]) and access location ([[images/area-viewer-icon-container-target.png]]).
 
 **Ambient Sounds**
 Ambient sounds are represented as a small speaker symbol. Depending on the type you can see the global sound symbol ([[images/area-viewer-icon-ambient-global.png]]) or the local sound symbol ([[images/area-viewer-icon-ambient-local.png]]) which is also associated with a sound range. The sound range can be made visible by activating the `Show local sound ranges` checkbox. It is represented by a bluish alpha-blended circle. The alpha-blending strength depends on the sound volume.
@@ -98,6 +104,12 @@ Selecting a sound symbol (or its associated range circle) opens its associated `
 
 **Doors**
 Doors are displayed as dark purple polygons. Hovering over them with the mouse cursor displays their name and open/closed state in the `Information` panel as well as a tooltip. Selecting a door polygon opens its associated `Door` structure from the ARE resource.
+
+Activate the option `Show target locations` to display launch points of associated scripts and activation points for opened and closed door states. They are represented by purple marker icons for launch points ([[images/area-viewer-icon-door-target-launch.png]]), opened doors ([[images/area-viewer-icon-door-target-open.png]]) and closed doors ([[images/area-viewer-icon-door-target-closed.png]]).
+
+**Impeded Door Cells**
+
+Impeded door cells are represented as green colored cell blocks. Their number and location depends on the opened/closed state of the associated door.
 
 **Background Animations**
 Background animations can be displayed as a movie icon or by its actual content. In many cases the icon also shows the resource type of the animation, such as BAM ([[images/area-viewer-icon-anim-bam.png]]), WBM ([[images/area-viewer-icon-anim-wbm.png]]) or PVRZ ([[images/area-viewer-icon-anim-pvrz.png]]). Deactivated background animations are visualized by a grayed out icon ([[images/area-viewer-icon-anim-gray.png]]).
