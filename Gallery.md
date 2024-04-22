@@ -89,4 +89,4 @@
 ----
 
 [![TIS Viewer: Export as PVRZ-based TIS](preview/gallery-ni-tis-export-pvrz.jpg "TIS Viewer: Export as PVRZ-based TIS")](images/gallery-ni-tis-export-pvrz.png)<br/>
-*This feature is available from the `Export...` button of opened TIS resources and allows you to convert palette-based TIS (used by the original games) to the PVRZ-based variant (used by the Enhanced Editions). The options provided by the settings dialog can be used to produce optimal results.*
+*This feature is available from the `Export...` button of opened TIS resources and allows you to convert a palette-based tileset (used by the original games) to the PVRZ-based variant (used by the Enhanced Editions). The options provided by the settings dialog can be used to produce optimal results.*

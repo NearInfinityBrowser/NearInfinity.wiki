@@ -1,5 +1,6 @@
 1. [New Resource](#new-resource)
 1. [Open in New Window](#open-in-new-window)
+1. [Open Biffed Resource in New Window](#open-biffed-resource-in-new-window)
 1. [Find references...](#find-references)
 1. [Export...](#export)
 1. [Add Copy Of...](#add-copy-of)

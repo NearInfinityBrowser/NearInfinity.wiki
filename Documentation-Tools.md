@@ -14,6 +14,7 @@
    - [For Illegal StrRefs...](#for-illegal-strrefs)
    - [For Unused Files...](#for-unused-files)
    - [For Mis-indexed Effects...](#for-mis-indexed-effects)
+   - [For Invalid Effect Opcodes...](#for-invalid-effect-opcodes)
 1. [Convert](#convert)
    - [BAM Converter...](#bam-converter)
    - [Image to BMP...](#image-to-bmp)

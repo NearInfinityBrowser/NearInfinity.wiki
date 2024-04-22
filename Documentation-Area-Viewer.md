@@ -67,7 +67,7 @@ With the `Zoom map` feature you can freely zoom in or out of the map. The `Auto-
 
 This section includes all elements found in ARE and WED resources that can be placed somewhere on the map, such as ARE's actors, regions or background animations or WED's door and wall polygons. These objects are either displayed as icons on the map or are using polygons if available.
 
-**Actors:**
+**Actors:**<br/>
 Actors can be displayed as icons in different colors to visualize their initial allegiance. It is also possible to display the actual creature animation, either as still frame or as animated version. Not all actors are defined directly in the ARE resource though. Actors spawned by associated INI files can be made out by a small "INI" text at the top-right of their icons. Global actors from saved games can be made out by a small "GAM" text instead. Hovering over them with the mouse cursor displays their actual creature name in the `Information` panel as well as a tooltip. Selecting an actor icon opens its associated `Actor` structure from the ARE resource, the relevant INI file or the associated saved game structure.
 
 Available icons:
@@ -84,56 +84,55 @@ Available icons:
 [![Area Viewer: Real actor animations](preview/area-viewer-actor-animations.jpg "Area Viewer: Real actor animations")](images/area-viewer-actor-animations.jpg)<br/>
 *Real actor animations with their visible selection circles.*
 
-**Regions:**
+**Regions:**<br/>
 Regions are displayed as red polygons. You can find out more about individual regions by hovering over them with the mouse cursor. The `Information` panel on the right as well as a tooltip will show the name and type of the region. Selecting a region polygon opens its associated `Trigger` structure from the ARE resource.
 
 Activate the option `Show target locations` to display activation points of the regions. They are represented by red marker icons for launch points ([[images/area-viewer-icon-region-target-launch.png]]), alternate activation points ([[images/area-viewer-icon-region-target-activation.png]]) and speaker locations ([[images/area-viewer-icon-region-target-speaker.png]]).
 
-**Entrances**
+**Entrances**<br/>
 Entrances are represented by a small door symbol ([[images/area-viewer-icon-entrance.png]]). Selecting an entrance symbol opens its associated `Entrance` structure from the ARE resource.
 
-**Containers**
+**Containers**<br/>
 Containers are displayed as cyan/turquoise colored polygons. Hovering over them with the mouse cursor displays their name and type in the `Information` panel as well as a tooltip. Selecting a container polygon opens its associated `Container` structure from the ARE resource.
 
 Activate the option `Show target locations` to display activation points of the containers. They are represented by cyan/turquoise marker icons for launch points ([[images/area-viewer-icon-container-target-launch.png]]) and access location ([[images/area-viewer-icon-container-target.png]]).
 
-**Ambient Sounds**
+**Ambient Sounds**<br/>
 Ambient sounds are represented as a small speaker symbol. Depending on the type you can see the global sound symbol ([[images/area-viewer-icon-ambient-global.png]]) or the local sound symbol ([[images/area-viewer-icon-ambient-local.png]]) which is also associated with a sound range. The sound range can be made visible by activating the `Show local sound ranges` checkbox. It is represented by a bluish alpha-blended circle. The alpha-blending strength depends on the sound volume.
 
 Selecting a sound symbol (or its associated range circle) opens its associated `Ambient` structure from the ARE resource.
 
-**Doors**
+**Doors**<br/>
 Doors are displayed as dark purple polygons. Hovering over them with the mouse cursor displays their name and open/closed state in the `Information` panel as well as a tooltip. Selecting a door polygon opens its associated `Door` structure from the ARE resource.
 
 Activate the option `Show target locations` to display launch points of associated scripts and activation points for opened and closed door states. They are represented by purple marker icons for launch points ([[images/area-viewer-icon-door-target-launch.png]]), opened doors ([[images/area-viewer-icon-door-target-open.png]]) and closed doors ([[images/area-viewer-icon-door-target-closed.png]]).
 
-**Impeded Door Cells**
-
+**Impeded Door Cells**<br/>
 Impeded door cells are represented as green colored cell blocks. Their number and location depends on the opened/closed state of the associated door.
 
-**Background Animations**
+**Background Animations**<br/>
 Background animations can be displayed as a movie icon or by its actual content. In many cases the icon also shows the resource type of the animation, such as BAM ([[images/area-viewer-icon-anim-bam.png]]), WBM ([[images/area-viewer-icon-anim-wbm.png]]) or PVRZ ([[images/area-viewer-icon-anim-pvrz.png]]). Deactivated background animations are visualized by a grayed out icon ([[images/area-viewer-icon-anim-gray.png]]).
 
 Activating the option `Show actual animations` attempts to display the first frame for all background animations. Currently WBM and PVRZ animations are not supported. Selecting the option `Animate actual animations` attempts to display the whole animation sequence. This option requires some CPU power, however, which may cause the map to become less responsive at times. Hovering over the animation displays a red frame around it. You can also configure the Area Viewer to display the colored frame never or all the time in the [Viewer Settings](#area-viewer-settings).
 
 Selecting a background animation opens its associated `Animation` structure from the ARE resource.
 
-**Automap Notes**
+**Automap Notes**<br/>
 Automap notes are represented by a map marker of familiar design ([[images/area-viewer-icon-automap.png]]). Hovering over them with the mouse cursor displays their content in the `Information` panel as well as a tooltip. Selecting an automap note opens its associated `Automap note` structure from the ARE resource.
 
-**Spawn Points**
+**Spawn Points**<br/>
 Spawn points are represented by a question mark icon ([[images/area-viewer-icon-spawn.png]]). Selecting it opens its associated `Spawn point` structure from the ARE resource.
 
-**Map Transitions**
+**Map Transitions**<br/>
 Map transitions are not actual map elements. They are rather defined as simple fields in the ARE resources themselves. This feature is mainly used by BG1. Map transitions are displayed as yellow polygons at the borders of the map. Selecting a map transition simply opens the associated ARE resource in a new window.
 
-**Projectile Traps**
+**Projectile Traps**<br/>
 Projectile traps are represented as trap icons ([[images/area-viewer-icon-trap.png]]). They are rarely used directly on maps. Instead you can find them on maps in saved games after setting traps by your thieves. Selecting a trap opens its associated `Projectile trap` structure from the ARE resource.
 
-**Door Polygons**
+**Door Polygons**<br/>
 Door polygons are displayed as light purple polygons. These objects are defined in WED resources and only indirectly linked to the "Door" structures from ARE resources. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a door polygon opens its associated `Door` structure from the WED resource.
 
-**Wall Polygons**
+**Wall Polygons**<br/>
 Wall polygons are displayed as green polygons. These objects define how objects behind it are covered. Hovering over them with the mouse cursor displays their structure name and cover state defined by their respective polygon flags in the `Information` panel as well as a tooltip. Selecting a wall polygon opens its associated `Wall polygon` structure from the WED resource.
 
 [![Area Viewer: Active Layers](preview/area-viewer-layers.jpg "Area Viewer: Active Layers")](images/area-viewer-layers.jpg)<br/>
