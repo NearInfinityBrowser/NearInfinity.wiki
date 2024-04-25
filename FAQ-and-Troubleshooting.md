@@ -72,6 +72,6 @@ java -jar NearInfinity.jar -help
 
 ----
 
-#### <a name="near-infinity-issues-on-linux-wayland"></a> Near Infinity displays visual glitches, such as invisible text or miscolored UI elements, on Linux when using the Wayland backend.
+#### <a name="near-infinity-issues-on-linux-wayland"></a> Near Infinity displays visual glitches on Linux, such as invisible text or miscolored UI elements, when using the Wayland backend.
 
 Near Infinity uses the Java Swing GUI framework which doesn't provide Wayland support yet and probably won't for a long time. Currently XWayland can be used to run Near Infinity in Wayland environments. But that is only meant as an interim solution and has it's own share of problems. For now it might help somewhat to test the available Look and Feel themes and choose the one with the least visual glitches. They can be found in the [Preferences](Documentation-Options#-look-and-feel) (menu Game &gt; Preferences &gt; GUI and Text &gt; Look and Feel UI.)
