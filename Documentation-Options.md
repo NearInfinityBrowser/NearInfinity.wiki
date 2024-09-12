@@ -97,6 +97,11 @@ With this option you can control whether data structures are colored in Raw tabs
 With this option enabled Near Infinity will show detailed information about current version, Java Runtime, and available memory on the main panel while no game resource is opened in the main panel.
 
 
+#### <a name="display-mem-usage-in-statusbar"></a> Display Memory Usage in Status Bar
+
+With this option enabled the current memory usage will be shown in the status bar of the Near Infinity main window. This value is updated in regular intervals. **Note:** Changing this option requires a restart of Near Infinity to be effective.
+
+
 #### <a name="confirm-opening-bookmarks"></a> Confirm Opening Bookmarked Games
 
 With this option enabled a confirmation dialog is shown whenever you try to open a bookmarked game. **Note:** This option can also be changed in the confirmation dialog of bookmarked games themselves.
@@ -316,6 +321,19 @@ Enable this option to show state and response numbers in front of the respective
 ### <a name="gui-and-text"></a> GUI and Text
 
 [![Script editor](preview/ni-preferences-gui-and-text.jpg "Text Editor category")](images/ni-preferences-gui-and-text.png)
+
+#### <a name="show-resourcerefs-as"></a> Application Log Level
+
+This option specifies the minimum severity level for log messages to be shown in the debug console.
+
+Available options:
+- `Trace (fine-grained)`: *(Not recommended)* Log messages for all unexpected and many expected results which is useful only for developers.
+- `Debug (diagnostic)`: Log messages for diagnostic purposes which can be relevant for troubleshooting issues with the application.
+- `Information (recommended)`: Log helpful information as well as warnings and errors.
+- `Warning`: Log only warnings and errors. Choose this option to reduce the amount of messages without losing relevant information.
+- `Error`: Log only error messages.
+- `Disabled (not recommended)`: This option disables logging completely.
+
 
 #### <a name="show-resourcerefs-as"></a> Show ResourceRef As
 
