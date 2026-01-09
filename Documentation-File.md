@@ -7,6 +7,7 @@
 1. [Rename...](#rename)
 1. [Delete](#delete)
 1. [Restore backup](#restore-backup)
+1. [Generate WeiDU changelog](#generate-weidu-changelog)
 
 
 ## File Menu
@@ -60,3 +61,8 @@ With this option you can delete the selected resource from the file system. Only
 #### <a name="restore-backup"></a> Restore backup
 
 This option allows you to undo the latest changes made to the currently selected resource. It is only available if you saved the resource previously with [`Options > Backup on save`](Documentation-Options#backup-on-save) enabled.
+
+
+#### <a name="generate-weidu-changelog"></a> Generate WeiDU changelog
+
+This option performs a WeiDU Changelog operation on modified game resources and presents the result in a table. This option requires the WeiDU binary to perform the operation. See [Preferences](Documentation-Options#weidu-path) for more information.

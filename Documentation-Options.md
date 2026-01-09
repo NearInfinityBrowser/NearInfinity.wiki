@@ -1,4 +1,5 @@
 1. [General](#general)
+   - [Resources](#resources)
    - [Table Columns](#table-columns)
 1. [Script Compiler](#script-compiler)
 1. [Text Editor](#text-editor)
@@ -30,46 +31,6 @@ Enabling this option allows you to launch the game directly from Near Infinity. 
 
 ![Launch Game popup](images/ni-launch-game-popup.png "Launch Game popup")<br/>
 *A popup menu shows up if more than one potential game executables are available.*
-
-
-#### <a name="ignore-override"></a> Ignore Override
-
-This option instructs Near Infinity to ignore any files found in the override folder(s) of the game. It can be used to inspect resources in their original state.
-
-
-#### <a name="ignore-read-errors"></a> Ignore Read Errors
-
-Enable this option to prevent displaying error message dialogs when you attempt to open corrupted or unreadable resources. Error message will be displayed in the status bar instead.
-
-
-#### <a name="show-unknown-resource-types"></a> Show Unknown Resource Types
-
-Enable this option if you want to see resources with invalid filenames or resource types that are not supported by the current game or not (yet) recognized by Near Infinity at all.
-
-
-#### <a name="show-search-names-in-resource-tree"></a> Show Search Names in Resource Tree
-
-Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0. Other games will show search names only for selected `ARE` resources.
-
-
-#### <a name="show-icons-in-resource-tree"></a> Show Icons in Resource Tree
-
-Enable this option to show icons alongside names in the resource tree for BMP, ITM and SPL resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
-
-
-#### <a name="show-icons-in-resource-list"></a> Show Icons in Resource List
-
-Enable this option to show icons alongside names in resource selection lists and tables for BMP, ITM and SPL resources as well as portrait thumbnails for characters in GAM resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
-
-
-#### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show Overridden Files in Bold in Resource Tree
-
-If this option is enabled then resources that are listed in the *chitin.key* and are also available in the Override folder will be shown in **bold** in the resource tree. **Note:** This setting has no effect if overridden files are only shown in the override folder (see [`Show Override Files`](#show-override-files) in the "GUI and Text" category.)
-
-
-#### <a name="autocheck-for-overrides"></a> Autocheck for Overrides
-
-This option instructs Near Infinity to check whether resources have been overridden every time a resource has been requested. If this option is disabled then Near Infinity will only check for the existence of overridden resources after [opening a new game](Documentation-Game#open-game) or [refreshing the resource tree](Documentation-Game#refresh-tree).
 
 
 #### <a name="keep-view-after-copy-operation"></a> Keep View after Copy Operation
@@ -107,9 +68,84 @@ With this option enabled the current memory usage will be shown in the status ba
 With this option enabled a confirmation dialog is shown whenever you try to open a bookmarked game. **Note:** This option can also be changed in the confirmation dialog of bookmarked games themselves.
 
 
+#### <a name="show-backup-warning-when-opening-string-table-editor"></a> Show Backup Warning When Opening String Table Editor
+
+With this option enabled a warning dialog about making a backup of the "dialog.tlk" is shown when you open the string table editor. Disable this option to suppress the warning dialog.
+
+
 #### <a name="remember-last-child-frame"></a> Remember Last Child Frame Size and Position
 
 With this option enabled Near Infinity remembers current size and position of child windows on the screen. This information is only remembered across the current session and will be discarded whenever Near Infinity is closed.
+
+
+#### <a name="show-creatures-on-main-panel"></a> Show Creatures on Main Panel
+
+With this option enabled creatures from the currently opened game will progressively populate the main panel and perform all kinds of random actions. This option is primarily meant as a gimmick. **Note:** Changing this option requires a restart or refresh of Near Infinity to be effective.
+
+
+
+### <a name="resources"></a> Resources
+
+[![Script editor](preview/ni-preferences-resources.jpg "Resources category")](images/ni-preferences-resources.png)
+
+#### <a name="ignore-read-errors"></a> Ignore Read Errors
+
+Enable this option to prevent displaying error message dialogs when you attempt to open corrupted or unreadable resources. Error message will be displayed in the status bar instead.
+
+
+#### <a name="show-unknown-resource-types"></a> Show Unknown Resource Types
+
+Enable this option if you want to see resources with invalid filenames or resource types that are not supported by the current game or not (yet) recognized by Near Infinity at all.
+
+
+#### <a name="show-search-names-in-resource-tree"></a> Show Search Names in Resource Tree
+
+Enable this option to show search names in addition of resource names in the resource tree for selected resource types. Search names for `CRE`, `ITM`, `SPL` and `STO` resources are available for all games. Search names for `ARE` resources are available for Planescape Torment as well as Enhanced Edition games since patch 2.0. Other games will show search names only for selected `ARE` resources.
+
+
+#### <a name="show-icons-in-resource-tree"></a> Show Icons in Resource Tree
+
+Enable this option to show icons alongside names in the resource tree for BMP, ITM and SPL resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
+
+
+#### <a name="show-icons-in-resource-list"></a> Show Icons in Resource List
+
+Enable this option to show icons alongside names in resource selection lists and tables for BMP, ITM and SPL resources as well as portrait thumbnails for characters in GAM resources. **Caution:** This option may result in increased memory usage and noticeable lags on slower systems.
+
+
+#### <a name="show-overridden-files-in-bold-in-resource-tree"></a> Show Overridden Files in Bold in Resource Tree
+
+If this option is enabled then resources that are listed in the *chitin.key* and are also available in the Override folder will be shown in **bold** in the resource tree. **Note:** This setting has no effect if overridden files are only shown in the override folder (see [`Show Override Files`](#show-override-files) in the "GUI and Text" category.)
+
+
+#### <a name="autocheck-for-overrides"></a> Autocheck for Overrides
+
+This option instructs Near Infinity to check whether resources have been overridden every time a resource has been requested. If this option is disabled then Near Infinity will only check for the existence of overridden resources after [opening a new game](Documentation-Game#open-game) or [refreshing the resource tree](Documentation-Game#refresh-tree).
+
+
+#### <a name="use-last-available-ids-symbol-for-display"></a> Use Last Available IDS Symbol for Display
+
+With this option enabled IDS entries with multiple symbolic names will display the last defined symbol in scripts, effects, and other resources. This option exists to ensure compatibility with WeiDU's behavior of resolving IDS symbols which shows the last available symbol by default. **Note:** You may need to refresh or restart the game for the option to take effect.
+
+
+#### <a name="add-open-resource-option-to-text-resource-context-menus"></a> Add "Open resource" option to text resource context menus
+
+With this option enabled text resources will provide an "Open resource" entry in the context menu that allows you to open a game resource matching the current text selection or the word under the text cursor position.
+
+
+#### <a name="add-open-ids-symbol-option-to-text-resource-context-menus"></a> Add "Open IDS symbol" option to text resource context menus
+
+With this option enabled text resources will provide an "Open IDS symbol" entry in the context menu that allows you to open an IDS resource and highlighting the entry matching the current text selection or the word under the text cursor position.
+
+
+#### <a name="add-open-strref-option-to-text-resource-context-menus"></a> Add "Open strref" option to text resource context menus
+
+With this option enabled text resources will provide an "Open strref" entry in the context menu that allows you to open a string reference matching the current text selection or the number under the text cursor position.
+
+
+#### <a name="weidu-path"></a> WeiDU Path
+
+This option allows you to choose a WeiDU binary to enable WeiDU-specific operations, such as a WeiDU Changelog on game resources. Near Infinity also checks the system path, the current game directory, as well as `./weidu_external/tools/weidu` and various system-specific subfolders if the WeiDU binary has not been specifically defined or does not exist.
 
 
 ### <a name="table-columns"></a> Table Columns
@@ -213,7 +249,8 @@ The following color schemes are available:
 - **IntelliJ IDEA:** Mimics the default color scheme of IntelliJ IDEA.
 - **Monokai:** A dark color scheme inspired by "Monokai".
 - **Visual Studio:** Mimics the default color scheme of Microsoft Visual Studio.
-- **BCS Light:** A color scheme that is based on the WeiDU Syntax Highlighter for Notepad++.
+- **BCS Light:** A light color scheme that is based on the WeiDU Syntax Highlighter for Notepad++.
+- **BCS Dark:** A dark color scheme that is based on the WeiDU Syntax Highlighter for Notepad++.
 
 
 #### <a name="bcs-enable-syntax-highlighting"></a> Enable BCS Syntax Highlighting
@@ -236,6 +273,7 @@ With this option enabled script sources are automatically indented for improved 
 [![Script editor](preview/ni-preferences-misc-resource-types.jpg "Text Editor category")](images/ni-preferences-misc-resource-types.png)
 
 This category provides customization options for the following resource types and files:
+- 2DA
 - GLSL
 - INI
 - LUA
@@ -276,6 +314,17 @@ This option enables the code folding feature for GLSL resources. With this featu
 #### <a name="dlg-color-scheme"></a> Color Scheme
 
 This option allows you to select a color scheme for display of dialog triggers and actions when option [`Enable Syntax Highlighting`](#dlg-enable-syntax-highlighting) is enabled.
+
+The following color schemes are available:
+- **Default:** A general-purpose default color scheme.
+- **Dark:** A dark scheme based off of Notepad++'s Obsidian theme.
+- **Druid:** A dark green color scheme.
+- **Eclipse:** Mimics the default color scheme of the Eclipse IDE.
+- **IntelliJ IDEA:** Mimics the default color scheme of IntelliJ IDEA.
+- **Monokai:** A dark color scheme inspired by "Monokai".
+- **Visual Studio:** Mimics the default color scheme of Microsoft Visual Studio.
+- **BCS Light:** A light color scheme that is based on the WeiDU Syntax Highlighter for Notepad++.
+- **BCS Dark:** A dark color scheme that is based on the WeiDU Syntax Highlighter for Notepad++.
 
 
 #### <a name="dlg-enable-syntax-highlighting"></a> Enable Syntax Highlighting
@@ -369,31 +418,6 @@ This option allows you to globally scale all displayed text in Near Infinity. It
 **Note:** This option is most effective when set to the desired scale factor, in combination with [`Override UI Scaling`](#override-ui-scaling-enabled) enabled and UI scale factor set to 100 %.
 
 
-#### <a name="look-and-feel"></a> Look and Feel
-
-This option allows you to choose how to render the graphical user interface (GUI) of Near Infinity. By default Near Infinity uses the native Java GUI (`Metal`), which is available for all platforms. However, you can choose between several more types.
-
-**Examples:**
-
-[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)<br/>
-*Look & Feel: Metal (all platforms)*
-
-[![Look and Feel: Metal](preview/gui-scheme-flatlaf-dark.jpg "Look and Feel: FlatLaf Dark")](images/gui-scheme-flatlaf-dark.png)<br/>
-*Look & Feel: FlatLaf Dark (all platforms)*
-
-[![Look and Feel: Metal](preview/gui-scheme-flatlaf-macos-light.jpg "Look and Feel: FlatLaf macOS Light")](images/gui-scheme-flatlaf-macos-light.png)<br/>
-*Look & Feel: FlatLaf macOS Light (all platforms)*
-
-[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)<br/>
-*Look & Feel: Native (Windows only)*
-
-[![Look and Feel: macOS](preview/gui-scheme-native-macos.jpg "Look and Feel: macOS")](images/gui-scheme-native-macos.png)<br/>
-*Look & Feel: Native (macOS only)*
-
-[![Look and Feel: Linux](preview/gui-scheme-native-linux.jpg "Look and Feel: GTK+")](images/gui-scheme-native-linux.png)<br/>
-*Look & Feel: Native (Linux only)*
-
-
 #### <a name="text-font"></a> Text Font
 
 This option lets you choose the text font for structured and textual resources. You can select one of the predefined fonts `Monospaced`, `Serif`, `Sans Serif` or `Dialog`. Alternatively, you can choose `Select font...` to select and customize the font of your choice. A monospaced font is generally preferred for improved readability.
@@ -422,6 +446,41 @@ The remaining character sets are mostly listed for completeness, but are also va
 This option is only available for Enhanced Edition games. It allows you select the game language to use for representing text in Near Infinity. `Autodetect` attempts to determine the game language for the *baldur.ini* or *baldur.lua*, and falls back to English this information is not available.
 
 **Note:** This option controls only how text is represented in Near Infinity. It does not affect the games themselves.
+
+
+#### <a name="look-and-feel"></a> Look and Feel
+
+This option allows you to choose how to render the graphical user interface (GUI) of Near Infinity. By default Near Infinity uses the native Java GUI (`Metal`), which is available for all platforms. However, you can choose between several more types.
+
+**Note:** Look and Feel themes marked with an asterisk (\*) are compatible with the "Follow system color scheme" option.
+
+**Examples:**
+
+[![Look and Feel: Metal](preview/gui-scheme-metal.jpg "Look and Feel: Metal")](images/gui-scheme-metal.png)<br/>
+*Look & Feel: Metal (all platforms)*
+
+[![Look and Feel: Metal](preview/gui-scheme-flatlaf-dark.jpg "Look and Feel: FlatLaf Dark")](images/gui-scheme-flatlaf-dark.png)<br/>
+*Look & Feel: FlatLaf Dark (all platforms)*
+
+[![Look and Feel: Metal](preview/gui-scheme-flatlaf-macos-light.jpg "Look and Feel: FlatLaf macOS Light")](images/gui-scheme-flatlaf-macos-light.png)<br/>
+*Look & Feel: FlatLaf macOS Light (all platforms)*
+
+[![Look and Feel: Windows](preview/gui-scheme-native-windows.jpg "Look and Feel: Windows")](images/gui-scheme-native-windows.png)<br/>
+*Look & Feel: Native (Windows only)*
+
+[![Look and Feel: macOS](preview/gui-scheme-native-macos.jpg "Look and Feel: macOS")](images/gui-scheme-native-macos.png)<br/>
+*Look & Feel: Native (macOS only)*
+
+[![Look and Feel: Linux](preview/gui-scheme-native-linux.jpg "Look and Feel: GTK+")](images/gui-scheme-native-linux.png)<br/>
+*Look & Feel: Native (Linux only)*
+
+
+#### <a name="follow-system-color-scheme"></a> Follow system color scheme
+
+With this option enabled a light or dark mode theme will be automatically chosen based on the system's color scheme.
+
+**Note:** Only Look and Feel themes marked with an asterisk (\*) are compatible with this feature.
+
 
 #### <a name="override-ui-scaling-enabled"></a><a name="override-ui-scaling-factor"></a> Override UI Scaling
 

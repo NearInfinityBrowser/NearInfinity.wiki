@@ -23,6 +23,7 @@
    - [Image to TIS...](#image-to-tis)
 1. [IDS Browser](#ids-browser)
 1. [Script Drop Zone](#script-drop-zone)
+1. [SPLPROT Converter](#splprot-converter)
 1. [Mass Export...](#mass-export)
 1. [Show Clipboard](#show-clipboard)
 1. [Show Debug Console](#show-debug-console)
@@ -201,6 +202,21 @@ The region marked as "Compiler drop zone (BAF)" accepts script source files. It 
 The region marked as "Decompiler drop zone (BCS/BS)" accepts compiled BCS/BS script files. It will automatically create a decompiled script source version (BAF) of that file in the folder specified in the "Options" tab.
 
 **Shortcut:** `Ctrl+Z` (macOS: `Command+Z`)
+
+
+#### <a name="splprot-converter"></a> SPLPROT Converter
+
+[[images/ni-splprot-converter.png|alt=SPLPROT Converter]]
+
+Opens an interactive SPLPROT entry generator.
+
+To create a new splprot definition, specify "Stat", "Relation" and "Value" for the splprot entry and press the "Encode" button. The option "Auto-generate label" can be enabled to add a descriptive label to the definition.
+
+To decode a splprot definition, enter or paste a `SPLPROT.2DA` entry into the "Filter definition" field and press the "Decode" button.
+
+"Open SPLPROT.2DA" opens the `SPLPROT.2DA` in a new window. "Copy to clipboard" copies the current content of the "Filter definition" to the clipboard. "Add to SPLPROT.2DA..." adds the current definition to the `SPLPROT.2DA` with the correct label.
+
+**Note:** This feature is only available for the Enhanced Edition games.
 
 
 #### <a name="mass-export"></a> Mass Export...
