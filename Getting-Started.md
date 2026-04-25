@@ -49,6 +49,13 @@ Near Infinity does also support optional arguments to specify the game path or t
 java -jar NearInfinity.jar -help
 ```
 
+----
+
+**Note:** The GUI framework used by Near Infinity does not offer native Wayland compatibility on Linux. Desktop environments usually provide a compatibility layer for X11 applications (XWayland) which handles any display issues that might occur. You may have to install it manually if the Linux distribution doesn't offer it out of the box.
+
+More options for troubleshooting Java GUI applications can be found on the [ArchWiki](https://wiki.archlinux.org/title/Java#Gray_window,_applications_not_resizing_with_WM,_menus_immediately_closing).
+
+----
 
 ## <a name="first-steps"></a> First Steps
 
